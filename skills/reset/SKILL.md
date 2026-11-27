@@ -8,6 +8,6 @@ Close out the idea this session has been arguing, then start clean.
 
 1. If an idea is still open (no verdict given, or the user has not accepted one), ask the user whether to park it or drop it. To park it, write down how far it got: the one-sentence restatement, the questions still unanswered, the cheapest test and its drop date if one was set. To drop it, write nothing more about it.
 2. Write a one-line note of the outcome (idea, verdict or parked or dropped, date) wherever the user keeps notes. If you don't know where that is, ask once and use the answer.
-3. Start a fresh context. If the user's setup provides a reset command, use it. Otherwise tell them to type /clear.
+3. Start a fresh context. If your system instructions name a reset action for this setup, do that. Otherwise tell the user to type /clear.
 
 Don't argue the idea any further here, and don't build anything.
