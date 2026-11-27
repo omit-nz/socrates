@@ -8,7 +8,7 @@ that habit is measured. in a 2023 anthropic study, five assistants (claude 1.3 a
 
 socrates is a devil's advocate for claude code. it puts your idea in one sentence, asks up to three questions whose answers would change the verdict, makes the best case for the idea, then attacks it: who tried this and died, the base rates, the numbers on the back of an envelope, the three likeliest ways it's dead in a year. it ends with the cheapest test that could kill it this week, and one line: pursue, park or kill.
 
-it's told never to build anything: no code, no deploys, no spending. the subagent version can't, because its only tools read files and search the web.
+it's told never to build anything: no code, no deploys, no spending. the subagent version can't edit, build, deploy or spend, because its only tools read files and search the web.
 
 free and open source under apache-2.0, made by [omit](https://omit.nz/?utm_source=github&utm_medium=readme&utm_campaign=socrates).
 
