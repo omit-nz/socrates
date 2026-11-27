@@ -6,7 +6,7 @@ you tell your ai about the idea you had at 11pm. it says great idea, here's a pl
 
 that habit is measured. in a 2023 anthropic study, five assistants (claude 1.3 and 2, gpt-3.5 and gpt-4, llama 2) gave feedback on the same arguments, poems and maths. when the user added "i wrote this" or "i really like it", the feedback got kinder, though the text hadn't changed ([sharma et al., 2023](https://arxiv.org/abs/2310.13548)).
 
-socrates is a devil's advocate for claude code. it puts your idea in one sentence, asks up to three questions whose answers would change the verdict, makes the best case for the idea, then attacks it: who tried this and died, the base rates, the numbers on the back of an envelope, the three likeliest ways it's dead in a year. it ends with the cheapest test that could kill it this week, and one line: pursue, park or kill.
+socrates is a devil's advocate for claude code. it puts your idea in one sentence, asks at most three questions at a time, the ones whose answers would change the verdict, makes the best case for the idea, then attacks it: who tried this and died, the base rates, the numbers on the back of an envelope, the three likeliest ways it's dead in a year. it ends with the cheapest test that could kill it this week, and one line: pursue, park or kill.
 
 it's told never to build anything: no code, no deploys, no spending. the subagent version can't edit, build, deploy or spend, because its only tools read files and search the web.
 
