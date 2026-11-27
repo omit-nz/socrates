@@ -1,6 +1,6 @@
 ---
 name: reset
-description: Close out the idea you were arguing with socrates and start a fresh context. Use as /socrates:reset when you are done with an idea.
+description: Close out the idea you were arguing with socrates: note the outcome, then run this setup's reset or tell you to type /clear. Use as /socrates:reset when you are done with an idea.
 disable-model-invocation: true
 ---
 
