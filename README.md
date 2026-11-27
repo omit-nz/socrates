@@ -31,6 +31,8 @@ if `/socrates` doesn't show up straight away, restart claude code. there's nothi
 
 the `/socrates` slash command is a conversation in your session: answer its questions, push back, and it argues on until the verdict. for a one-shot take, ask claude to hand your idea to the `socrates` subagent. it reads your files, searches the web, and comes back with its verdict.
 
+when you're done with an idea, type `/socrates:reset`. it asks whether to park or drop it, notes the outcome, and starts a fresh context.
+
 a made-up exchange, to show the shape:
 
 ```
