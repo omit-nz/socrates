@@ -21,7 +21,7 @@ in claude code:
 /plugin install socrates@socrates
 ```
 
-if `/socrates` doesn't show up straight away, restart claude code. there's nothing to set up. socrates runs on whichever model you've chosen and on your own claude usage, like any other prompt. reasoning is the whole job, so pick the most capable model on your plan. to remove it, run `claude plugin uninstall socrates` in a terminal.
+if `/socrates` or `/socrates:reset` doesn't show up straight away, run `/reload-plugins`, or restart claude code. there's nothing to set up. socrates runs on whichever model you've chosen and on your own claude usage, like any other prompt. reasoning is the whole job, so pick the most capable model on your plan. to remove it, run `claude plugin uninstall socrates` in a terminal.
 
 ## use it
 
