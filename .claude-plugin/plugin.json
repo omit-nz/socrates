@@ -6,5 +6,6 @@
   "homepage": "https://github.com/omit-nz/socrates",
   "repository": "https://github.com/omit-nz/socrates",
   "license": "Apache-2.0",
+  "icon": "./assets/icon.png",
   "keywords": ["devils-advocate", "idea-validation", "startup-ideas", "business-ideas", "pre-mortem", "socratic-method", "steelman", "critical-thinking", "decision-making", "critique", "strategy", "subagent"]
 }
