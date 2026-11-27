@@ -1,39 +1,46 @@
-# socrates, by omit
+# socrates
 
-A discussion partner for new ideas, as a Claude Code plugin. It makes an idea stronger or kills it early, by argument and evidence, and never builds anything. Apache-2.0. Built by [omit](https://omit.nz).
+**your ai says your idea is great. socrates asks how it dies.**
 
-## Install
+you tell your ai about the idea you had at 11pm. it says great idea, here's a plan, want me to set up the repo? three weekends later you find out nobody wanted it.
 
-In Claude Code:
+that habit is measured. in a 2023 anthropic study, five assistants (claude 1.3 and 2, gpt-3.5 and gpt-4, llama 2) gave feedback on the same arguments, poems and maths. when the user added "i wrote this" or "i really like it", the feedback got kinder, though the text hadn't changed ([sharma et al., 2023](https://arxiv.org/abs/2310.13548)).
+
+socrates is a devil's advocate for claude code. it puts your idea in one sentence, asks up to three questions whose answers would change the verdict, makes the best case for the idea, then attacks it: who tried this and died, the base rates, the numbers on the back of an envelope, the three likeliest ways it's dead in a year. it ends with the cheapest test that could kill it this week, and one line: pursue, park or kill.
+
+it's told never to build anything: no code, no deploys, no spending. the subagent version can't, because its only tools read files and search the web.
+
+free and open source under apache-2.0, made by [omit](https://omit.nz/?utm_source=github&utm_medium=readme&utm_campaign=socrates).
+
+## install
+
+in claude code:
 
 ```
 /plugin marketplace add omit-nz/socrates
 /plugin install socrates@socrates
 ```
 
-Restart Claude Code afterwards. Nothing else to set up. A strong reasoning model works best, since reasoning is the whole job; socrates does not pin a model, so it uses whichever you have chosen.
+if `/socrates` doesn't show up straight away, restart claude code. there's nothing to set up. socrates runs on whichever model you've chosen and on your own claude usage, like any other prompt. reasoning is the whole job, so pick the most capable model on your plan. to remove it, run `claude plugin uninstall socrates` in a terminal.
 
-## Use
-
-Say `/socrates` and the idea:
+## use it
 
 ```
 /socrates a subscription box of local hot sauces
 ```
 
-You can also ask for the `socrates` subagent by name. The slash command runs in your main session, where you can answer its questions; the subagent is for a one-shot take.
+the `/socrates` slash command is a conversation in your session: answer its questions, push back, and it argues on until the verdict. for a one-shot take, ask claude to hand your idea to the `socrates` subagent. it reads your files, searches the web, and comes back with its verdict.
 
-An example exchange (made up, to show the shape):
+a made-up exchange, to show the shape:
 
 ```
 you:       /socrates a subscription box of local hot sauces
 socrates:  So: people who like hot sauce but cannot find small local makers
            would get a monthly box that does the finding for them. Right?
-           Three questions. Who buys the first box, and how do you reach
-           them without paid ads? What do the makers charge you per bottle?
-           Is this your main work, or evenings?
+           Three questions. Who buys the first box? What do the makers
+           charge you per bottle? How many hours a week can you give it?
 you:       friends and my newsletter, about 600 subscribers. makers give
-           me 30 percent off. evenings.
+           me 30 percent off. one evening a week.
 socrates:  Steelman: curation is a real job, and you already hold an
            audience. Attack: subscription boxes churn hard, and a 30 percent
            margin pays for shipping and not much else. [searches for
@@ -46,28 +53,64 @@ socrates:  Steelman: curation is a real job, and you already hold an
            Verdict: park. Run the pre-sale first; build nothing before it.
 ```
 
-## The seven steps
+## what you get, in seven steps
 
-1. Restate the idea in one sentence (problem, who has it, what changes) and ask you to correct it.
-2. Ask before telling: at most three sharp questions at a time, the ones whose answers would change the verdict.
-3. Steelman, then attack: who tried this and died or won, base rates, moat and leverage, what you already own that makes it cheaper, and the cost in time against your main work.
-4. Back-of-envelope numbers, naming which inputs are guesses.
-5. Pre-mortem: dead in a year, the three likeliest reasons.
-6. The cheapest test that could kill it this week, with a drop date.
-7. A verdict in one line: pursue, park or kill, and why.
+1. **your idea in one sentence.** the problem, who has it, what changes for them. you correct it before anything else happens.
+2. **three sharp questions, at most.** only the ones whose answers would change the verdict, and none that lead you to an answer.
+3. **a steelman, then the attack.** who has tried this and died or won, searched with the sources named. base rates for this kind of bet. what stops someone copying it. what you already own (skills, code, an audience, contacts, tools) that makes it cheaper. what it costs in time against your main work.
+4. **back-of-envelope numbers.** buyers or users, price or value, cost to build and run, time to first result, with every guess marked as a guess.
+5. **a pre-mortem.** it's dead in a year. here are the three likeliest reasons.
+6. **the cheapest kill test.** one test you can run this week, and a drop date: the day you drop the idea if the test fails.
+7. **a one-line verdict.** pursue, park or kill, and why.
 
-It disagrees plainly. It changes its mind only on an argument or evidence, and says which. No flattery.
+## how it argues
 
-## What it will not do
+- it disagrees plainly and doesn't flatter.
+- it changes its mind only on an argument or evidence, and tells you which one moved it.
+- it checks facts about the market, a product or your files with a tool in your session, or says it's going from memory.
 
-- Edit code, run builds, deploy, publish or send anything.
-- Spend money.
-- State a fact it did not check with a tool this session without saying it is from memory.
-- Put personal or client information into a web search.
-- Argue two ideas at once, unless you link them.
+## what it's told never to do
 
-The subagent is limited to reading files and searching the web. The slash command runs in your session, so it follows these rules by instruction rather than by tool limits; use the subagent when you want the limit enforced.
+- edit code, run builds, deploy, publish or send messages
+- spend money
+- put your name, your clients' names or anything private into a web search. it searches the shape of the idea.
+- argue two ideas at once, unless you link them
+- build the thing you're arguing about. if you ask, it says that's not its job and stops at the verdict.
 
-## License
+the subagent can't edit, build, deploy, send or spend at all: its only tools read files and search the web. what goes into a search it keeps by instruction. the slash command runs in your session with your tools, so it keeps every rule by instruction. when you want the limits enforced, use the subagent.
 
-Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+## when to reach for it
+
+- before a side project, a small business or a startup idea takes your evenings
+- when you want to validate a business idea and the ai you asked called it brilliant
+- as a devil's advocate for a new feature, a price change or a change of plan
+- to run a pre-mortem before a project starts
+- when you'd rather kill an idea on a tuesday than in month six
+
+## questions
+
+**why not just tell claude to be critical?**
+you can. socrates gives it a method it has to finish, from a restatement you correct to a kill test with a drop date, so the argument ends in a decision you can act on.
+
+**is it an idea validation tool?**
+it's a sparring partner for idea validation. it finds who tried your idea before, does the rough numbers, and gives you the cheapest test that could prove it wrong. running the test is up to you.
+
+**why "socrates"?**
+in plato's dialogues, socrates questions what people claim to know, and the claims usually fall apart ([stanford encyclopedia of philosophy](https://plato.stanford.edu/entries/socrates/)). this plugin puts your idea through the same questioning.
+
+**what's a steelman?**
+the strongest honest version of your idea. socrates builds it before the attack, so the attack lands on your idea at its best.
+
+**does it need web search?**
+it uses whatever web search tool your session has and names its sources. when it can't check something, it says the fact is from memory.
+
+**is it a skill or a subagent?**
+both. the plugin ships a claude code skill you run as the `/socrates` slash command, and a `socrates` subagent with read and web search tools only.
+
+## made by omit
+
+omit is a product studio in new zealand. more at [omit.nz](https://omit.nz/?utm_source=github&utm_medium=readme&utm_campaign=socrates).
+
+## license
+
+apache-2.0. see [license](LICENSE) and [notice](NOTICE).
