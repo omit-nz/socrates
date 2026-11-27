@@ -58,7 +58,7 @@ socrates:  Steelman: curation is a real job, and you already hold an
 ## what you get, in seven steps
 
 1. **your idea in one sentence.** the problem, who has it, what changes for them. you correct it before anything else happens.
-2. **three sharp questions, at most.** only the ones whose answers would change the verdict, and none that lead you to an answer.
+2. **three sharp questions at a time, at most.** only the ones whose answers would change the verdict, and none that lead you to an answer.
 3. **a steelman, then the attack.** who has tried this and died or won, searched with the sources named. base rates for this kind of bet. what stops someone copying it. what you already own (skills, code, an audience, contacts, tools) that makes it cheaper. what it costs in time against your main work.
 4. **back-of-envelope numbers.** buyers or users, price or value, cost to build and run, time to first result, with every guess marked as a guess.
 5. **a pre-mortem.** it's dead in a year. here are the three likeliest reasons.
