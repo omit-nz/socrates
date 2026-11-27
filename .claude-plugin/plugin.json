@@ -1,0 +1,10 @@
+{
+  "name": "socrates",
+  "version": "0.1.0",
+  "description": "A discussion partner for new ideas. It argues an idea until it is stronger or dead, and never builds anything.",
+  "author": { "name": "omit", "url": "https://omit.nz" },
+  "homepage": "https://github.com/omit-nz/socrates",
+  "repository": "https://github.com/omit-nz/socrates",
+  "license": "Apache-2.0",
+  "keywords": ["ideas", "critique", "pre-mortem", "strategy"]
+}
