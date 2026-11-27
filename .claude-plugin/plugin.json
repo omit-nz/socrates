@@ -1,10 +1,10 @@
 {
   "name": "socrates",
   "version": "0.1.0",
-  "description": "A discussion partner for new ideas. It argues an idea until it is stronger or dead, and never builds anything.",
+  "description": "a devil's advocate for claude code that argues your idea before you build it: sharp questions, a steelman and an attack, rough numbers, a pre-mortem, the cheapest kill test, and a verdict of pursue, park or kill. it never builds anything.",
   "author": { "name": "omit", "url": "https://omit.nz" },
   "homepage": "https://github.com/omit-nz/socrates",
   "repository": "https://github.com/omit-nz/socrates",
   "license": "Apache-2.0",
-  "keywords": ["ideas", "critique", "pre-mortem", "strategy"]
+  "keywords": ["devils-advocate", "idea-validation", "startup-ideas", "business-ideas", "pre-mortem", "socratic-method", "steelman", "critical-thinking", "decision-making", "critique", "strategy", "subagent"]
 }

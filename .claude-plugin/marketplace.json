@@ -1,11 +1,12 @@
 {
   "name": "socrates",
   "owner": { "name": "omit", "url": "https://omit.nz" },
+  "description": "socrates, by omit: the claude code plugin that argues your idea before you build it.",
   "plugins": [
     {
       "name": "socrates",
       "source": "./",
-      "description": "A discussion partner for new ideas. It argues an idea until it is stronger or dead, and never builds anything.",
+      "description": "a devil's advocate for claude code that argues your idea before you build it: sharp questions, a steelman and an attack, rough numbers, a pre-mortem, the cheapest kill test, and a verdict of pursue, park or kill. it never builds anything.",
       "version": "0.1.0",
       "license": "Apache-2.0"
     }
