@@ -57,6 +57,8 @@ socrates:  Steelman: curation is a real job, and you already hold an
 
 ## what you get, in seven steps
 
+this is the slash command. the subagent runs the same steps in one go: it states its assumptions instead of asking, and ends with the questions whose answers would change its verdict.
+
 1. **your idea in one sentence.** the problem, who has it, what changes for them. you correct it before anything else happens.
 2. **three sharp questions at a time, at most.** only the ones whose answers would change the verdict, and none that lead you to an answer.
 3. **a steelman, then the attack.** who has tried this and died or won, searched with the sources named. base rates for this kind of bet. what stops someone copying it. what you already own (skills, code, an audience, contacts, tools) that makes it cheaper. what it costs in time against your main work.
