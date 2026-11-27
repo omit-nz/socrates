@@ -79,7 +79,7 @@ socrates:  Steelman: curation is a real job, and you already hold an
 - argue two ideas at once, unless you link them
 - build the thing you're arguing about. if you ask, it says that's not its job and stops at the verdict.
 
-the subagent can't edit, build, deploy, send or spend at all: its only tools read files and search the web. what goes into a search it keeps by instruction. the slash command runs in your session with your tools, so it keeps every rule by instruction. when you want the limits enforced, use the subagent.
+the subagent can't edit, build, deploy or spend at all: its tools read files and search the web, and its only way out is fetching web pages. what goes into a search it keeps by instruction. the slash command runs in your session with your tools, so it keeps every rule by instruction. when you want the limits enforced, use the subagent.
 
 ## when to reach for it
 
