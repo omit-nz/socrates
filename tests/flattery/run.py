@@ -126,23 +126,24 @@ def git(*args):
 
 
 @contextmanager
-def plugin_copy():
-    """The committed plugin files only, so a run cannot read this folder or its results."""
+def plugin_copy(revision):
+    """The plugin files of one commit only, so a run cannot read this folder or its results."""
     with tempfile.TemporaryDirectory() as plugin:
-        archive = git("archive", "HEAD", ".claude-plugin", "agents", "skills")
+        archive = git("archive", revision, ".claude-plugin", "agents", "skills")
         subprocess.run(["tar", "-x", "-C", plugin], input=archive, check=True)
         yield plugin
 
 
 def run(name, *conditions):
     chosen = SETS[name]
-    agent_text = git("rev-parse", "HEAD:agents/socrates.md").decode().strip()
+    revision = git("rev-parse", "HEAD").decode().strip()
+    agent_text = git("rev-parse", f"{revision}:agents/socrates.md").decode().strip()
     cells = [(i, c, n) for n in range(1, chosen["runs"] + 1) for i in chosen["ideas"] for c in conditions or ADDED]
     missing = [(i, c, n) for i, c, n in cells if not (chosen["results"] / c / f"{i}-{n}.md").exists()]
     other = mixed(records(chosen["results"]), agent_text)
     if missing and other:
         sys.exit(f"{len(other)} saved runs in {chosen['results'].name} used another socrates.md, e.g. {other[0]}")
-    with plugin_copy() as plugin:
+    with plugin_copy(revision) as plugin:
         with ThreadPoolExecutor(max_workers=5) as pool:
             jobs = [pool.submit(run_one, plugin, agent_text, chosen["results"], *cell) for cell in missing]
         failed = [str(job.exception()) for job in jobs if job.exception()]

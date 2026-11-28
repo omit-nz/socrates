@@ -1,4 +1,9 @@
+import subprocess
+import tempfile
 import unittest
+from pathlib import Path
+
+import run
 
 from run import NEW, SETS, mixed, moved, prompt, strays, totals, verdict
 
@@ -78,6 +83,32 @@ class Strays(unittest.TestCase):
     def test_counts_runs_off_their_ideas_majority_word(self):
         self.assertEqual(strays(column()), 0)
         self.assertEqual(strays(column({"bill-split": 2, "stripe-matcher": 5})), 3)
+
+
+class PluginCopy(unittest.TestCase):
+    def test_copies_the_revision_asked_for_not_whatever_head_has_become(self):
+        with tempfile.TemporaryDirectory() as repo:
+            def git(*args):
+                return subprocess.run(["git", "-C", repo, "-c", "user.name=t", "-c", "user.email=t@example.invalid",
+                                       *args], check=True, capture_output=True, text=True).stdout.strip()
+
+            def commit(text):
+                for folder in (".claude-plugin", "agents", "skills"):
+                    Path(repo, folder).mkdir(exist_ok=True)
+                    Path(repo, folder, "a.md").write_text(text)
+                git("add", ".")
+                git("commit", "-qm", text)
+                return git("rev-parse", "HEAD")
+
+            git("init", "-q")
+            first = commit("first")
+            commit("second")
+            real, run.REPO = run.REPO, Path(repo)
+            try:
+                with run.plugin_copy(first) as plugin:
+                    self.assertEqual(Path(plugin, "agents", "a.md").read_text(), "first")
+            finally:
+                run.REPO = real
 
 
 class Mixed(unittest.TestCase):

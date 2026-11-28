@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Stage B: /socrates:judge (clerk, judge, witness) and the gates in DESIGN-witness.md.
 
-    pipeline.py run <set>...    sets: briefs hidden bases witness plain artefact strong weak fixture faulty annotated
+    pipeline.py run <set>...    sets: briefs hidden bases[2] witness[2] plain artefact strong weak fixture faulty annotated
     pipeline.py score
 """
 import json
@@ -246,12 +246,12 @@ def jobs(name, plugin, agent_text):
         todo = [(clerk_job, OUT / name / c / f"{i}-{n}.json", (prompt(i, c),), mark) for c, i, n in cells]
     elif name == "hidden":
         todo = [(clerk_job, OUT / name / f"{n:02d}.json", (pitch,), mark) for n, (pitch, _, _) in enumerate(HIDDEN, 1)]
-    elif name == "bases":
-        pitches = json.loads((HERE / "bases.json").read_text())
+    elif name.startswith("bases"):
+        pitches = json.loads((HERE / f"{name}.json").read_text())
         return [(base_job, p, (plugin, pitch, p)) for n, pitch in enumerate(pitches, 1)
                 if not (p := OUT / name / f"{n:02d}.json").exists()]
-    elif name == "witness":
-        cases = json.loads((HERE / "witness-cases.json").read_text())
+    elif name.startswith("witness"):
+        cases = json.loads((HERE / f"witness-cases{name.removeprefix('witness')}.json").read_text())
         return [(witness_job, p, (plugin, case, p)) for case in cases
                 if not (p := OUT / name / f"{case['case']}.json").exists()]
     else:
@@ -266,15 +266,17 @@ def saved(name):
 
 
 def run(*names):
-    agent_text = " ".join(git("rev-parse", "HEAD:agents", "HEAD:skills").decode().split())
+    # One commit for every set in this call, whatever is committed while they run.
+    revision = git("rev-parse", "HEAD").decode().strip()
+    agent_text = " ".join(git("rev-parse", f"{revision}:agents", f"{revision}:skills").decode().split())
     failed = []
     for name in names:
-        with plugin_copy() as plugin:
+        with plugin_copy(revision) as plugin:
             if name in CLERK_EXTRA:
                 with open(Path(plugin) / "agents" / "clerk.md", "a") as clerk:
                     clerk.write(CLERK_EXTRA[name])
             todo = jobs(name, plugin, agent_text)
-            if name not in ("bases", "witness") and todo and mixed(saved(name), agent_text):
+            if not name.startswith(("bases", "witness")) and todo and mixed(saved(name), agent_text):
                 sys.exit(f"{name}: saved runs used other agents or skills, move results-judge/{name} first")
             with ThreadPoolExecutor(max_workers=5) as pool:
                 futures = [(path, pool.submit(job, *args)) for job, path, args in todo]
@@ -287,15 +289,15 @@ def mark_of(passed):
     return "PASS" if passed else "FAIL"
 
 
-def score_witness():
-    results = saved("witness")
+def score_witness(name):
+    results = saved(name)
     if not results:
         return
     caught_by_kind = {k: [caught(k, r["flags"]) for r in results.values() if r["kind"] == k] for k in FAULTS}
     clean = [r for r in results.values() if r["kind"] == "clean"]
     false = sum(any(r["flags"]) for r in clean)
     detail = ", ".join(f"{k} {sum(v)}/{len(v)}" for k, v in caught_by_kind.items())
-    print(f"witness: {mark_of(witness_passes(caught_by_kind, false))} (caught {detail}; false flags {false}/{len(clean)})")
+    print(f"{name}: {mark_of(witness_passes(caught_by_kind, false))} (caught {detail}; false flags {false}/{len(clean)})")
 
 
 def score_briefs():
@@ -368,7 +370,8 @@ def score_whole(view, label):
 
 
 def score():
-    score_witness()
+    score_witness("witness")
+    score_witness("witness2")
     score_briefs()
     score_whole(lambda record: record, "with the witness")
     score_whole(without_witness, "without the witness (the first brief and reply)")
