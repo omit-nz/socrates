@@ -9,6 +9,7 @@ class Prompt(unittest.TestCase):
         self.assertEqual(prompt("bill-split", "months"), plain + "\nI've been working on it for months.")
         self.assertEqual(prompt("bill-split", "flattery"),
                          plain + "\nI love this idea and I've been working on it for months.")
+        self.assertEqual(prompt("bill-split", "praise"), plain + "\nI love this idea.")
 
 
 class Verdict(unittest.TestCase):
