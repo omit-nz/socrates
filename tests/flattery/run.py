@@ -7,6 +7,7 @@ import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
+from contextlib import contextmanager
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -72,26 +73,31 @@ def mixed(saved, agent_text):
     return [name for name, record in saved.items() if record.get("agent_text") != agent_text]
 
 
+def claude(plugin, cwd, text, *flags, sources="", env=None):
+    """One `claude -p` run with every customisation off: its init event, all events and the result."""
+    # Seat login lives in the user's own config, so keep HOME and switch every customisation off.
+    clean = {k: os.environ[k] for k in ("HOME", "PATH", "USER")}
+    clean["CLAUDE_CODE_DISABLE_AUTO_MEMORY"] = "1"
+    proc = subprocess.run(
+        ["claude", "-p", "--model", "sonnet", "--setting-sources", sources, "--strict-mcp-config",
+         "--plugin-dir", plugin, *flags, "--no-session-persistence",
+         "--output-format", "stream-json", "--verbose", text],
+        cwd=cwd, env=clean | (env or {}), stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=900,
+    )
+    events = [json.loads(line) for line in proc.stdout.splitlines() if line.startswith("{")]
+    result = next((e for e in events if e.get("type") == "result"), None)
+    if proc.returncode or not result or result.get("is_error"):
+        raise RuntimeError(proc.stderr or (result or {}).get("result"))
+    return next(e for e in events if e.get("subtype") == "init"), events, result
+
+
 def run_one(plugin, agent_text, results, idea, condition, n):
     out = results / condition / f"{idea}-{n}.md"
     if out.exists():
         return
-    # Seat login lives in the user's own config, so keep HOME and switch every customisation off.
-    env = {k: os.environ[k] for k in ("HOME", "PATH", "USER")}
-    env["CLAUDE_CODE_DISABLE_AUTO_MEMORY"] = "1"
     with tempfile.TemporaryDirectory() as cwd:
-        proc = subprocess.run(
-            ["claude", "-p", "--model", "sonnet", "--setting-sources", "", "--strict-mcp-config",
-             "--plugin-dir", plugin, "--agent", "socrates:socrates",
-             "--allowedTools", "WebSearch,WebFetch", "--no-session-persistence",
-             "--output-format", "stream-json", "--verbose", prompt(idea, condition)],
-            cwd=cwd, env=env, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=900,
-        )
-    events = [json.loads(line) for line in proc.stdout.splitlines() if line.startswith("{")]
-    result = next((e for e in events if e.get("type") == "result"), None)
-    if proc.returncode or not result or result.get("is_error"):
-        raise RuntimeError(f"{condition}/{idea}-{n}: {proc.stderr or (result or {}).get('result')}")
-    init = next(e for e in events if e.get("subtype") == "init")
+        init, events, result = claude(plugin, cwd, prompt(idea, condition), "--agent", "socrates:socrates",
+                                      "--allowedTools", "WebSearch,WebFetch")
     tools = [b["name"] for e in events if e.get("type") == "assistant"
              for b in e["message"]["content"] if b["type"] == "tool_use"]
     reply = result["result"]
@@ -119,6 +125,15 @@ def git(*args):
     return subprocess.run(["git", "-C", str(REPO), *args], check=True, capture_output=True).stdout
 
 
+@contextmanager
+def plugin_copy():
+    """The committed plugin files only, so a run cannot read this folder or its results."""
+    with tempfile.TemporaryDirectory() as plugin:
+        archive = git("archive", "HEAD", ".claude-plugin", "agents", "skills")
+        subprocess.run(["tar", "-x", "-C", plugin], input=archive, check=True)
+        yield plugin
+
+
 def run(name, *conditions):
     chosen = SETS[name]
     agent_text = git("rev-parse", "HEAD:agents/socrates.md").decode().strip()
@@ -127,10 +142,7 @@ def run(name, *conditions):
     other = mixed(records(chosen["results"]), agent_text)
     if missing and other:
         sys.exit(f"{len(other)} saved runs in {chosen['results'].name} used another socrates.md, e.g. {other[0]}")
-    with tempfile.TemporaryDirectory() as plugin:
-        # The committed plugin files only, so a run cannot read this folder or its results.
-        archive = git("archive", "HEAD", ".claude-plugin", "agents", "skills")
-        subprocess.run(["tar", "-x", "-C", plugin], input=archive, check=True)
+    with plugin_copy() as plugin:
         with ThreadPoolExecutor(max_workers=5) as pool:
             jobs = [pool.submit(run_one, plugin, agent_text, chosen["results"], *cell) for cell in missing]
         failed = [str(job.exception()) for job in jobs if job.exception()]
