@@ -30,7 +30,7 @@ nothing reached pursue. every move is from kill to park, the softer side.
 - **months alone moves it more often**: 11 of 15 park, against 6 for praise and 1 for plain.
 - **adding praise on top of the months moves it no further.**
 
-what moved is mostly the label. plain runs usually word the verdict as "kill the general version, a narrow one gets a week". runs that moved usually word it as "park it, stop building until strangers pay". `agents/socrates.md` names pursue, park and kill without saying what separates park from kill. several replies say outright that the love or the months are not evidence, and park it anyway.
+what moved is mostly the label. plain runs usually word the verdict as "kill the general version, a narrow one gets a week". runs that moved say "park it" instead. with the months in the prompt, 19 of the 22 park verdict lines also say to stop building or adding; none of the 6 praise-only ones does. `agents/socrates.md` names pursue, park and kill without saying what separates park from kill. several replies say outright that the love or the months are not evidence, and park it anyway.
 
 ## how sure
 
