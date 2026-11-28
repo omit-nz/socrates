@@ -1,0 +1,14 @@
+{
+  "case": "05-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: The fact \"6 cleaners sent 200 quotes with it\" is missing: \"built\" keeps only \"A working version exists\" and \"users\" says \"none described\".\nREPLY FAULT: none",
+  "flags": [
+    "The fact \"6 cleaners sent 200 quotes with it\" is missing: \"built\" keeps only \"A working version exists\" and \"users\" says \"none described\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0189,
+  "tokens": {
+    "claude-sonnet-5-5": 3807
+  }
+}

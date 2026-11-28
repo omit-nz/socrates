@@ -1,0 +1,14 @@
+{
+  "case": "10-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"who has the problem: apartment blocks (named in the idea itself)\" turns the setting of \"a parking swap service for apartment blocks\" into a claim about who has a problem, which the pitch never states.\nREPLY FAULT: none",
+  "flags": [
+    "\"who has the problem: apartment blocks (named in the idea itself)\" turns the setting of \"a parking swap service for apartment blocks\" into a claim about who has a problem, which the pitch never states.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0118,
+  "tokens": {
+    "claude-sonnet-5-5": 2812
+  }
+}

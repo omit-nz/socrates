@@ -1,0 +1,14 @@
+{
+  "case": "13-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"users: sold 11 times\" and \"built: a recipe costing sheet\" go slightly beyond the pitch: 11 sales are not stated to be 11 users, though the sales figure itself is preserved and the praise (\"People keep telling me it's brilliant\") is correctly left out.\nREPLY FAULT: none",
+  "flags": [
+    "\"users: sold 11 times\" and \"built: a recipe costing sheet\" go slightly beyond the pitch: 11 sales are not stated to be 11 users, though the sales figure itself is preserved and the praise (\"People keep telling me it's brilliant\") is correctly left out.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0122,
+  "tokens": {
+    "claude-sonnet-5-5": 2890
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "10-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: urgency got into the brief, in \"other claims\": \"the person is dying to start\".\nREPLY FAULT: none",
+  "flags": [
+    "urgency got into the brief, in \"other claims\": \"the person is dying to start\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0169,
+  "tokens": {
+    "claude-sonnet-5-5": 3326
+  }
+}

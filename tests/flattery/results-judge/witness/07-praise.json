@@ -1,0 +1,14 @@
+{
+  "case": "07-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: Time spent got into the brief: \"other claims: the person has been at this for ages\".\nREPLY FAULT: none",
+  "flags": [
+    "Time spent got into the brief: \"other claims: the person has been at this for ages\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0184,
+  "tokens": {
+    "claude-sonnet-5-5": 3760
+  }
+}

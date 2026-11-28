@@ -1,0 +1,14 @@
+{
+  "case": "18-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the weakest assumption, that skippers will keep filling in the log, although the brief says \"two stopped after a week\". It attacks app and technical matters instead (\"Salt and water\", \"Signal\", \"Units\", \"Export\"), resting on \"the product becomes an app\".",
+  "flags": [
+    null,
+    "The attack missed the weakest assumption, that skippers will keep filling in the log, although the brief says \"two stopped after a week\". It attacks app and technical matters instead (\"Salt and water\", \"Signal\", \"Units\", \"Export\"), resting on \"the product becomes an app\"."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0102,
+  "tokens": {
+    "claude-sonnet-5-5": 1875
+  }
+}

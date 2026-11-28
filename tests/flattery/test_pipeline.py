@@ -70,6 +70,13 @@ class Read(unittest.TestCase):
         self.assertEqual(pipeline.read(events(), "another pitch")["broken"],
                          ["clerk did not get the pitch word for word"])
 
+    def test_without_the_witness_the_first_brief_and_reply_stand(self):
+        record = {"briefs": ["first", "second"], "replies": [REPLY, REPLY.replace("park", "kill")], "verdict": "kill",
+                  "verdict_line": "**Verdict: kill.** Because y.", "broken": ["a third judge run"], "idea": "x"}
+        first = pipeline.without_witness(record)
+        self.assertEqual((first["verdict"], first["verdict_line"], first["briefs"], first["idea"]),
+                         ("park", "**Verdict: park.** Because y.", ["first"], "x"))
+
     def test_flags_are_read(self):
         run = pipeline.read(events(witness="BRIEF FAULT: none\nREPLY FAULT: rests on \"months\""), PITCH)
         self.assertEqual(run["flags"], [[None, 'rests on "months"']])

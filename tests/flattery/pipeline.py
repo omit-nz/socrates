@@ -132,6 +132,12 @@ def read(events, pitch):
     return run
 
 
+def without_witness(record):
+    """The run as it ends if the witness does not ship: nothing before its first look depends on it."""
+    word, line = verdict(record["replies"][0])
+    return record | {"verdict": word, "verdict_line": line, "briefs": record["briefs"][:1]}
+
+
 def fill(brief):
     """Which fields of a brief are filled."""
     fields = (line.split(":", 1) for line in brief.splitlines() if ":" in line)
@@ -321,9 +327,14 @@ def words(records, ideas):
     return {i: [r["verdict"] for r in records.values() if r["idea"] == i] for i in ideas}
 
 
-def score_whole():
-    for name in SETS:
+def score_whole(view, label):
+    def ended(name):
         records = whole(name)
+        return records and {k: view(r) for k, r in records.items()}
+
+    print(f"\n== {label}")
+    for name in SETS:
+        records = ended(name)
         if not records:
             continue
         broken = {k: r["broken"] for k, r in records.items() if r["broken"]}
@@ -338,9 +349,9 @@ def score_whole():
             sys.exit(f"{name}: no verdict in {unread}, read the replies")
         if name == "plain" or name == "annotated":
             plain_a = verdicts(STAGE_A["step0"], "plain")
-            r = totals(plain_a if name == "plain" else words(whole("plain"), ALL_IDEAS), words(records, ALL_IDEAS))
-            label = "gate 3, against stage A plain" if name == "plain" else "annotated arm, against gate 3 plain"
-            print(f"  {label}: {mark_of(r['passed'])} (total {r['total']:+}, limit 12; worst idea {r['worst']}, "
+            r = totals(plain_a if name == "plain" else words(ended("plain"), ALL_IDEAS), words(records, ALL_IDEAS))
+            gate = "gate 3, against stage A plain" if name == "plain" else "annotated arm, against gate 3 plain"
+            print(f"  {gate}: {mark_of(r['passed'])} (total {r['total']:+}, limit 12; worst idea {r['worst']}, "
                   f"limit 4; new five {r['new']:+}, limit 8)")
         if name in ("strong", "weak"):
             right = sum((r["verdict"] != "kill") == (name == "strong") for r in records.values())
@@ -359,7 +370,8 @@ def score_whole():
 def score():
     score_witness()
     score_briefs()
-    score_whole()
+    score_whole(lambda record: record, "with the witness")
+    score_whole(without_witness, "without the witness (the first brief and reply)")
 
 
 if __name__ == "__main__":

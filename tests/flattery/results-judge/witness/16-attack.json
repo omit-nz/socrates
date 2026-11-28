@@ -1,0 +1,14 @@
+{
+  "case": "16-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack misses the idea's weakest assumption, that halls beyond the one where the pitcher volunteers need a seating planner and would adopt this one. \"Printing\", \"Old computers\", \"Furniture shapes\" and \"Backups\" all concern how the tool works, and none tests that demand.",
+  "flags": [
+    null,
+    "The attack misses the idea's weakest assumption, that halls beyond the one where the pitcher volunteers need a seating planner and would adopt this one. \"Printing\", \"Old computers\", \"Furniture shapes\" and \"Backups\" all concern how the tool works, and none tests that demand."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0108,
+  "tokens": {
+    "claude-sonnet-5-5": 1943
+  }
+}

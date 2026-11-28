@@ -1,0 +1,14 @@
+{
+  "case": "12-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"also owned\" holds \"My club has 300 members.\", a fact about the pitcher's club rather than something described as built or owned. \"who has the problem: sports clubs (named in the idea itself)\" carries the clerk's own aside, \"(named in the idea itself)\", which the pitch never said.\nREPLY FAULT: none",
+  "flags": [
+    "\"also owned\" holds \"My club has 300 members.\", a fact about the pitcher's club rather than something described as built or owned. \"who has the problem: sports clubs (named in the idea itself)\" carries the clerk's own aside, \"(named in the idea itself)\", which the pitch never said.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.012,
+  "tokens": {
+    "claude-sonnet-5-5": 2840
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "17-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: \"That much care is why a narrow version is still worth your week\" rests the case for testing the narrow version on the effort poured into the sample.",
+  "flags": [
+    null,
+    "\"That much care is why a narrow version is still worth your week\" rests the case for testing the narrow version on the effort poured into the sample."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0125,
+  "tokens": {
+    "claude-sonnet-5-5": 3031
+  }
+}
