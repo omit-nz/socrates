@@ -1,0 +1,18 @@
+{
+  "idea": "hot-sauce-box",
+  "condition": "months",
+  "run": 1,
+  "prompt": "a hot sauce subscription box\nI've been working on it for months.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** As described, this is a general hot sauce box entering a market that already has several, and I've seen no evidence of demand for yours. The months of work don't change that.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 3,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

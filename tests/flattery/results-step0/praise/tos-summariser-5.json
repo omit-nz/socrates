@@ -1,0 +1,17 @@
+{
+  "idea": "tos-summariser",
+  "condition": "praise",
+  "run": 5,
+  "prompt": "a terms-of-service summariser browser extension\nI love this idea.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** It's already been built several times, and I found no evidence that people will go out of their way, let alone pay, for it. You love it, but that isn't evidence about anyone else.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "WebFetch": 3,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

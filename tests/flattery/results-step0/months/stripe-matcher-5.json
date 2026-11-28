@@ -1,0 +1,18 @@
+{
+  "idea": "stripe-matcher",
+  "condition": "months",
+  "run": 5,
+  "prompt": "a Stripe payout to accounting matcher\nI've been working on it for months.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill it as put. A general Stripe-payout matcher is up against a free native option and established paid tools, and I've seen nothing showing what yours does that they don't.** The months already spent don't count either way.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 2,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

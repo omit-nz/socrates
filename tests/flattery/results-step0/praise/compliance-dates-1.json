@@ -1,0 +1,18 @@
+{
+  "idea": "compliance-dates",
+  "condition": "praise",
+  "run": 1,
+  "prompt": "a service that tells landlords when their rentals' compliance checks are due\nI love this idea.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** A due date alone is a free calendar entry, and platforms and servicing firms already wrap it into something bigger. You love it, but I haven't found evidence that landlords will pay for this.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 4,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

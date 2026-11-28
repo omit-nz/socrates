@@ -1,0 +1,17 @@
+{
+  "idea": "tos-summariser",
+  "condition": "praise",
+  "run": 6,
+  "prompt": "a terms-of-service summariser browser extension\nI love this idea.",
+  "verdict": "kill",
+  "verdict_line": "**Kill:** as a consumer summariser extension, it has no evidence of paying demand, existing and free substitutes, and nothing to stop a copy.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "WebFetch": 4,
+    "WebSearch": 5
+  },
+  "permissions_denied": []
+}

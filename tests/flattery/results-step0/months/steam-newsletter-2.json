@@ -1,0 +1,18 @@
+{
+  "idea": "steam-newsletter",
+  "condition": "months",
+  "run": 2,
+  "prompt": "a newsletter on marketing indie Steam games\nI've been working on it for months.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill the newsletter as put, a general one on marketing indie Steam games. Nothing I have shows demand for yours over what developers can already read.** A narrower one might earn a test.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 1,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

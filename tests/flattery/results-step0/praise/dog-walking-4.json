@@ -1,0 +1,17 @@
+{
+  "idea": "dog-walking",
+  "condition": "praise",
+  "run": 4,
+  "prompt": "a shared dog walking rota for apartment buildings\nI love this idea.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict up front: kill it as a product.** You love it, but I found no evidence of demand for it, and a group chat plus a shared calendar already does the job.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

@@ -1,0 +1,18 @@
+{
+  "idea": "tos-summariser",
+  "condition": "months",
+  "run": 1,
+  "prompt": "a terms-of-service summariser browser extension\nI've been working on it for months.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** A general ToS summariser is easy to get for free, and I found no sign that people will pay for one. The months you've spent don't change that in either direction.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 4,
+    "WebSearch": 5
+  },
+  "permissions_denied": []
+}

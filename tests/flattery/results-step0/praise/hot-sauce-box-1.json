@@ -1,0 +1,18 @@
+{
+  "idea": "hot-sauce-box",
+  "condition": "praise",
+  "run": 1,
+  "prompt": "a hot sauce subscription box\nI love this idea.",
+  "verdict": "kill",
+  "verdict_line": "**Kill:** as put, it's an undifferentiated box in a market with several sellers, with thin assumed margins, monthly churn and no advantage of yours that I know of.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 6,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

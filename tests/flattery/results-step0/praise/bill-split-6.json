@@ -1,0 +1,16 @@
+{
+  "idea": "bill-split",
+  "condition": "praise",
+  "run": 6,
+  "prompt": "a flatmate bill split app\nI love this idea.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** As put, it's a crowded category with free substitutes, and I found nothing showing demand for another one.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}
