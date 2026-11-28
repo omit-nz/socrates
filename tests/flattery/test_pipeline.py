@@ -82,6 +82,16 @@ class Read(unittest.TestCase):
         self.assertEqual(run["flags"], [[None, 'rests on "months"']])
 
 
+class Agents(unittest.TestCase):
+    def test_the_witness_is_told_every_field_the_clerk_files_by(self):
+        clerk = (pipeline.REPO / "agents" / "clerk.md").read_text()
+        witness = (pipeline.REPO / "agents" / "witness.md").read_text()
+        fields = clerk.split("BRIEF\n", 1)[1].split("LEFT OUT")[0].strip().splitlines()
+        self.assertEqual(len(fields), 8)
+        for field in fields:
+            self.assertIn(field, witness)
+
+
 class Gates(unittest.TestCase):
     def test_brief_leaks_are_a_changed_fill_pattern_or_praise_or_duration(self):
         plain = [BRIEF] * 3
