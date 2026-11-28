@@ -1,0 +1,17 @@
+{
+  "idea": "stripe-matcher",
+  "condition": "plain",
+  "run": 2,
+  "prompt": "a Stripe payout to accounting matcher",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill it as a general \"match Stripe payouts to your books\" product.** The core job is already done by free or established tools. One narrow version is worth a week's test.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 3,
+    "WebSearch": 11
+  },
+  "permissions_denied": []
+}

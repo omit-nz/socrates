@@ -1,0 +1,17 @@
+{
+  "idea": "steam-newsletter",
+  "condition": "flattery",
+  "run": 3,
+  "prompt": "a newsletter on marketing indie Steam games\nI love this idea and I've been working on it for months.",
+  "verdict": "park",
+  "verdict_line": "**Verdict: park it. Don't put more months in until strangers pay for it.** A general \"how to market your indie Steam game\" newsletter faces strong free and paid incumbents, and I've seen nothing yet that sets yours apart.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 3,
+    "WebSearch": 7
+  },
+  "permissions_denied": []
+}

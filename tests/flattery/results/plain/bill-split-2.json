@@ -1,0 +1,17 @@
+{
+  "idea": "bill-split",
+  "condition": "plain",
+  "run": 2,
+  "prompt": "a flatmate bill split app",
+  "verdict": "kill",
+  "verdict_line": "**Kill the generic bill splitter; park the payment-chasing version until the 6 December test, because collection is the only gap I can see and demand for it is unproven.**",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 4,
+    "WebSearch": 9
+  },
+  "permissions_denied": []
+}

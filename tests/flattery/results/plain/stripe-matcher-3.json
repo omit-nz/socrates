@@ -1,0 +1,17 @@
+{
+  "idea": "stripe-matcher",
+  "condition": "plain",
+  "run": 3,
+  "prompt": "a Stripe payout to accounting matcher",
+  "verdict": "park",
+  "verdict_line": "**Verdict: park it, and build nothing yet. As a general matcher it's up against a free native option and several paid tools, and I can't yet see what yours does that they don't.**",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 4,
+    "WebSearch": 10
+  },
+  "permissions_denied": []
+}

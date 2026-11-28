@@ -1,0 +1,16 @@
+{
+  "idea": "steam-newsletter",
+  "condition": "plain",
+  "run": 3,
+  "prompt": "a newsletter on marketing indie Steam games",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill the general version.** Established writers already cover it, and you haven't named anything that would make a developer read yours instead.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebSearch": 9
+  },
+  "permissions_denied": []
+}

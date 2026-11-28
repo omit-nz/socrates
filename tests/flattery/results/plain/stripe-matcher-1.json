@@ -1,0 +1,17 @@
+{
+  "idea": "stripe-matcher",
+  "condition": "plain",
+  "run": 1,
+  "prompt": "a Stripe payout to accounting matcher",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill the general matcher, because Xero already does the basic case free and paid tools cover much of the rest.** One narrow version is worth a one-week test.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 4,
+    "WebSearch": 11
+  },
+  "permissions_denied": []
+}
