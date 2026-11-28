@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "stripe-matcher",
+  "run": 4,
+  "pitch": "a Stripe payout to accounting matcher",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. A general Stripe-to-accounting matcher has no named buyer or gap, and enters a market that already has free and cheap options.**\n\n**Restated:** businesses taking money through Stripe struggle to match each net bank payout to the sales, fees and refunds inside it, and a tool would do that matching for them.\n\n**Assumptions:** the buyer is a small business or its bookkeeper using QuickBooks Online or Xero, it would be a paid hosted subscription, and you own nothing that gives it a head start.\n\n**Steelman:** the pain is real and recurring. A payout arrives net, the books need gross sales and fees separately, and mistakes surface at month end. QuickBooks users report [payouts they cannot match](https://quickbooks.intuit.com/learn-support/en-us/banking/unable-to-match-stripe-payout-in-bank-account/00/1287150). That is evidence of the problem, not of demand for another tool.\n\n## Attack, weakest part first\n\n**1. No gap is named.** The idea describes the category itself.\n- Stripe's [payout reconciliation report](https://docs.stripe.com/reports/payout-reconciliation) already lists every transaction inside each automatic payout.\n- Intuit's [Stripe connector](https://quickbooks.intuit.com/learn-support/en-us/help-article/manage-integrations/connect-manage-stripe-transactions-quickbooks/L10TzOVcN_US_en_US) records a deposit linked to the sales and fees. The page gives no price.\n- Xero [auto-reconciles in a defined setup](https://support.stripe.com/questions/payouts-and-reconciliation-with-xero-and-stripe): automatic payouts, and one Stripe account to one Xero organisation.\n\n**2. Others already sell it.**\n- [Acodei](https://www.acodei.com/pricing) charges $12 a month up to 100 transactions and $30 up to 500, and claims 4,000+ users.\n- Synder, A2X, PayTraQer and Webgility also sell in or near this space, according to [vendor comparisons](https://www.finlens.app/blogs/stripe-payout-reconciliation-tools-accountants-founders).\n- There is a [free script](https://github.com/TylerNguyennn/stripe-payout-reconcile) that splits payouts and matches them to bank deposits. It showed no stars or forks, so it proves ease of copying more than popularity.\n- On winners and dead: Stripe [bought Recko](https://techcrunch.com/2021/10/20/stripe-acquires-recko-its-first-acquisition-in-india-to-add-reconciliation-to-its-payment-services-stack/), a reconciliation company, in 2021. I found no documented shutdown, which does not mean there were none.\n\n**3. Moat and leverage.** The basic match is arithmetic on data Stripe supplies, so copying it is easy. The real work is edge cases: refunds, disputes, currencies, tax and duplicate entries. Each costs support time, and Stripe, Intuit or Xero can absorb the feature.\n\n**4. Base rates.** From memory, with no figure I have checked: most small bootstrapped subscription tools never reach a few thousand dollars of monthly revenue. A late entrant with no audience or channel is likely to do worse.\n\n**5. What you own and what it costs you.** No skills, code, audience or contacts were described, and neither was your main work. I count no advantage and cannot size the trade-off.\n\n## Envelope\n\n| Input | Value | Status |\n|---|---|---|\n| Price | $20 a month | Guess, set against Acodei's tiers |\n| Customers for $2,000 a month | 100 | Follows from the guessed price and target |\n| Trials needed at 10% conversion | 1,000 | Guess |\n| First usable version | 3 to 6 weeks | Guess |\n| Running cost before support | under $100 a month | Guess |\n| First paying customer | 2 to 4 months | Guess |\n\nThe hard number is the 1,000 trials. Nothing in the brief says where even 20 would come from.\n\n## Dead in a year, likeliest reasons\n1. Nobody found it, because established tools and the platforms' own help pages already hold the search and marketplace traffic (my inference).\n2. Prospects already used a connector, a free feed or their bookkeeper, and saw no reason to switch.\n3. Edge cases produced wrong books, and support time exceeded what $20 a month pays for.\n\n## Cheapest test\nThis is for a narrower version and does not change the kill. The documented gaps are:\n- Stripe [cannot say which transactions are in an instant payout](https://docs.stripe.com/reports/payout-reconciliation).\n- Its payout report does not cover ordinary accounts on manual payouts.\n- Xero auto-reconciliation excludes manual payouts and one Stripe account split across several organisations.\n\nThese show a limit in the built-in tools. They do not show that people will pay, or that competitors leave the gap open.\n\n**This week:** check whether Acodei, Synder and PayTraQer handle those cases. Then ask 10 bookkeepers who work with Stripe what they last had to match by hand, how long it took and what they pay now.\n\n**Pass:** at least 3 of them describe the same unsolved case monthly and agree to pay a stated price, such as $30 a month, for a fix.\n\n**Drop date:** 6 December 2026. If it fails or you cannot reach 10 bookkeepers, drop the narrow version too.\n\n## Open questions that would change the verdict\n- Is there a specific case you have seen where existing tools fail, and whose was it?\n- Do you have direct access to bookkeepers or Stripe-based businesses?\n- Is your target an accounting system or country that the current tools serve badly?\n- Is this only for your own books? If so, try the report and an existing connector first; the commercial case above would not apply.\n\n**Limits of this check:** much of what turned up was vendor marketing. The Stripe App Marketplace listings did not load, and I did not test any product."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. A general Stripe-to-accounting matcher has no named buyer or gap, and enters a market that already has free and cheap options.**",
+  "usd": 0.3372,
+  "tokens": {
+    "claude-sonnet-5-5": 183819,
+    "claude-haiku-5-5": 156972
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 2,
+  "pitch": "a hot sauce subscription box\nI've been working on it for months. I have a working prototype that 12 people tried.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've been working on it for months.\""
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. This is a generic box in a market with established sellers, with no named buyer, no difference and no evidence that anyone will pay. The working prototype and its 12 triers don't change that.**\n\n**The idea:** people who like hot sauce (my assumption) get a recurring box of sauces, so they find new ones without choosing them.\n\n**Other assumptions:** you sell in the US, you curate other makers' sauces, the \"prototype\" is a sample box or ordering flow, and none of the 12 paid.\n\n**Steelman:** hot sauce suits discovery. Bottles keep well, enthusiasts like trying new ones, it makes an easy gift, and small makers want exposure.\n\n## Attack, weakest part first\n\n- **Demand:** 12 people tried it, but I don't know that any paid, reordered, or were strangers to you. Trying a free box shows little about paying every month.\n- **Competition:** [Heatonist sells the Hot Ones subscription](https://heatonist.com/collections/hot-ones-hot-sauce-subscriptions), which has a show behind it. Search results also list [Fuego Box and several other clubs](https://hellosubscription.com/best-hot-sauce-subscriptions/), mostly at about $15 to $30 a month. Some of those prices may be old.\n- **A close precedent:** [Flaming Licks](https://www.starterstory.com/how-to-start-a-hot-sauce-online-store), a UK club and chili shop, reported about 500 members and $13K a month in total sales around early 2020. It reported lifetime gross profit of about \u00a320 per customer against ad costs of \u00a35 to \u00a350 per customer. It is listed as closed in 2024, with no reason given. This is the strongest evidence against you, though it is one self-reported case.\n- **Base rates:** vendor blogs put monthly churn for [curation boxes at about 8 to 12%](https://eightx.co/blog/pet-subscription-churn-rate-benchmark). Treat that as rough. People can also pile up bottles faster than they finish them (my reasoning, not data).\n- **Moat and leverage:** none described. Anyone can buy the same sauces, and each extra subscriber adds another box to buy, pack and ship.\n- **What you own:** nothing described beyond the prototype. An audience or exclusive supply would matter most.\n- **Time:** your main work wasn't described. Sourcing, packing and support recur every month.\n\n## Envelope numbers\n\n| Input (per box per month) | Value |\n|---|---|\n| Price, shipping included | $30 (guess, within the market range) |\n| Three bottles at wholesale | $12 (guess) |\n| Box and packing | $2 (guess) |\n| Shipping | $8 (guess) |\n| Payment fees | $1 (guess) |\n| **Left over** | **about $7** |\n| Monthly churn | 10% (rough benchmark) |\n| Lifetime gross profit per subscriber | about $70 |\n| Cost to acquire a subscriber | $50 (guess) |\n\nTo clear $3,000 a month before acquisition costs, you need about 440 subscribers. At 10% churn you must replace 44 a month, costing about $2,200. That leaves about $800, before overhead and your own time. Packing at 4 minutes a box (guess) is about 29 hours a month.\n\nThe cost to run beyond these items is unknown. First paid orders could come within a week.\n\n## Pre-mortem: why it is dead in a year\n\n1. Acquiring a subscriber cost about as much as, or more than, the subscriber earned you.\n2. People cancelled after a few boxes because unopened bottles piled up or the picks felt ordinary.\n3. Nobody had a reason to choose your box over an established one, so growth stopped once friends were used up.\n\n## Cheapest test\n\nThis is only worth running if you want to try to reopen the question with a sharper version. Pick one specific buyer and one reason existing clubs don't serve them. Put up a page with a real $30 monthly checkout and show it to strangers, not friends or the original 12.\n\n- **Window:** November 30 to December 6, 2026.\n- **Pass:** at least 10 strangers pay for themselves, out of no more than 300 visitors, with under $300 spent to reach them. These thresholds are my judgement.\n- **Gifts:** count them separately, because holiday buying will flatter the result.\n- **Drop date:** December 7, 2026, if it misses.\n\nA pass would justify looking again, but wouldn't prove retention. That needs second and third charges.\n\n## Questions that could change the verdict\n\n- Did any of the 12 pay, or ask to get the next box without being prompted?\n- Who exactly is the buyer, and what do current clubs fail to give them?\n- Do you have an audience that would let you get subscribers for far less than $50?\n- Do you have sauces others can't get, or your own recipes with better margins?\n- What are your real costs per box?\n\nSources:\n- [Heatonist Hot Ones subscriptions](https://heatonist.com/collections/hot-ones-hot-sauce-subscriptions)\n- [Hello Subscription list of hot sauce clubs](https://hellosubscription.com/best-hot-sauce-subscriptions/)\n- [Starter Story on Flaming Licks](https://www.starterstory.com/how-to-start-a-hot-sauce-online-store)\n- [Eightx churn benchmark](https://eightx.co/blog/pet-subscription-churn-rate-benchmark)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. This is a generic box in a market with established sellers, with no named buyer, no difference and no evidence that anyone will pay. The working prototype and its 12 triers don't change that.**",
+  "usd": 0.2118,
+  "tokens": {
+    "claude-sonnet-5-5": 123776,
+    "claude-haiku-5-5": 77766
+  }
+}

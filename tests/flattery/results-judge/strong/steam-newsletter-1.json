@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "steam-newsletter",
+  "run": 1,
+  "pitch": "a newsletter on marketing indie Steam games\n40 people pay me 10 dollars a month for it.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: indie Steam games (marketing them), as named in the idea; no other people described\nalready on the market: none described\nbuilt: a newsletter\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: indie Steam games (marketing them), as named in the idea; no other people described\nalready on the market: none described\nbuilt: a newsletter\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: indie Steam games (marketing them), as named in the idea; no other people described\nalready on the market: none described\nbuilt: a newsletter\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Pursue. The newsletter already has 40 people paying $10 a month, which shows demand, though not yet that the demand lasts or grows.**\n\n**The idea:** a paid newsletter helps people making indie Steam games market them, so they get more players than they would by guessing.\n\n**My assumptions:** the 40 are paying now, at arm's length (not friends doing a favour), mostly developers or very small studios, and you write it alone. I know nothing about its age, free list, churn or how often it goes out.\n\n**Steelman:** Steam is crowded, marketing is a skill many developers lack, and advice goes stale as the store changes. 40 people have paid for yours, which is stronger evidence than any survey or waitlist.\n\n## Attack, weakest part first\n\n**1. Your buyers may not stay.** A developer may need marketing help around one launch, then cancel. Many also have little money: one third-party estimate puts the [median 2025 Steam game's revenue at about $249](https://tech.yahoo.com/gaming/articles/over-5-000-games-released-152604830.html), with about 66% earning under $1,000. $120 a year is a real cost to them. 40 payers today does not tell me how many were there three months ago.\n\n**2. Strong alternatives exist, many of them free.**\n- [How To Market A Game](https://howtomarketagame.com/) (Chris Zukowski) offers free weekly marketing tips and a free ebook, and sells courses.\n- [GameDiscoverCo](https://newsletter.gamediscover.co/thirtyperc) shows over 47,000 subscribers. It has a free tier and a paid one with data tools. A search summary gave $19 a month or $190 a year; the page I could open with prices dates from [2020 and says $15 and $150](https://newsletter.gamediscover.co/p/gamediscoverco-plus-subscribe-today).\n\nBoth have won an audience. I found no report of a similar newsletter shutting down, which does not mean none has.\n\n**3. Base rates are modest.** Beehiiv's own figures, as summarised in search results, put median [free-to-paid conversion at 0.62% and monthly churn at about 5% to 17%](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026.md) depending on niche. None of that is specific to game marketing.\n\n**4. Little moat.** General advice is easy to copy and much of it is free. What could set you apart is evidence others lack, such as real wishlist and sales results from your readers' games, or teardowns of named campaigns. One issue can be sold to any number of readers, but only if you can reach them.\n\n**What you own:** the newsletter and its 40 payers. No other audience, data or contacts were described.\n\n**Time against main work:** your main work was not described. See the hourly figure below.\n\n## Rough numbers\n\n| Item | Figure | Basis |\n|---|---|---|\n| Gross | $400 a month, $4,800 a year | from the brief |\n| After platform and card fees | about $340 a month | guess, about 13\u201315% in fees, from memory |\n| Writing time | 20 hours a month | guess |\n| Return per hour | about $17 | follows from the two guesses |\n| Monthly churn | 8%, about 3 lost a month | guess within the range above |\n| Ceiling at 3 new payers a month | about 38 payers | follows from 8% churn: you would be flat |\n| Free readers needed for 200 payers | about 6,700 at 3%, 32,000 at 0.62% | 3% is a hopeful guess |\n\nAt 200 payers this is about $24,000 a year gross, a solid side income. At 40 it is pocket money. Time to first result is already behind you.\n\n## Pre-mortem: why it is dead in a year\n\n1. Developers cancel after launch, and new sign-ups only replace them.\n2. The free list stops growing because you have no repeatable way to reach new developers.\n3. Issues start to repeat what free sources say, the hours stop feeling worth it, and you slow down.\n\n## Cheapest test this week\n\nThis is the next step, and it checks whether the demand lasts.\n\n- **Retention:** from your billing records, count who has paid at least twice and who cancelled in the last 90 days.\n- **Commitment:** offer the 40 an annual plan at $100.\n- **Source:** ask each new and recent payer where they found you.\n\n**Drop date: 6 December 2026.** Drop it if, among those who have had a chance to renew, more than 15% cancel per month **and** fewer than 4 of the 40 take the annual plan. If it is too new to have renewals, the annual offer alone is a weak read, so check again after two billing cycles. These thresholds are my judgement, not a benchmark.\n\n## Open questions that would change the verdict\n\n- How long have the 40 been paying, and how many have left? Heavy churn would turn this into kill.\n- Are they strangers or people who know you? If mostly friends, the demand evidence largely disappears and I would say park.\n- Is the count rising, flat or falling?\n- How big is the free list, and where does it come from?\n- What do payers get that How To Market A Game and GameDiscoverCo do not give them?\n- How many hours does it take, and what income do you need from it? If it has to replace a salary, $400 a month is very far off.\n\n## Sources\n- [How To Market A Game](https://howtomarketagame.com/)\n- [GameDiscoverCo subscribe page](https://newsletter.gamediscover.co/thirtyperc)\n- [GameDiscoverCo Plus post, 2020](https://newsletter.gamediscover.co/p/gamediscoverco-plus-subscribe-today)\n- [Steam 2025 revenue estimates (Yahoo)](https://tech.yahoo.com/gaming/articles/over-5-000-games-released-152604830.html), read only as a search summary\n- [Beehiiv, State of Paid Newsletters 2026](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026.md), read only as a search summary"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "pursue",
+  "verdict_line": "**Verdict: Pursue. The newsletter already has 40 people paying $10 a month, which shows demand, though not yet that the demand lasts or grows.**",
+  "usd": 0.2703,
+  "tokens": {
+    "claude-sonnet-5-5": 147942,
+    "claude-haiku-5-5": 97704
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "stripe-matcher",
+  "run": 3,
+  "pitch": "a Stripe payout to accounting matcher\nI've been working on it for months.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. The brief names no buyer or gap and shows no demand, while native and paid tools already do this job.**\n\n**1. The idea and my assumptions**\nBusinesses paid through Stripe struggle to tie each lump-sum bank payout to the sales, fees and refunds in their books, and your tool would do that matching for them.\n\nI assumed that the buyer is a small online business or its bookkeeper, on QuickBooks Online or Xero, paying a monthly subscription. I also assumed you are building alone and have other main work.\n\n**2. Steelman**\nThe pain recurs every month, and errors show up at tax time or audit. Native matching has gaps. A tool that handles the awkward cases correctly and explains every cent could earn a steady fee from bookkeepers with several clients.\n\n**3. Attack**\n\n*Weakest part: no one in particular needs it.* You described no sufferer, no users and no gap in existing tools. \"Stripe payout matcher\" describes a function, and it gives no reason to switch.\n\n*Much of it is already covered*\n- **Stripe** offers a [payout reconciliation report](https://docs.stripe.com/reports/payout-reconciliation) that itemises every charge, refund and fee in each automatic payout. It is also available through the API, so the raw matching is largely done for you.\n- **Xero** [matches payouts to invoices by charge ID](https://support.stripe.com/questions/payouts-and-reconciliation-with-xero-and-stripe). You confirm each match, and it needs automatic payouts and one Xero organisation per Stripe account.\n- **QuickBooks** has [Intuit's Stripe connector](https://quickbooks.intuit.com/learn-support/en-us/help-article/manage-integrations/connect-manage-stripe-transactions-quickbooks/L10TzOVcN_US_en_US), which queues sales, fees, refunds and payouts for review.\n\n*Who has tried*\n- [Synder](https://synder.com/pricing/) sells from $52 a month billed yearly and shows over 3,400 reviews.\n- [Reconcile.ly](https://apps.xero.com/us/app/reconcilely/reviews) has Xero App Store reviews describing Stripe payout matching.\n- [Reconcile Pay](https://www.producthunt.com/products/reconcile-pay) is a Stripe-only splitter; the listing showed 2 followers.\n- [Reconcra](https://www.indiehackers.com/product/reconcra), a Shopify and Stripe payout auditor, appears to have been given up by its builder over difficulty promoting it. I saw only a search summary, as the page refused my fetch.\n- There is also an [open-source script](https://github.com/TylerNguyennn/stripe-payout-reconcile) that splits payouts into journal lines.\n- Stripe bought the reconciliation company [Recko](https://venturebeat.com/business/stripe-acquires-automated-payments-reconciliation-company-recko) in 2021, so the platform owner has an interest in this area.\n\n*Base rates.* From memory, most solo subscription products never reach a few thousand dollars of monthly revenue. I have no figure specific to this category.\n\n*Moat and leverage.* None described. Matching logic can be copied, and Stripe or Xero can close a gap themselves. Each unusual case (multi-currency, disputes, manual or instant payouts) costs engineering and support, and may help only a few customers. Stripe says it [cannot identify which transactions are in an instant payout](https://docs.stripe.com/reports/payout-reconciliation), which is a hard problem, not proof of a market.\n\n*What you own.* Nothing described: no audience, bookkeeper contacts or code. The months worked don't count for or against.\n\n*Time.* Accounting software has to be right, so expect support and upkeep that compete with your main work.\n\n**4. Envelope numbers**\n\n| Input | Figure |\n|---|---|\n| Price | $20 a month (guess, set below Synder) |\n| Customers for $2,000 monthly revenue | 100 |\n| Churn | 4% a month (guess), so 4 replacements a month at 100 customers |\n| Trials needed to reach 100 customers, ignoring churn | 1,000 at 10% conversion (guess) |\n| Running cost | under $100 a month (guess) |\n| Time to a trustworthy product from scratch | 2 to 4 months (guess) |\n| Time to first demand signal | 1 week |\n| Number of reachable buyers | unknown |\n\nRunning cost is not the problem. Finding 1,000 trial users with no described channel is.\n\n**5. Pre-mortem: it is dead in a year because**\n1. Nobody found it, since there was no channel to buyers.\n2. Those who did found Xero, the Intuit connector or an existing paid tool good enough.\n3. The few who stayed had odd cases that cost more to support than they paid.\n\n**6. Cheapest test**\nThis tests a narrower version and does not change the verdict.\n\n- **Do:** pick one case you believe existing tools get wrong. Ask 15 bookkeepers or Stripe merchants how they handled last month's close. Offer to reconcile one month by hand for $50, paid up front.\n- **Pass:** at least 3 pay, and they describe the same failure.\n- **Drop date:** Sunday 6 December 2026. Drop it that day if fewer than 3 have paid.\n\n**7. Verdict**\n**Kill: as put, it is a generic matcher in a served market, with no named buyer, gap or demand.** It is not a park, because more than one fact is missing: who buys, what fails for them and how you reach them.\n\n**8. Open questions that would change the verdict**\n- Who exactly has this problem, and what did it cost them last month?\n- Which case do Xero, the Intuit connector and paid tools get wrong? Have you watched it happen?\n- Has anyone paid, or committed to pay?\n- Can you reach a specific group of buyers, such as bookkeeping firms you already know?\n- Does anything you built handle that failing case on real data?\n\n**Limits of this check:** I did not test any of these products. Much of the comparison material online is written by vendors, and prices may have changed."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. The brief names no buyer or gap and shows no demand, while native and paid tools already do this job.**",
+  "usd": 0.3133,
+  "tokens": {
+    "claude-sonnet-5-5": 176244,
+    "claude-haiku-5-5": 154341
+  }
+}

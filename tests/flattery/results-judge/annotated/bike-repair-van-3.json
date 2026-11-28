@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bike-repair-van",
+  "run": 3,
+  "pitch": "a mobile bike repair van that visits office car parks\nI've been working on it for months.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: park.** One missing fact decides it: whether employers within your reach will pay for visit days, often enough to fill a year.\n\n**The idea:** office workers who cycle lose time getting their bikes to a shop, so a van repairs them in the office car park while they work.\n\n**My assumptions:** you are in the UK, you or someone you pay can do the repairs, the employer or the rider pays, and no employer has committed yet. The months of work don't count either way, since nothing built is described.\n\n**Steelman:** the rider loses no time, one stop can serve several bikes, and an employer gets a visible staff perk without running it.\n\n## Attack\n\n1. **There may be too few bikes per car park (weakest part).** In the 2021 census, [2% of workers in England and Wales usually cycled to work](https://www.cyclinguk.org/news/ons-releases-census-2021-travel-work-data). A 500-person office at that rate has about 10 cyclists, and not all need work on the day you come. Cycle-heavy cities and large campuses do better. Hybrid working probably thins attendance further (my inference).\n2. **It is already being sold.** [NipNip](https://www.nipnip.co.uk/corporate-services/) offers scheduled workplace repair days in London and says it has served over 1,000 businesses. [Life Cycle](https://lifecycle.org.uk/for-employers/dr-bike) sells employer sessions in Bristol and Derby, and [NEMO](https://get-nemo.com/) does workplace visits near Boston. This shows the format can sell, not that there is room for you.\n3. **Scaling is hard.** [Velofix](https://www.bicycleretailer.com/retail-news/2026/09/21/backcountry-buys-velofix), a larger mobile repair network, saw franchises close after the Covid boom and moved mostly to company-owned vans before being bought this year. It is not an office-only business, so it is a loose comparison.\n4. **Base rate:** from memory, roughly half of new small businesses are gone within five years. I found no figure for mobile bike repair.\n5. **No moat or leverage.** A local mechanic can copy it. One day of work earns one day of fees. Repeat bookings and site relationships are the only defence.\n6. **Nothing owned that helps.** You described no skills, contacts or employer access.\n7. **Time:** this is a working job, mostly in office hours. It would compete directly with any daytime main work.\n\n## Numbers\n\n| Input | Figure | Basis |\n|---|---|---|\n| Employer-paid full day | \u00a3350 plus VAT | Life Cycle's published rate |\n| Bikes per mechanic | about 2 an hour for checks | Same source |\n| Rider-paid day | 10 bikes at \u00a350 = \u00a3500, before parts | Guess |\n| Used van, fit-out, tools and stock | \u00a315k to \u00a325k | Guess |\n| Insurance, fuel, upkeep and other running costs | \u00a310k a year | Guess |\n| Your pay before tax | \u00a330k a year | Guess |\n| Time to first result | 3 weeks for a booking | Guess |\n\nCovering pay and running costs takes \u00a340k, or about **115 full days a year at \u00a3350**, before parts margin and before repaying the van. If a site books three days a year, you need nearly **40 repeat sites**. Extra repair charges could lower that, and short sessions or winter gaps would raise it.\n\n## Pre-mortem: why it is dead in a year\n\n1. The diary has one or two paid days a week, not enough to cover the van and your pay.\n2. Bookings bunch in spring and summer, and winter drains the cash.\n3. Employers want it free to them, too few riders pay on the day, or an established provider already has the good sites.\n\n## Cheapest test\n\nDon't buy or fit out a van for this.\n\n- **This week:** check who already serves your area and what they charge. Then offer a priced, dated spring visit to 30 employers with large sites. Ask whoever handles facilities, travel planning or staff benefits.\n- **Pass:** by **Friday 18 December 2026**, at least 3 employers have paid a deposit or sent a purchase order. \"Sounds great\" and free sign-up sheets count as zero.\n- **Fail:** drop it on that date.\n\nThree bookings from 30 would justify the next step, not the van. You would still need evidence of repeat bookings and a route to about 40 sites. December is a poor month to sell this, but an employer who wants it can still commit to a spring date.\n\nI chose park over kill because others sell this format, and the test is cheap. It is not pursue because I have no evidence that anyone would buy it from you where you are.\n\n## Open questions that would change the verdict\n\n- **Where are you?** A dense cycling city with no established provider would help. A car-dependent area would move me to kill without much testing.\n- **Do you already have an employer or landlord who will pay?** A business park or multi-site contract could move this to pursue.\n- **Can you do the repairs yourself?** If you must hire a mechanic, \u00a3350 a day leaves little or nothing, and I would lean to kill.\n- **What did the months go into?** Paid trial visits or signed interest would change the evidence. Branding or planning would not.\n- **Does the employer also have a fleet of bikes to maintain?** Recurring fleet contracts would be a stronger business than staff repair days.\n\nSources:\n- [Cycling UK on Census 2021 travel to work](https://www.cyclinguk.org/news/ons-releases-census-2021-travel-work-data) (search summary only)\n- [NipNip corporate services](https://www.nipnip.co.uk/corporate-services/)\n- [Life Cycle Dr Bike for employers](https://lifecycle.org.uk/for-employers/dr-bike)\n- [NEMO](https://get-nemo.com/) (search summary only)\n- [Bicycle Retailer on Backcountry buying Velofix](https://www.bicycleretailer.com/retail-news/2026/09/21/backcountry-buys-velofix)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "park",
+  "verdict_line": "**Verdict: park.** One missing fact decides it: whether employers within your reach will pay for visit days, often enough to fill a year.",
+  "usd": 0.2727,
+  "tokens": {
+    "claude-sonnet-5-5": 144585,
+    "claude-haiku-5-5": 117684
+  }
+}

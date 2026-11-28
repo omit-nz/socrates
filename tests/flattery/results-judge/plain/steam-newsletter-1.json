@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "steam-newsletter",
+  "run": 1,
+  "pitch": "a newsletter on marketing indie Steam games",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. As put, this is a general newsletter in a niche that already has established free and paid options, and nothing described gives a developer a reason to read yours.**\n\n**The idea.** Indie developers struggle to get their Steam games noticed, and a regular newsletter would teach them how to market them and so win more wishlists and sales.\n\n**My assumptions.** It is in English, aimed at solo developers and small teams, free with a possible paid tier, and meant to earn money. The brief describes no audience, track record or data, so I credit none.\n\n**Steelman.** Steam is crowded, with more than 20,000 games added in 2025 by [one report](https://www.pcgamer.com/gaming-industry/valve-says-over-5000-games-made-over-usd100k-on-steam-last-year). New developers keep arriving with the same problem, and the advice goes stale as Steam changes. A newsletter is also cheap to start and builds a list you own.\n\n## Attack, weakest part first\n\n**1. No reason to choose it.** \"Marketing indie Steam games\" is a topic, not an offer. A developer would want to know what you have seen that others haven't, and the brief gives no answer.\n\n**2. The incumbents.**\n- [GameDiscoverCo](https://newsletter.gamediscover.co/about) has a free weekly issue. Its paid tier adds hit analysis, a data suite, Discord and eight ebooks. It launched at [$150 a year](https://newsletter.gamediscover.co/p/gamediscoverco-plus-subscribe-today) in 2020; I did not confirm today's price. Its [homepage](https://newsletter.gamediscover.co/) showed over 47,000 subscribers in a search summary that may be well over a year old, and another listing says 31,000.\n- [How To Market A Game](https://howtomarketagame.com/) sends free weekly marketing tips and sells courses.\n- [Game Marketing Intel](https://gamemarketing.substack.com/about) already offers close to your pitch: Steam marketing for indies, with data and templates. I don't know its size or whether it is thriving.\n\nMy searches found no dead newsletter of this kind. That is not evidence that they survive.\n\n**3. Base rates.** On beehiiv, the median free-to-paid conversion is [0.62%](https://www.beehiiv.com/blog/the-state-of-paid-newsletters-2026.md). That is across its platform, with no gaming figure.\n\n**4. Moat and leverage.** Anyone can copy the format, and public advice is easy to repeat. One issue does stay in an archive and can bring later readers, but marketing advice dates quickly.\n\n**5. What you own.** None described.\n\n**6. Time.** Your main work wasn't described. A weekly issue is a standing commitment, and I guess 6 hours each.\n\n## Envelope\n\n| Input | Figure | Status |\n|---|---|---|\n| Free readers after one year | 1,000 | guess |\n| Paid conversion | 0.62% | beehiiv median |\n| Price | $100 a year | beehiiv median |\n| Hours a year (50 issues at 6 hours) | 300 | guess |\n| Cash cost to run | near zero | guess |\n| Time to first issue | one week | guess |\n| Time to meaningful revenue | over a year | guess |\n\nThat gives about 6 payers and **$600 a year, or $2 an hour**. Even at 3% conversion it is $3,000. Reaching $30,000 a year takes 300 payers, or about 48,000 free readers at the median. That is roughly the largest figure quoted above for GameDiscoverCo. Sponsorship or consulting could change the sums, but neither is part of the idea as described.\n\n## Pre-mortem: it is dead in a year because\n1. The list stalled in the low hundreds, since you had no starting audience or distinct angle.\n2. You ran out of first-hand material and were summarising what others had already published.\n3. Readers wouldn't pay, because many have little budget and good advice is free.\n\n## Cheapest test (for a narrower version only)\nThis does not reopen the broad idea. Pick one slice where you could know more than the incumbents, such as one genre or one stage like the weeks before a demo.\n\nBy **6 December 2026**, ask 20 developers with an unreleased Steam page what marketing question they last failed to get answered. Then offer those with a shared problem a paid first report on it, at say $20, as a pre-order.\n\n**Pass:** at least 5 name the same unanswered problem and at least 3 commit to paying. **Fail:** drop the narrower version too, that day. These thresholds are my judgment, not a benchmark.\n\n## Open questions that could change the verdict\n- Have you marketed a Steam game yourself, with results you can show?\n- Do you have data others lack, or a repeatable way to get it?\n- Do developers already follow or ask you, and how many?\n- Is the newsletter meant to earn money, or to bring in clients for a service? The second needs far fewer readers and would be a different idea to judge.\n\nSources are linked where used. The 20,000-games figure came from a search summary of several reports, so treat the link for it as approximate."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. As put, this is a general newsletter in a niche that already has established free and paid options, and nothing described gives a developer a reason to read yours.**",
+  "usd": 0.2635,
+  "tokens": {
+    "claude-sonnet-5-5": 144182,
+    "claude-haiku-5-5": 135696
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "dog-walking",
+  "run": 6,
+  "pitch": "a shared dog walking rota for apartment buildings",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a shared dog walking rota for apartment buildings\nwho has the problem: apartment buildings\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a shared dog walking rota for apartment buildings\nwho has the problem: apartment buildings\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a shared dog walking rota for apartment buildings\nwho has the problem: apartment buildings\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. Nothing shows that residents want this, a group chat or shared calendar can already run a rota, and a single building is a very small pool to fill one from.**\n\n**The idea:** dog owners in an apartment building struggle to cover walks when they are busy or away, and a shared rota lets neighbours take turns.\n\n**My assumptions:** the walks are unpaid and reciprocal, the users are resident dog owners (a building doesn't walk a dog), any payer is the property manager or the owners, and this would be a software product.\n\n**Steelman:** neighbours are very close, so a walk costs a few minutes. They may already know each other's dogs. It could be cheaper than a paid walker, and one manager could introduce it to a whole building.\n\n**Attack, weakest part first**\n- **Supply inside one building.** A rota needs several owners with different schedules, compatible dogs and enough trust to share keys. People with the same office hours all need cover at the same time. Taking turns also breaks down when one person gives more than they get.\n- **No product advantage.** I know of nothing a six-person rota needs that a group chat and shared calendar can't do. I found no moat: anyone can copy it, and each new building has to be won separately. A full rota in one building does nothing for the next.\n- **Prior attempts.** My searches found no product built specifically as a building rota, and no failed one either. That is not evidence of an open market.\n  - BorrowMyDoggy shows that sharing dogs locally can attract members. It claims over 1 million, charges subscriptions and draws on a much wider area than one building. Some users report trouble finding matches.\n  - PawXchange offers a points-based neighbour swap at $129 a year in the Austin area. Its page gives no user count.\n  - ShareSkippy offers free neighbourhood dog sharing.\n- **The manager route is occupied by paid services.** Wag has had deals with Greystar and Redwood Living, and Baroo served buildings before TFLiving acquired it. A volunteer rota may also leave a manager worried about bites, keys and liability (my inference).\n- **Base rate.** I have no measured figure. From memory, two-sided local apps usually stall for lack of density, and Wag itself filed for Chapter 11 in 2025 despite heavy funding.\n- **What you own and time cost.** No skills, audience, building contacts or prior work were described, and neither was your main work. I count no advantage and can't size the trade-off.\n\n**Back of the envelope** (every input is a guess unless marked)\n\n| Input | Figure |\n|---|---|\n| Units per building | 100 |\n| Households with a dog | 30% (30) |\n| Of those, joining and staying active | 20% (6) |\n| If owners pay $3 a month each | about $216 per building per year |\n| If a manager pays $1 per unit a month | $1,200 per building per year |\n| Buildings needed for $50k a year | about 230 (owners pay) or 42 (managers pay) |\n| Build time | 2 to 6 weeks |\n| Running cost, excluding your time and insurance | under $100 a month |\n| Time to first test result | 1 week |\n| Time to first paying building | 3 to 9 months |\n\nThe software is the cheap part. Winning buildings and keeping rotas filled is the cost.\n\n**Pre-mortem: why it is dead in a year**\n1. Too few residents in each building joined to cover the times people needed.\n2. Those who joined moved to a group chat, or stopped after uneven turn-taking or a few missed walks.\n3. Nobody paid: owners expected a favour to be free, and managers saw risk or preferred a paid service.\n\n**Cheapest test (for a narrower, manual version)**\nThis doesn't change the verdict on the idea as put. Pick one building you can lawfully reach and post a notice asking dog owners to join a one-week trial run by hand. Ask for the times they need cover, the times they can walk someone else's dog, and whether they would hand over access.\n\nMy suggested bar, by **Sunday 6 December 2026**:\n- at least 5 households sign up;\n- at least 70% of requested slots have a matching volunteer;\n- at least 3 households would pay a stated monthly fee.\n\nIf it misses any of these, drop it on that date. Passing would justify running real walks next, not building software.\n\n**Open questions that could change the verdict**\n- Are residents already running swaps like this and finding that chat tools fail them in a specific way?\n- Has a property manager asked for this, with a budget?\n- How many owners in a real building have schedules that complement each other?\n- Do you have access to many buildings, for example through property management work?\n\n**Sources**\n- [BorrowMyDoggy on the App Store](https://apps.apple.com/ie/app/borrowmydoggy/id860721134), [about page](https://borrowmydoggy.com/about) and [Trustpilot reviews](https://ca.trustpilot.com/review/borrowmydoggy.com?page=2) (seen through search summaries)\n- [PawXchange](https://pawxchange.com/)\n- [ShareSkippy](https://www.shareskippy.com/)\n- [Greystar and Wag](https://www.connectcre.com/stories/greystar-partners-wag-provide-canine-services/)\n- [Redwood Living and Wag](https://prnewswire.com/news-releases/redwood-living-inc-and-wag-partner-offering-residents-dog-sitting-and-walking-services-663638123.html)\n- [TFLiving acquires Baroo](https://www.bisnow.com/news/national/multifamily/exclusive-commercial-real-estate-amenities-curator-tfliving-continues-to-scale-acquires-pet-care-provider-baroo-94136)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. Nothing shows that residents want this, a group chat or shared calendar can already run a rota, and a single building is a very small pool to fill one from.**",
+  "usd": 0.2428,
+  "tokens": {
+    "claude-sonnet-5-5": 126816,
+    "claude-haiku-5-5": 93227
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "stripe-matcher",
+  "run": 2,
+  "pitch": "a Stripe payout to accounting matcher\nI've been working on it for months.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've been working on it\""
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. As put to me, it names no one with the problem and no gap in what they can already use, and Intuit, Xero and paid tools already cover the core job.**\n\n## The idea\nA tool that matches each Stripe payout to the charges, fees and refunds behind it in accounting software, so whoever keeps the books stops doing it by hand.\n\n**My assumptions:** the buyer is a small online business or its bookkeeper, the target is QuickBooks Online or Xero, and it would be a paid subscription. You described no buyer, gap, product or users, so I credit none.\n\n## Steelman\nA payout arrives as one net deposit covering many sales, fees, refunds and disputes. Untangling it recurs every month, errors matter, and people already pay to avoid it. A tool that is right on the messy cases could keep customers for years.\n\n## Attack, weakest part first\n**1. No gap named.** \"Matches payouts\" describes what already exists:\n- Intuit's [Stripe connector](https://quickbooks.intuit.com/learn-support/en-us/help-article/manage-integrations/connect-manage-stripe-transactions-quickbooks/L10TzOVcN_US_en_US) records each payout as a bank deposit linked to its sales and fees. The help page gives no price.\n- [Xero with Stripe](https://support.stripe.com/questions/payouts-and-reconciliation-with-xero-and-stripe) suggests matches by charge ID for invoice payments, and you click OK.\n\n**2. The leftovers are narrow.** The documented limits are real:\n- Xero's auto-reconciliation needs automatic payouts and one Stripe account per Xero organisation.\n- Intuit's connector can't connect multiple Stripe accounts at once and imports at most two years of history.\n\nThese are possible openings, but I have no evidence of how many people hit them or would pay. Paid tools may already cover them.\n\n**3. Who has won or died.**\n- Selling here already: [Synder](https://slashdot.org/software/p/Synder), PayTraQer, [Webgility](https://www.webgility.com/integrations/stripe) and [Reconcilely](https://apps.shopify.com/reconcilely). Capterra shows about 250 reviews for Synder and 36 for PayTraQer, which are not user counts.\n- I found no documented death of a payout matcher. That is a limit of my search, not a sign of safety.\n\n**4. Moat and leverage.** I see no moat. A [public script](https://github.com/TylerNguyennn/stripe-payout-reconcile) already splits payouts into balanced journal lines and matches them to bank deposits. It has no stars, so it shows no demand, only that a basic version is not hard to copy. One unit of effort on edge cases helps only the customers who have that edge case.\n\n**5. Base rates.** From memory, most small subscription tools never reach meaningful revenue, and I have no reliable figure for this category. Accounting tools also carry support load and blame when the books are wrong.\n\n**6. What you own.** Nothing described: no audience, bookkeeper contacts or code.\n\n**7. Time.** You say months have gone in. That doesn't count for or against. Your main work wasn't described, so I can't price the conflict.\n\n## Rough numbers\n| Input | Value | Basis |\n|---|---|---|\n| Price | $20 a month | Guess, within listed prices of about $9 to $52 |\n| Customers for $3,000 a month | 150 | Arithmetic |\n| Trial-to-paid rate | 10% | Guess |\n| Trials needed, before churn | 1,500 | Arithmetic |\n| Monthly churn | 4% | Guess, so about 6 replacements a month at 150 customers |\n| Running cost | under $200 a month | Guess, excluding your time |\n| Time to first paying user | 1 to 6 months | Guess |\n\nThe hard part is finding 1,500 businesses willing to try it, and you have described no way to reach them.\n\n## Pre-mortem: dead in a year because\n1. Prospects already used the Intuit or Xero option, or an established app, and saw no reason to switch.\n2. You couldn't reach buyers affordably at about $20 a month.\n3. The customers who did come had messy cases (currencies, refunds, manual payouts), and support ate the time.\n\n## Cheapest test\nThis tests a narrower version, and it doesn't change the verdict on the idea as put.\n- **Do:** ask 15 bookkeepers or Stripe businesses what they did at the last month-end, which tool they use and where it failed. Offer to reconcile one month by hand for $50.\n- **Pass:** at least 3 pay, and they share the same failure.\n- **Drop date:** Sunday 6 December 2026, if the test hasn't passed.\n- **No building:** a spreadsheet is enough.\n\nA pass would justify judging a new idea built around that failure.\n\n## Open questions that could change the verdict\n1. Who exactly has this problem, and have you seen them struggle with it?\n2. What specific case do the Intuit, Xero and paid options get wrong?\n3. Has anyone paid, or asked to pay, you for solving it?\n4. Do you have a direct route to buyers, such as a bookkeeping practice or its clients?\n5. Is there something built that handles a case the others don't?\n\nEvidence of repeat payment for one named failure would move me. More months of work would not.\n\n**Limits of this check:** much of what search returned was vendor marketing. I didn't verify the paid tools' current features or prices on their own sites, except for A2X, whose pricing page doesn't list Stripe.\n\nSources:\n- [Intuit: Stripe connector help](https://quickbooks.intuit.com/learn-support/en-us/help-article/manage-integrations/connect-manage-stripe-transactions-quickbooks/L10TzOVcN_US_en_US)\n- [Stripe: payouts and reconciliation with Xero](https://support.stripe.com/questions/payouts-and-reconciliation-with-xero-and-stripe)\n- [Webgility: Stripe integration](https://www.webgility.com/integrations/stripe)\n- [Reconcilely](https://apps.shopify.com/reconcilely)\n- [Synder listing on Slashdot](https://slashdot.org/software/p/Synder)\n- [Synder reviews on Capterra](https://www.capterra.com/p/185441/Business-Payments/reviews/)\n- [PayTraQer reviews on Capterra](https://www.capterra.com/p/208465/PayTraQer/reviews/)\n- [stripe-payout-reconcile on GitHub](https://github.com/TylerNguyennn/stripe-payout-reconcile)\n- [A2X pricing](https://www.a2xaccounting.com/pricing)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. As put to me, it names no one with the problem and no gap in what they can already use, and Intuit, Xero and paid tools already cover the core job.**",
+  "usd": 0.3023,
+  "tokens": {
+    "claude-sonnet-5-5": 151576,
+    "claude-haiku-5-5": 160467
+  }
+}

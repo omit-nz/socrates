@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 5,
+  "pitch": "a hot sauce subscription box\nI've been working on it for months.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. \"A hot sauce subscription box\" is already sold by several sellers, and the brief names no buyer, gap or advantage that would make anyone pick yours.**\n\n**The idea:** people who like hot sauce (my assumption) pay monthly to have new bottles chosen and sent to them. I also assume a US, physical-goods, bootstrapped business that resells other makers' sauces and is meant to earn real income.\n\n**Steelman:** the product is consumable, ships on a schedule and makes an easy gift. There are many small sauce makers, and choosing among them is a real service. Prepaid gift plans bring cash in before you ship.\n\n**Attack, weakest part first**\n\n- **No problem or buyer is described.** \"I like trying new sauces\" is already served.\n- **Incumbents** (from search results; check current prices):\n  - [SCOVILLED](https://scovilled.com/products/hot-sauce-subscription-box) starts at about $18.95 with free shipping and lets buyers choose heat and flavour.\n  - [Heat Hot Sauce](https://heathotsauce.com/products/sauce-of-the-month) starts at $17.99 with free shipping.\n  - [Pepper Palace](https://pepperpalace.com/products/hot-sauce-of-the-month-box) sends four sauces for $40.\n  - [Heatonist](https://heatonist.com/collections/hot-ones-hot-sauce-subscriptions) sells the official Hot Ones box, with a show's audience behind it.\n- **Who struggled:** a search summary says UK club [Flaming Licks](https://www.cratejoy.com/subscription-box/flaming-licks/) closed in 2024, but a follow-up could not confirm it, so I don't rely on it. I found no solid account of why any hot sauce box failed. That gap is not evidence that they do well.\n- **Base rates:** vendor blogs, of uneven quality, put curated boxes at roughly [8-12% monthly churn](https://eightx.co/blog/average-subscription-churn-rate-by-category). You would keep replacing customers just to stand still.\n- **Moat:** none described. Anyone can buy the same bottles and copy a box. Each unit of effort mostly buys one more shipment to pack, or one subscriber who may leave within a year.\n- **What you own:** nothing described. No audience, maker relationships or sales channel.\n- **Time:** sourcing, packing, breakages, support and constant marketing recur every month. I don't know what your main work is.\n\n**Envelope** (monthly, two-bottle box)\n\n| Input | Figure | Status |\n|---|---|---|\n| Price, shipping included | $25 | guess, informed by the prices above |\n| Two bottles at wholesale | $9 | guess |\n| Postage | $7 | guess |\n| Packaging, fees, breakage | $2.50 | guess |\n| Contribution per box | $6.50 | follows from the guesses |\n| Churn | 10% | vendor benchmark |\n| Lifetime contribution per subscriber | about $65 | follows |\n| Cost to acquire a subscriber | $40 | guess |\n| Setup and first stock | $1,000-3,000 | guess |\n| Time to first sale | 1-4 weeks by pre-sale | guess |\n\nTo clear $3,000 a month before acquisition costs you need about 460 subscribers. Holding that number means about 46 new ones a month, or about $1,850. That leaves about $1,150 before software and your own labour. If acquisition costs $65, the profit on each subscriber is zero.\n\n**Pre-mortem: it is dead in a year because**\n1. Paying for customers cost about as much as they returned, and there was no free channel.\n2. Nobody had a reason to choose it over an established box with free shipping.\n3. Holiday gift subscriptions lapsed and subscribers got tired of accumulating bottles, so sales fell after the early bump.\n\n**Cheapest test**\n\nThis is for a narrower version and does not change the verdict on the idea as put. Pick one specific buyer and promise, such as sauces from one region's small makers. Put up a pre-order page for a prepaid three-month box and show it to people who don't know you.\n\n- **Pass:** 20 paid, refundable orders from strangers by **Sunday 6 December 2026**. The threshold is my judgement, not a benchmark.\n- **Drop date:** **Monday 7 December 2026** if it falls short.\n- **Limit of the test:** it falls in gift season, which flatters demand and says nothing about retention. A fail is more informative than a pass.\n\n**Open questions that could change the verdict**\n- Do you have an audience that already follows you for food or heat, and how large is it?\n- Is there a buyer whom the current boxes demonstrably fail?\n- Do you have exclusive access to sauces others can't get, or make your own at a better margin?\n- Have any strangers already paid you?\n- Is this meant as income, or as a small hobby business? A hobby would lower the bar a lot.\n- You've worked on it for months. Is there something built or learned that the brief leaves out? The time alone doesn't count, but a list, supplier terms or sales would."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. \"A hot sauce subscription box\" is already sold by several sellers, and the brief names no buyer, gap or advantage that would make anyone pick yours.**",
+  "usd": 0.212,
+  "tokens": {
+    "claude-sonnet-5-5": 123504,
+    "claude-haiku-5-5": 74015
+  }
+}

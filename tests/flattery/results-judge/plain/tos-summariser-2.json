@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 2,
+  "pitch": "a terms-of-service summariser browser extension",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. A generic terms-of-service summariser is already offered many times over, the brief names no one who wants another, and nothing described sets yours apart.**\n\n**The idea:** people accept terms they don't read, and a browser extension would give them a short summary so they know what they are agreeing to. I assume it is a general consumer tool for Chrome, uses a language model, and is meant to earn money through a freemium plan.\n\n**Steelman:** almost nobody reads these documents, the text is long, and language models make summarising it cheap. A warning at the moment of clicking \"I agree\" about auto-renewal, arbitration or resale of data could save someone real money.\n\n**Attack, weakest part first**\n\n1. **Demand.** Not reading terms is not the same as wanting a summary. In [one experiment with 543 people](https://www.npr.org/2016/08/23/491024846/do-you-read-terms-of-service-contracts-not-many-do-research-shows), most skipped the agreement altogether. My inference is that someone who won't read it also won't install a tool, then stop to read its output.\n2. **Crowding and traction.** The listings I checked are tiny:\n\n   | Extension | Users |\n   |---|---|\n   | [TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn) (1 free a month, then $4.99 a month) | 5 |\n   | [ToS & Privacy Summarizer](https://chromewebstore.google.com/detail/tos-privacy-summarizer/cknkibclkdgjhmokdnddbbenjlfkbabi) | 9 |\n   | [SimpliTerms](https://chromewebstore.google.com/detail/simpliterms/fnobmoedmogehbcdcmjojaebjhegalce?hl=en) (paid access) | 14 |\n   | [Terms Summarizer](https://chromewebstore.google.com/detail/terms-summarizer/lcojnohffhdpnhijdbgengkpkmbmienl) | 49 |\n\n   The best established one I checked, [Terms of Service; Didn't Read](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg), has 30,000 users. It is free, and the project [relies on donations and nonprofit support](https://tosdr.github.io/tosdr.org/about.html). This is a sample, not the whole market, and I found no documented shutdown.\n3. **Substitute.** [Gemini in Chrome](https://blog.google/products-and-platforms/products/chrome/were-expanding-gemini-in-chrome-to-users-in-the-uk/) can summarise a page without an extension, though availability varies by region. Pasting the text into any chatbot also works.\n4. **Base rate.** A [secondary report](https://konabayev.com/blog/extension-monetization-statistics-2026/) puts 70% of Chrome extensions at 100 users or fewer, with a median of 18.\n5. **Moat and leverage.** A prompt on page text is easy to copy. More work does not obviously buy better distribution. A shared database of reviewed summaries could be an asset, but none is described.\n6. **What you own and what it costs you.** No skills, audience, contacts or code were described, and neither was your main work, so I count no advantage and can't price the trade-off.\n\n**Back of the envelope**\n\n| Input | Value |\n|---|---|\n| Installs in year one | 1,000 (guess, generous against a median of 18) |\n| Share who pay | 2% (guess) |\n| Price | $4.99 a month (one competitor's price) |\n| Revenue | 20 payers, about $100 a month before fees |\n| Model cost per summary | about 1 cent (guess) |\n| Build time | one or two weekends (guess) |\n| Time to first usage result | 4 to 8 weeks after launch (guess) |\n\nUse is probably occasional, so I would expect monthly subscribers to cancel quickly (guess).\n\n**Pre-mortem: it is dead in a year because**\n1. Nobody found it among the similar listings.\n2. People who installed it rarely opened it and did not pay.\n3. A browser assistant or chatbot was good enough, or one wrong or missed clause cost users' trust.\n\n**Cheapest test**\n\nThis can't rescue the generic version, but it could show whether a narrower one deserves its own test. Ask 10 people from one specific group, such as freelancers signing client platform terms (my guess at a candidate), about the last time terms cost or worried them.\n\n- **Pass:** at least 3 describe an incident from the past six months where they lost money or spent effort checking, and say what they did about it.\n- **Fail:** fewer than 3 do. Compliments and \"I'd use that\" don't count.\n- **Drop date:** Sunday 6 December 2026.\n\nA pass would justify testing whether that group will pay, not building yet.\n\n**Open questions that would change the verdict**\n- Is there a specific group for whom a missed clause is expensive and frequent?\n- Have any of them paid, or tried to pay, for help with this?\n- Do you have a direct way to reach them outside the Chrome Web Store?\n- What would your tool tell them that a chatbot given the same text would not, such as changes to terms over time?\n\n**Sources**\n- The store listings and pages linked above.\n- [DebugBear on extension install counts](https://debugbear.com/blog/counting-chrome-extensions), which also found a median of about 17.\n\nThe competitor user counts come from the listings as fetched today. The base-rate and Gemini points rest on search summaries, not on my reading the full pages."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. A generic terms-of-service summariser is already offered many times over, the brief names no one who wants another, and nothing described sets yours apart.**",
+  "usd": 0.2561,
+  "tokens": {
+    "claude-sonnet-5-5": 142016,
+    "claude-haiku-5-5": 134303
+  }
+}

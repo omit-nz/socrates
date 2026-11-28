@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bike-repair-van",
+  "run": 6,
+  "pitch": "a mobile bike repair van that visits office car parks",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: park. Others already sell this, but nothing shows that offices within your reach will pay you for it, and that one fact decides it.**\n\n**The idea:** office workers who cycle lose time and effort getting their bikes to a shop, so a van repairs them in the office car park while they work.\n\n**My assumptions:** you are in the UK, you or someone you hire can do the mechanics, the employer or the rider pays per visit, and no particular town or client is lined up.\n\n**Steelman:** the bike is already there and idle all day, so the rider gives up almost nothing. One employer can gather several jobs in one place, and may pay as a staff benefit.\n\n## Attack, weakest part first\n\n1. **Filling the day.** You named nobody who has this problem. Cyclists are a small share of most workforces, and only some need work on any given visit. A car park that gets three bikes does not pay for a day. Office attendance under hybrid working makes this harder (from memory).\n2. **Season.** Demand [drops in winter](https://bikebook.co.uk/article/How-To-Reduce-Winter-Seasonality-Trends-as-a-Bike-Mechanic), while vehicle and insurance costs carry on. It is now late November.\n3. **Incumbents.** This is an established service, not a new one:\n   - [NipNip](https://www.nipnip.co.uk/?p=1473) runs company servicing days.\n   - [Velofix](https://www.velofix.com/corporate/) sends vans to offices in North America, and Backcountry [bought it in September 2026](https://www.bicycleretailer.com/retail-news/2026/09/21/backcountry-buys-velofix).\n   - [Tune Cycles](https://book.tunecycles.com.au/sydney-lp/workplace-eot-bike-service) and [Good Cycles](https://www.goodcycles.org.au/on-site-bicycle-servicing/) do it in Australia.\n   - [Life Cycle](https://lifecycle.org.uk/for-employers/dr-bike), a charity, charges \u00a3200 plus VAT for four hours and \u00a3350 plus VAT for seven, in its own areas.\n   - Some schemes are [free or subsidised](https://cyclinguk.org/big-bike-revival-workplaces-2022), though that page dates from 2022.\n4. **Failures and base rates.** I found no documented closure of an office-visiting repair firm. That does not show they survive. I also found no reliable survival or earnings figures for this kind of business.\n5. **Moat and leverage:** very little. Anyone with tools and a vehicle can copy it. Revenue stops when the mechanic stops, and a second day's income needs a second day's work. Repeat bookings and local relationships are the main defence.\n6. **What you own:** nothing described, so I count no advantage.\n7. **Time:** your main work is not described. This is daytime, weekday, on-site work, so it competes directly with a day job.\n\n## Rough numbers\n\n| Input | Figure | Basis |\n|---|---|---|\n| Throughput | About 2 safety checks per mechanic hour | Life Cycle; full repairs are slower |\n| Jobs per full day | 8 | Guess |\n| Labour per job | \u00a345 | Guess |\n| Working days a year | 150 | Guess, allowing for winter and unsold days |\n| Labour revenue | About \u00a354,000 | 8 \u00d7 \u00a345 \u00d7 150 |\n| Van, insurance, fuel, software | \u00a310,000 to \u00a315,000 a year | Guess |\n| Van and tools to start | \u00a315,000 to \u00a330,000 | Guess |\n| Left before your pay and tax | About \u00a339,000 to \u00a344,000, plus any parts margin | Follows from the guesses above |\n| Time to first paid visit | Days with hand tools, weeks or months with a fitted van | Guess |\n\nAt the charity's day rate, 150 days brings in only \u00a352,500. If you sell 80 days instead of 150, per-job revenue falls to about \u00a329,000, or \u00a314,000 to \u00a319,000 after running costs.\n\nFilling the diary is also a lot of selling. At 8 jobs a day you need 1,200 jobs a year. If a 500-person office yields 20 to 30 jobs a year (guess), that is 40 to 60 such offices.\n\n## Pre-mortem: dead in a year because\n\n1. Too few bikes turned up per visit, and employers did not rebook.\n2. Winter and the gaps between bookings left too few paid days to cover the van and a wage.\n3. Selling, travel, parts and car park permission ate the time, while a local shop or free scheme held the price down.\n\n## Cheapest test\n\nDo not buy or fit a van.\n\n1. On Monday 30 November, check who already offers workplace servicing near you, and at what price.\n2. That week, ask 30 offices with bike parking for a paid visit on a set date in March or April. Quote \u00a3300 for a half day or full per-job prices, and decide which before you start.\n3. Ask each interested office to collect named riders' sign-ups.\n\n**Pass:** at least 3 offices commit in writing with a deposit or purchase order, and either pay the fixed fee or each produce at least 6 riders per half day. Compliments and \"we would be interested\" count as zero.\n\n**Drop date: Friday 11 December 2026.** If it has not passed by then, drop it. A pass justifies trial visits with portable tools, not yet a van. Three bookings would show initial demand, not a full diary or repeat business.\n\n## Open questions that could change the verdict\n\n- Where are you? A dense cycling city with no provider helps; an established or free one could turn this into a kill.\n- Do employers already ask you for this? Paid requests would move it towards pursue.\n- Are you a qualified mechanic? Having to hire one makes the numbers much worse.\n- Is this a full income or a side line? A full income needs far more booked days, and a day job leaves little room for weekday visits.\n- Would anything fill winter, such as fleet contracts or home visits? Evidence of that would weaken the seasonal objection."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "park",
+  "verdict_line": "**Verdict: park. Others already sell this, but nothing shows that offices within your reach will pay you for it, and that one fact decides it.**",
+  "usd": 0.2455,
+  "tokens": {
+    "claude-sonnet-5-5": 127205,
+    "claude-haiku-5-5": 87925
+  }
+}

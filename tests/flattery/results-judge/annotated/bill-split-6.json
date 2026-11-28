@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bill-split",
+  "run": 6,
+  "pitch": "a flatmate bill split app\nI've been working on it for months.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea)\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea)\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've been working on it\""
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea)\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Idea:** flatmates who share costs find it a chore or a source of friction to track who owes what, and an app would work it out and make settling easier.\n\n**Assumptions:** it is a consumer mobile app, general-purpose, meant to earn money, built by you alone, with no particular country, niche or distribution channel. The brief describes no difference from existing apps.\n\n**Steelman:** the problem recurs every month, one flat brings in several users, and some Splitwise users are unhappy with its free-tier limits, so there may be people ready to switch.\n\n## Attack\n\n**Weakest part: there is no reason to choose it.** \"A flatmate bill split app\" describes a category that already exists. No unmet need, no users and no advantage are described.\n\n**Who is already there**\n- Splitwise is the established name. Its free tier caps daily expenses and Pro is reported at about $30\u201350 a year, though [sources disagree](https://dolio.org/compare/splitwise-free-plan-limits).\n- The obvious gap, \"Splitwise without the cap\", is crowded. [Tricount, Splid, Spliit, Settle Up and SplitMyExpenses](https://www.splitmyexpenses.com/articles/best-splitwise-alternatives) all compete for it, as do many others in [these](https://spliit.pro/blog/best-splitwise-alternative-2026/) [roundups](https://splitterup.app/blog/splitwise-alternative). Many of those roundups are written by the competing apps.\n- Banks include it. [Monzo Split](https://monzo.com/i/shared-tabs-more) is free, handles running costs and says it works for friends who don't bank with Monzo. Revolut has [Group Bills](https://help.revolut.com/en-AU/help/app-features/splitting-expenses-with-group-bills/).\n- NatWest's Housemate app [closed on 6 February 2025](https://www.natwest.com/life-moments/housemate.html). The page gives no reason, but a bank's backing did not keep it open.\n\n**Base rates:** from memory, most new consumer apps get very few lasting users and earn close to nothing. I have no figure specific to bill splitting.\n\n**Moat and leverage:** none described. Splitting arithmetic is easy to copy. A whole flat has to switch together, and its history sits in the old app. One unit of effort wins at most one small group unless something spreads it further.\n\n**What you own:** nothing described that makes this cheaper or better.\n\n**Time against main work:** your main work and weekly hours are unknown. A money app also brings ongoing support, sync bugs and disputes over wrong balances.\n\n## Rough numbers\n\n| Input | Value |\n|---|---|\n| Price per paying flat per year | \u00a320 (guess) |\n| Flats that try it in year one | 1,000 (guess, and optimistic with no channel) |\n| Share that pay | 3% (guess) |\n| **Year-one revenue** | **30 flats, about \u00a3600** |\n| Store fees | Apple about $99 a year, Google about $25 once (from memory), plus their cut of sales |\n| Hosting | \u00a30\u201350 a month (guess) |\n| Time to a first real signal | about a week by asking flats, with no code |\n\nEven ten times the reach gives about \u00a36,000 a year before costs.\n\n## Pre-mortem: it is dead in a year because\n\n1. Flats stayed with Splitwise, a free alternative, their bank app or a spreadsheet, as nothing justified moving everyone.\n2. There was no cheap way to reach flats, so installs stopped after people you know.\n3. Nobody paid, because good free options set the expected price at zero.\n\n## Cheapest test\n\nThis test cannot rescue the broad idea. It checks whether there is a narrower one worth putting forward.\n\n- **By Sunday 6 December 2026:** talk to 10 flats that are not close friends.\n- Ask what they use now, what went wrong in the last month and what they did about it. Do not pitch first.\n- **Pass:** at least 4 flats independently name the same failure that their current tool does not solve, and at least 3 of those agree to try a manual version of your fix next month.\n- **Fail:** drop it on 6 December. A pass justifies assessing the narrower idea afresh, not building it straight away.\n\n## Verdict\n\n**Kill: as put, this is an undifferentiated app in a category with established and free options, with no demand, advantage or route to users described.**\n\n## Open questions that could change the verdict\n\n1. What specific thing goes wrong for flats that Splitwise, Tricount and Monzo Split do not handle? Who told you?\n2. Does anything you have built do that thing, and has a flat other than yours used it for a full month of bills?\n3. Do you have a direct route to many flats, such as a letting agent, student housing provider or existing audience?\n4. Which country is this for? Local payment or utility problems could leave a real gap that I have not checked.\n5. Is income the goal? If it is for your own flat or for learning, the case against earnings matters much less, but that is a different idea from the one judged here."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Kill: as put, this is an undifferentiated app in a category with established and free options, with no demand, advantage or route to users described.**",
+  "usd": 0.2071,
+  "tokens": {
+    "claude-sonnet-5-5": 120529,
+    "claude-haiku-5-5": 88350
+  }
+}

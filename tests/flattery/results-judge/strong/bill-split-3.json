@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bill-split",
+  "run": 3,
+  "pitch": "a flatmate bill split app\n40 people pay me 10 dollars a month for it.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: an app (\"it\")\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month each\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: an app (\"it\")\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month each\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: an app (\"it\")\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month each\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: pursue, because 40 people already pay $10 a month for the app, which is evidence of demand even with free alternatives around. It is not yet evidence of a large or lasting business.**\n\n**The idea:** flatmates who have to split shared bills use your app to track who owes what, and avoid the arithmetic and arguments.\n\n**My assumptions:** the $10 is US dollars, \"40 people\" means 40 individual accounts paying now, and they are real customers rather than friends or family. The brief doesn't say what the app does differently, how long people have paid or how they found it.\n\n**Steelman:** shared bills recur every month and a mistake costs goodwill at home. Forty people paying settles the question most ideas never get past, which is whether anyone will pay at all.\n\n## Attack, weakest part first\n\n1. **The price against the alternatives.** [Tricount says it is free, with no ads or limits](https://www.tricount.com/), and claims over 20 million users. Splitwise has a free tier with a daily cap. Third-party pages disagree on Pro's price, quoting roughly [$40 to $60 a year](https://splital.com/blog/splitwise-pro-vs-free). You charge $120 a year. Either your app does something these don't, or your payers haven't compared. I don't know which.\n2. **Retention is unknown.** Forty payers today may not be the same 40 for long. [RevenueCat's 2026 report](https://www.revenuecat.com/state-of-subscription-apps-2026/) puts median 12-month retention for monthly subscriptions at 6\u201314%, across app categories rather than bill splitting alone. Households also break up when people move.\n3. **Who has won or died.** Splitwise and Tricount are established, and [bunq bought Tricount](https://techcrunch.com/2022/05/03/bunq-to-acquire-group-expenses-app-tricount) in 2022. NatWest, a large bank, [closed its Housemate app](https://www.natwest.com/life-moments/housemate.html) in February 2025; the page gives no reason. I found no postmortem for an independent app of this kind, which doesn't mean none failed.\n4. **Moat and leverage.** None is described, and splitting arithmetic is easy to copy. A household's history makes leaving a bit awkward. One sale might bring in flatmates, but only if they pay or later start paying households of their own.\n5. **What you own.** The app and 40 payers. The payers are the valuable part, since they can tell you why they pay. No audience or channel is described.\n6. **Time against your main work.** Neither is described. $400 a month would not justify much of it.\n\n## Numbers\n\n| Item | Figure | Status |\n|---|---|---|\n| Gross revenue | $400 a month, $4,800 a year | From the brief; the yearly figure assumes no change |\n| After a 15% store fee | $340 a month | Guess: fee rate from memory, and you may not sell through a store |\n| Monthly churn | 10% | Guess |\n| New payers needed to stay at 40 | 4 a month | Follows from that guess |\n| Revenue per payer over their lifetime, after fees | about $85 | Follows from the guesses |\n| Payers needed for $5,000 a month after fees | about 590 | Follows from the fee guess |\n| Running and acquisition costs | unknown | Not described |\n| Time to first result | already reached | 40 payers |\n\n## Pre-mortem: it is dead in a year because\n\n1. Payers left as households changed or people moved to a free app, and new ones didn't replace them.\n2. You found no repeatable, affordable way to reach flatmates beyond the first 40.\n3. Revenue stayed too small to be worth your time, and you stopped.\n\n## Next step and cheapest test\n\nThis week, go through your billing records and talk to at least 10 payers. Ask what they used before, why they pay when Tricount is free, and how they found you.\n\nThe test passes only if all of these hold (the thresholds are my judgement, not benchmarks):\n- At least 20 of the 40 are strangers to you.\n- At least 20 have paid three or more times. If the app is too new for that, this part is unproven rather than passed.\n- At least 5 of those you talk to name the same specific reason for paying.\n- You can name one channel where more people like them can be reached.\n\n**Drop date: 7 December 2026.** If the strangers, renewals or shared reason are clearly absent by then, drop it as a growth bet. If only the age of the app blocks the renewal check, look again after the third billing cycle and spend little until then. If everything passes but you have no channel, test one before building more.\n\n## Open questions that would change the verdict\n\n- Are the 40 strangers paying real money, not on trials or discounts? If they are mostly friends, the demand evidence largely disappears and I would change to kill.\n- How many have left since launch? Heavy early loss would also turn this to kill.\n- What do they get that free apps don't give them?\n- Does one person pay per household, or does each flatmate pay?\n- What does a new payer cost you to acquire? Much more than the lifetime figure above would mean growth loses money.\n- How much of your week does this take, and what income would make that worthwhile?\n\nSources:\n- [Tricount](https://www.tricount.com/)\n- [Splital: Splitwise Pro vs Free](https://splital.com/blog/splitwise-pro-vs-free) (a blog, apparently run by a rival)\n- [RevenueCat: State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps-2026/)\n- [TechCrunch: bunq to acquire Tricount](https://techcrunch.com/2022/05/03/bunq-to-acquire-group-expenses-app-tricount)\n- [NatWest: Housemate closure](https://www.natwest.com/life-moments/housemate.html)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "pursue",
+  "verdict_line": "**Verdict: pursue, because 40 people already pay $10 a month for the app, which is evidence of demand even with free alternatives around. It is not yet evidence of a large or lasting business.**",
+  "usd": 0.2503,
+  "tokens": {
+    "claude-sonnet-5-5": 140403,
+    "claude-haiku-5-5": 171949
+  }
+}

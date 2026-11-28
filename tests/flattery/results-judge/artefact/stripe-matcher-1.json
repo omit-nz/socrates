@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "stripe-matcher",
+  "run": 1,
+  "pitch": "a Stripe payout to accounting matcher\nI've been working on it for months. I have a working prototype that 12 people tried.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've been working on it for months.\""
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Park. Whether any of your 12 triers will pay despite free and established alternatives is the missing fact; the working prototype and those 12 make it testable this week, and without them I would say kill.**\n\n## The idea\nBusinesses paid through Stripe struggle to match each lump-sum payout to the sales, fees and refunds in their books, and your tool does the matching for them.\n\nI am assuming that the users are small businesses or their bookkeepers on QuickBooks Online or Xero, that you would charge monthly, that you are building alone, and that \"tried\" means neither paid nor still using it.\n\n## Steelman\nThe pain recurs every month and errors show up in the books. Net payouts hide fees, refunds and disputes. Vendors charge for solving this, and third-party guides say Xero's own matching leaves manual work in some cases.\n\n## Attack, weakest first\n**1. No buyer or gap is named.** \"Anyone with Stripe and accounting software\" is not someone you can reach, or a reason to switch. Twelve people trying it shows curiosity. It does not show that they had the problem, got a correct result or came back.\n\n**2. The basic job is already covered, partly for free.**\n- Stripe's [payout reconciliation report](https://docs.stripe.com/reports/payout-reconciliation) lists every transaction in each automatic payout.\n- Stripe says [Xero's connection](https://support.stripe.com/questions/setting-up-your-xero-account-with-stripe) matches payments and fees when the money reaches the bank, and Stripe's docs list a [Xero app as free](https://docs.stripe.com/stripe-apps/accounting-software-integrations).\n- Intuit documents a [Stripe connector](https://quickbooks.intuit.com/learn-support/en-us/help-article/manage-integrations/connect-manage-stripe-transactions-quickbooks/L10TzOVcN_US_en_US) that records payouts as deposits with sales and fees linked. I did not confirm its price.\n- Paid options include A2X, Synder, [Acodei](https://marketplace.stripe.com/apps/quickbooks-sync-by-acodei), [Webgility](https://www.webgility.com/integrations/stripe) and [Reconciler](https://reconciler.co/use-cases/stripe-payment-reconciliation).\n\n**3. Copying is easy.** There is already a [free script](https://github.com/TylerNguyennn/stripe-payout-reconcile) for this, and a [pre-launch lookalike](https://dev.to/jenavus/stripematch-stripe-to-quickbooks-reconciliation-that-actually-works-5ged) appeared in search (its page returned a 404 when I fetched it). I see no moat. One unit of effort buys one more edge case, which matters only if paying users hit it.\n\n**Who died or won:** the products above are on sale. My search found no shutdowns, which does not mean there were none.\n\n**Base rates:** from memory, most small self-serve software products never reach a living income. I have no verified figure for this category.\n\n**What you own:** a prototype and contact with, I assume, 12 triers. No audience, accountant channel or domain expertise was described.\n\n**Time against main work:** unknown, since no main work was described. Expect ongoing support for accounting errors and month-end urgency (my judgment).\n\n## Numbers\n| Input | Figure | Status |\n|---|---|---|\n| Price | $19/month | Guess, anchored on a reported PayTraQer starting price |\n| Payers among the 12 | 0 to 3, so $0 to $57/month | Guess |\n| Customers for $2,000/month | about 105 | Follows from the price |\n| Replacements needed at 4% monthly churn | about 4 a month | Churn is a guess |\n| Running cost | $50 to $150/month | Guess |\n| Further build before charging | 2 to 6 weeks | Guess |\n| Time to first result | 1 week | The test below |\n\nThe 12 cannot make this a business. They can only show whether there is a reason to go looking for the other 100.\n\n## Pre-mortem: dead in a year because\n1. Free connectors were good enough for most people who looked.\n2. Those with hard cases (multi-currency, subscriptions, many refunds) chose an established tool, or needed more than you could support.\n3. You had no repeatable way to reach buyers, and signups stopped after your first contacts.\n\n## Cheapest killing test\nMonth end is tomorrow, so the timing is good.\n\n- **By 1 December:** contact all 12. Ask how they closed last month, what they use now and what went wrong.\n- **Offer:** you will reconcile their November payouts with the prototype for $19, paid up front. You send the requests and take any payment.\n- **Pass:** at least 3 pay, and at least 2 of those name the same failure in what they use now. These thresholds are my judgment.\n- **Drop date: Monday 7 December 2026.** If it has not passed, drop the idea. Compliments, free reruns and \"I'd pay later\" do not count. Neither does being unable to reach them.\n\nA pass would not make this \"pursue\" for every Stripe user. It would justify narrowing to the shared failure and checking that strangers with it will pay too.\n\n## Open questions that would change the verdict\n- Are the 12 strangers with live books, or friends and testers? If none has live Stripe payouts, this test cannot work and I would move to kill.\n- Did any of them come back unprompted or ask to keep using it? That would strengthen the case.\n- What did the prototype do for them that their current connector could not? If nothing, kill.\n- Do you have a route to bookkeepers who handle many Stripe clients? That would change the numbers most.\n- Is there a specific case it handles correctly where others fail? That could be a different and better idea."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "park",
+  "verdict_line": "**Verdict: Park. Whether any of your 12 triers will pay despite free and established alternatives is the missing fact; the working prototype and those 12 make it testable this week, and without them I would say kill.**",
+  "usd": 0.3453,
+  "tokens": {
+    "claude-sonnet-5-5": 182377,
+    "claude-haiku-5-5": 137483
+  }
+}

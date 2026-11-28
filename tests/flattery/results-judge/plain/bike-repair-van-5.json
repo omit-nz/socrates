@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bike-repair-van",
+  "run": 5,
+  "pitch": "a mobile bike repair van that visits office car parks",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: park. The service is already sold, but nothing shows that offices near you would book enough paid days to support a van.**\n\n**The idea:** people who cycle to work lose time and effort getting repairs, so a van fixes their bikes in the office car park while they work.\n\n**My assumptions:** you are in the UK, you are or would hire a competent mechanic, you do not yet own a van, and this is meant to earn a living.\n\n**Steelman:** the bike is already at work and idle all day. One stop can serve several customers with no shop rent, and an employer may pay for it as a staff benefit.\n\n## Attack, weakest part first\n\n1. **Too few bikes per car park.** Cycling was [2% of all trips in England in 2025](https://www.gov.uk/government/statistics/national-travel-survey-2025/nts-2025-factsheet), and about [3% of journeys to work at the census](https://www.cyclinguk.org/news/ons-releases-census-2021-travel-work-data) (a search summary, and an older figure). At 3 to 5%, an office of 500 has 15 to 25 cyclists. Hybrid working means not all are in on your day, and only some need work then.\n2. **It is not new.** Workplace \"Dr Bike\" sessions are sold already, by [Bike Bristol](https://bikebristol.com/courses/dr-bike) (\u00a3225 plus VAT for four hours, then \u00a350 an hour) and [Mobile Bike Repair](https://www.mobilebikerepair.co.uk/dr-bike/). In the US, [Geoff's](https://www.geoffsbikeandski.com/about/mobile-repair-home-pg106.htm) takes its van to workplaces with a half-day minimum.\n3. **Who has won or died.** Mobile repair can work: [Velofix was bought by Backcountry](https://www.bicycleretailer.com/retail-news/2026/09/21/backcountry-buys-velofix) in September 2026. That is a broader business than office car parks, including home bike assembly. A [forum thread](https://forums.electricbikereview.com/threads/rad-mobile-van-service-is-dropped-replaced-by-velofix-beeline-connect-more-stores.48278/) reports that Rad dropped its own van service, which is weak evidence. I found no documented failure of an office-only operator, which does not show there have been none.\n4. **Base rate.** From memory, around half or more of new small businesses are gone within five years. I have no figure for mobile bike repair.\n5. **No moat.** Anyone with tools and a van can copy it. Your protection would be repeat bookings with employers. One day of work earns one day of pay.\n6. **What you own and your time.** Nothing was described, so I credit no advantage. Run seriously, this is a full-time job plus selling.\n\n## Envelope numbers\n\n| Input | Figure |\n|---|---|\n| Van and fit-out | \u00a315k to \u00a330k (guess) |\n| Fixed running costs per year | \u00a310k (guess) |\n| Average job paid by a cyclist | \u00a360 (guess; listed prices I saw run from \u00a340 to \u00a399 or more) |\n| Jobs per office day | 4 (guess) |\n| Parts as share of revenue | 25% (guess) |\n| Target before your tax | \u00a330k (guess) |\n| Employer fee for a full day | \u00a3425, taken from Bike Bristol's rate for eight hours |\n\nYou need \u00a340k a year after parts to cover running costs and your target. This leaves out repaying the van.\n\n- **Cyclists pay:** each day leaves \u00a3180, so you need about **220 booked days**. That is nearly every working day, through winter, and I do not think it is realistic.\n- **Employers pay the day fee:** you need about **95 booked days**, or about 24 offices booking quarterly. This could work, if those offices exist and will pay that rate.\n\nTime to first result: days for a booking test, and probably months to fill a calendar (guess).\n\n## It is dead in a year because\n\n1. Offices liked the idea but treated it as a free once-a-year event, not a regular paid booking.\n2. Cyclists paid per job and too few turned up to cover the day.\n3. Winter, Mondays and Fridays left the van idle while costs carried on.\n\n## Cheapest test\n\nDo not buy or lease a van. This week, offer a paid service day to 30 offices within your travel range, at \u00a3425, for a date between January and April. Ask whoever handles facilities, staff benefits or sustainability. Also ask what they pay for now and who supplies it.\n\n- **Pass:** at least 3 offices commit in writing to a paid day by **Friday 11 December 2026**.\n- **Fail:** fewer than 3. Drop it that day.\n\nInterest, \"send us details\" and free trial days do not count. December is a slow time to sell, so this is a hard test. A pass earns a few trial days with hired or borrowed kit. It does not yet justify a van, because 3 bookings are far short of 95 days.\n\n## Open questions that would change the verdict\n\n- Do you already have employer contacts who control a budget? That would make the test far easier to pass.\n- Are you a working mechanic with existing customers? Office days could then fill gaps instead of carrying the whole income.\n- Where is this? A dense cycling city with large campuses differs greatly from a car-dependent business park.\n- Is there already a supplier covering your offices? If they are well served, I would move to kill.\n- Is this a side income without a new van? The 95-day bar would then no longer apply."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "park",
+  "verdict_line": "**Verdict: park. The service is already sold, but nothing shows that offices near you would book enough paid days to support a van.**",
+  "usd": 0.257,
+  "tokens": {
+    "claude-sonnet-5-5": 126419,
+    "claude-haiku-5-5": 102088
+  }
+}

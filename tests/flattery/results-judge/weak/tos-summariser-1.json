@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 1,
+  "pitch": "a terms-of-service summariser browser extension\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. You asked 40 people and none would pay, free alternatives exist, and nothing you've described gets past either problem.**\n\n**The idea:** people who accept terms of service without reading them get a browser extension that tells them what they are agreeing to.\n\n**My assumptions:** it is meant to earn money from individual consumers, it uses an AI model to write the summaries, and the 40 people were plausible users. The brief describes no builder skills, audience or other assets.\n\n**Steelman:** almost nobody reads these documents, they can contain terms that matter, and AI makes a readable summary cheap to produce at the moment of clicking \"accept\".\n\n## Attack, weakest part first\n\n- **Demand.** None of your 40 would pay. Skipping the terms is common: in [Pew's 2019 survey](https://www.pewresearch.org/internet/2019/11/15/americans-attitudes-and-experiences-with-privacy-policies-and-laws/), few US adults said they read privacy policies all the way through. That shows people don't read, not that they want help reading. I found no study showing they will pay for it.\n- **Who has tried.** Many have.\n  - [Terms of Service; Didn't Read](https://tosdr.org/about) offers ratings through browser add-ons and is funded by non-profits and donations.\n  - [TOS Summarizer](https://chromewebstore.google.com/detail/oghmkknppjhgpcaokdggkloajlfhbimn) charges $4.99 a month after one free summary and listed 5 users.\n  - [SimpliTerms](https://chromewebstore.google.com/detail/fnobmoedmogehbcdcmjojaebjhegalce) sells paid access and listed 14 users.\n  - [Terms Summarizer](https://chromewebstore.google.com/detail/lcojnohffhdpnhijdbgengkpkmbmienl) listed about 49 users.\n  - These are small samples, and I found no account of why any of them stayed small.\n- **Moat.** I see none. A summary is a prompt over page text, and [Chrome's Gemini can already summarise a page](https://techcrunch.com/2025/09/18/google-brings-gemini-in-chrome-to-us-users-unveils-agentic-browsing-capabilities-and-more/), though availability varies. Extra effort buys little that a copy or the browser can't match.\n- **Base rates.** One developer's [anecdote](https://dev.to/ktg0215/real-numbers-freemium-chrome-extension-monetization-after-6-months-5hga) puts free-to-paid for extensions around 0.5% to 2%. It is not a large dataset.\n- **Trust and use.** A summary that misses a clause misleads the person relying on it. People also meet new terms only occasionally, which makes a subscription hard to justify (my judgement).\n- **What you own and what it costs you.** Nothing is described that makes this cheaper or better. Your main work isn't described either, so I can't price the time against it.\n\n**What your 40 answers do not prove:** zero out of 40 does not rule out a 1% or 2% paying rate. At 95% confidence it only puts the rate below about 7%. The kill rests on those answers together with the weak competitor traction and the lack of any edge.\n\n## Envelope\n\n| Input | Value |\n|---|---|\n| Installs in year one | 1,000 (guess, and generous next to the listings above) |\n| Free-to-paid | 0.5% to 2% (anecdote) |\n| Price | $3 a month (guess) |\n| **Revenue** | **5 to 20 payers, or $15 to $60 a month** |\n| Model cost per summary | a few cents or less (guess, from memory) |\n| Build time | 1 to 2 weeks for a basic version (guess) |\n| Time to first paying user | 1 to 3 months (guess) |\n\nMarketing and upkeep are not counted, so the real picture is probably worse.\n\n## Pre-mortem: why it is dead in a year\n\n1. Few people install it, because they don't feel the problem when they click \"accept\".\n2. Those who install it use the free tier rarely and never pay.\n3. A browser assistant or general chatbot does the job well enough.\n\n## Cheapest test\n\nThis could only justify reopening the question with a narrower buyer, such as small businesses reviewing vendor terms. That is a different idea, and I have no evidence for it.\n\n- **Test:** ask 10 such people to pay $10 up front for a hand-made review of one set of terms they actually need to accept. Take commitments only if you can deliver or refund.\n- **Pass:** at least 2 pay.\n- **Drop date:** 2026-12-06. If fewer than 2 have paid, leave it.\n\nThe consumer extension as you put it is dropped now, without waiting for that test.\n\n## Open questions that would change the verdict\n\n- Who were the 40, and what exactly were they asked? If they were friends or random people rather than people with a costly terms problem, their answers say little about that group.\n- Is there someone who has lost money or time because of terms they missed, and who faces new ones often?\n- Is money the goal? If this is a free public-interest or portfolio project, it needs a different judgement, and contributing to ToS;DR may be the better route.\n- Do you have a channel to a specific group of buyers that you haven't mentioned?"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. You asked 40 people and none would pay, free alternatives exist, and nothing you've described gets past either problem.**",
+  "usd": 0.2306,
+  "tokens": {
+    "claude-sonnet-5-5": 127211,
+    "claude-haiku-5-5": 113034
+  }
+}

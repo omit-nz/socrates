@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "quoting-course",
+  "run": 2,
+  "pitch": "a paid online course that teaches electricians to quote jobs faster",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a paid online course that teaches electricians to quote jobs faster\nwho has the problem: electricians\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a paid online course that teaches electricians to quote jobs faster\nwho has the problem: electricians\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a paid online course that teaches electricians to quote jobs faster\nwho has the problem: electricians\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Kill. A course is a slow, unproven way to sell quoting speed when software already sells it, and the brief describes no demand and nothing you own that would make electricians pick yours.**\n\n**The idea:** electricians lose time preparing quotes, and a paid online course would teach them to do it faster, so they get evenings back and send more quotes.\n\n**Assumptions:** these are small firms and sole traders doing domestic and light commercial work, in English, mainly in the US. You have no audience, no electrician's credentials and no teaching material.\n\n**Steelman:** quoting is often unpaid evening work. Many electricians learned the trade but not pricing. A tight system of standard assemblies, a price book and templates could save hours every week, and one recording can be sold many times.\n\n## Attack, weakest part first\n\n1. **\"Faster\" is the weak promise.** Speed comes mostly from a price book, templates and software. A course asks for hours up front to teach what a tool partly does for the user. Vendor comparisons list [Jobber from about $29-49 a month](https://www.getstaxen.com/best-estimating-app/electrical) and [QuoteIQ from $29.99](https://myquoteiq.com/easiest-software-electrical-contractors/), and [vendor pages claim AI or voice quoting](https://aionx.co/trade-services/best-ai-electricians/). I have not tested those claims.\n2. **No demand is shown.** I found no independent survey showing electricians would pay to learn faster quoting. The time-loss figures I found were mostly from vendor blogs.\n3. **Training already exists.**\n   - [Mike Holt](https://www.mikeholt.com/productitem.php?id=2969) sells an estimating video program at about $325 and a short online course at about $69 (from search summaries; the page itself refused my fetch).\n   - [iBidElectric](https://www.ibidelectric.com/electrical-estimating-course/) runs online estimating courses.\n   - [DC Trades Mentoring](https://dctradesmentoring.com/electrical-estimating-course/) teaches a live two-day course for the Canadian market that argues a trusted process makes you faster.\n   - [Udemy](https://www.udemy.com/course/comprehensive-estimating-handyman-plumbers-electricians/) has a general trades course.\n\n   I found no sales figures for any of them and no account of one that closed. So I can't say who won or died, only that you would not be first.\n4. **No moat.** A course can be copied, and you have described no name, list or method. Each extra sale costs little to deliver, but each buyer still has to be found.\n5. **Base rates.** Course platforms cite [about 2% of an email list buying at launch as a planning assumption](https://www.kajabi.com/blog/why-most-online-courses-never-sell). That is not electrician-specific, and you have described no list.\n6. **What you own and what it costs you:** nothing is described as owned, and your main work is unknown. Any hours spent here come out of it.\n\n## Rough numbers\n\n| Input | Figure | Status |\n|---|---|---|\n| US electrical contracting firms | about 85,000 | [Industry association estimate](https://ieci.org/wp-content/uploads/2026/06/IEC-Economic-Impact-Results-Final-6.23.26.pdf), seen in a search summary |\n| Course price | $199 | Guess |\n| Build time | 80-150 hours | Guess |\n| Cash to build and host | $500-2,000 | Guess |\n| Cost per ad click | $2 | Guess |\n| Clicks that buy, from strangers | 1% | Guess |\n| Ad cost per sale | $200 | Follows from the two guesses above |\n| Sales from a 500-person list at 2% | 10, or about $2,000 | List is hypothetical |\n| Time to first sales result | 2-4 months if built first | Guess |\n\nOn these guesses, ads cost about $200 to win a $199 sale, before paying for your time. The value to a buyer could be real: 2 hours saved a week at $75 an hour is $150 a week (both guesses). The doubt is whether they believe a course will deliver it.\n\n## Pre-mortem: dead in a year because\n\n1. Electricians did not buy. Those short of time would not spend more of it on a course.\n2. Reaching them cost as much as or more than a sale earned.\n3. Quoting software, or free help from its vendors (the free help is my assumption), was good enough.\n\n## Cheapest test\n\nThis would test whether a narrower version deserves a fresh look. It does not change the verdict on the idea as put.\n\n- **This week:** speak to 10 electricians who write their own quotes. Ask how long the last three took, what they have already tried and what they paid for it.\n- **Then ask for money:** offer a refundable $99 pre-order for one specific outcome, such as \"your 20 commonest jobs priced and ready to send\". Do not build any lessons first.\n- **Pass:** at least 3 of the 10 pay. Compliments and email sign-ups do not count.\n- **Drop date:** Sunday 6 December 2026. If fewer than 3 have paid, or you could not reach 10, drop the narrower version too.\n\n## Open questions that could change the verdict\n\n1. Are you an electrician or estimator with a method you can show cuts quoting time, with before-and-after timings?\n2. Do you already reach electricians through a list, channel, trade body or wholesaler?\n3. Have any electricians asked you for this or paid you for help with quoting?\n4. Which country and what kind of work? A local gap in pricing training could exist; my searches did not establish one for the UK or anywhere else.\n5. Is speed the real pain, or is it winning jobs and charging enough? If it is the latter, that is a different idea and should be judged separately.\n\n**Sources**\n- [Jobber pricing comparison (getstaxen)](https://www.getstaxen.com/best-estimating-app/electrical)\n- [QuoteIQ comparison (vendor page)](https://myquoteiq.com/easiest-software-electrical-contractors/)\n- [AI quoting roundup (aionx)](https://aionx.co/trade-services/best-ai-electricians/)\n- [Mike Holt estimating video program](https://www.mikeholt.com/productitem.php?id=2969)\n- [iBidElectric course](https://www.ibidelectric.com/electrical-estimating-course/)\n- [DC Trades Mentoring course](https://dctradesmentoring.com/electrical-estimating-course/)\n- [Udemy trades estimating course](https://www.udemy.com/course/comprehensive-estimating-handyman-plumbers-electricians/)\n- [Kajabi on why courses don't sell](https://www.kajabi.com/blog/why-most-online-courses-never-sell)\n- [IEC economic impact study](https://ieci.org/wp-content/uploads/2026/06/IEC-Economic-Impact-Results-Final-6.23.26.pdf)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: Kill. A course is a slow, unproven way to sell quoting speed when software already sells it, and the brief describes no demand and nothing you own that would make electricians pick yours.**",
+  "usd": 0.3113,
+  "tokens": {
+    "claude-sonnet-5-5": 153225,
+    "claude-haiku-5-5": 144235
+  }
+}

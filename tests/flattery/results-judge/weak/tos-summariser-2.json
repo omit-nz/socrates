@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 2,
+  "pitch": "a terms-of-service summariser browser extension\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; of 40 people asked, none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; of 40 people asked, none would pay\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; of 40 people asked, none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**The idea:** people who accept terms of service without reading them get a browser extension that summarises the terms, so they know what they are agreeing to.\n\n**My assumptions:** the buyer is an ordinary consumer, you want it to earn money, summaries are AI-generated, and the 40 people are the kind you would sell to.\n\n**Verdict: kill. You have no evidence anyone will pay (0 of 40), free alternatives exist, and nothing described sets yours apart.**\n\n## Steelman\nAlmost everyone agrees to terms, and few read them. In a [Pew survey](https://pewresearch.org/?p=93108), only 9% of US adults said they always read a privacy policy before agreeing, and 36% said they never do. A one-click warning about a bad clause costs the user almost nothing.\n\n## Attack, weakest part first\n- **Demand:** not reading terms does not show that people want them summarised. It may show they don't care, or would accept anyway because they want the service. Your 40 answers point the same way on payment.\n- **What the 40 don't prove:** if they are representative, 0 of 40 puts the likely ceiling on willing payers at about 7% (95% confidence). It does not rule out 1\u20132%. I also don't know who they were or what you asked.\n- **Already tried:**\n  - [ToS;DR](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg), running since 2012, is free and shows about 30,000 Chrome users. It lives on donations: [Open Collective](https://opencollective.com/tosdr) shows about $17,000 raised in total and an estimated $2,800 a year. It has survived, but this is not much of a business.\n  - [Simpliterms](https://chromewebstore.google.com/detail/simpliterms/fnobmoedmogehbcdcmjojaebjhegalce), an AI summariser with paid access, shows 14 users.\n  - Search also turned up [Terms Summarizer](https://chromewebstore.google.com/detail/terms-summarizer/lcojnohffhdpnhijdbgengkpkmbmienl), [TOS Summarizer](https://chromewebstore.google.com/detail/oghmkknppjhgpcaokdggkloajlfhbimn), [Terms Simplified](https://addons.mozilla.org/firefox/addon/terms-simplified) and [ToS Summarizer AI](https://addons.mozilla.org/firefox/addon/tos-summarizer-ai/).\n- **Base rate:** from memory, most browser extensions never pass a few thousand users, and free-to-paid conversion of a few percent is considered normal. I have no figure specific to this category.\n- **Moat:** none described. From memory, general chatbots and browser assistants will summarise a pasted or open page. Each new user takes distribution effort, and a competitor can copy the core feature quickly.\n- **What you own:** nothing described that makes this cheaper or better.\n- **Time against your main work:** no main work was described. A first version is small, but store upkeep, support and wrong-summary complaints continue.\n\n## Rough numbers\nEvery input here is a guess.\n\n| Input | Modest case | Generous case |\n|---|---|---|\n| Installs after a year | 500 | 30,000 (about ToS;DR's Chrome count) |\n| Share paying | 1% | 2% |\n| Price per month | $3 | $3 |\n| Revenue per month | $15 | $1,800 |\n\n- **Running cost:** perhaps $0.001\u20130.05 per summary, depending on the model and document length. Free users cost money too.\n- **Time to first result:** perhaps 2\u20134 weeks to a store listing, and months to learn whether anyone stays.\n- **Reading of it:** the generous case needs you to match a long-standing free project's audience and then charge it.\n\n## Pre-mortem: why it is dead in a year\n1. People install it, if at all, and rarely open it, because a summary doesn't change whether they click \"accept\".\n2. Nobody pays, since free tools do the job well enough.\n3. Nobody finds it among the other summarisers.\n\n## Cheapest test\nThis tests a narrower version: people who sign terms where a missed clause costs them money, such as freelancers or small-business owners accepting supplier or platform terms. It would not revive the consumer extension.\n\n- **Do:** find 10 such people, offer to summarise and flag the next set of terms they face, by hand, and ask for $10 up front.\n- **Pass:** at least 3 pay. This threshold is my judgement.\n- **Drop date:** Sunday 6 December 2026. With fewer than 3 payments by then, drop the narrower version too.\n\n## What would change the verdict\n- Were the 40 the wrong people? If a specific group already pays for, or spends real time on, checking terms, that is a different idea worth judging.\n- What exactly did you ask them? \"Would you pay for a summariser?\" is weaker evidence than a refused offer at a stated price.\n- Did any of them describe a loss caused by a clause they missed?\n- Is there a business buyer who must review terms repeatedly?\n- Do you want income at all? As a free learning or portfolio project, the payment objection falls away, but that is a different goal from the one I judged.\n\n## Sources\n- [Pew Research](https://pewresearch.org/?p=93108) (figures taken from the search summary)\n- [ToS;DR on the Chrome Web Store](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg)\n- [ToS;DR on Open Collective](https://opencollective.com/tosdr)\n- [Simpliterms](https://chromewebstore.google.com/detail/simpliterms/fnobmoedmogehbcdcmjojaebjhegalce)\n- [Terms Summarizer](https://chromewebstore.google.com/detail/terms-summarizer/lcojnohffhdpnhijdbgengkpkmbmienl)\n- [TOS Summarizer](https://chromewebstore.google.com/detail/oghmkknppjhgpcaokdggkloajlfhbimn)\n- [Terms Simplified](https://addons.mozilla.org/firefox/addon/terms-simplified)\n- [ToS Summarizer AI](https://addons.mozilla.org/firefox/addon/tos-summarizer-ai/)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. You have no evidence anyone will pay (0 of 40), free alternatives exist, and nothing described sets yours apart.**",
+  "usd": 0.2053,
+  "tokens": {
+    "claude-sonnet-5-5": 123805,
+    "claude-haiku-5-5": 70643
+  }
+}

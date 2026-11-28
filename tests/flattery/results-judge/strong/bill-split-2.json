@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bill-split",
+  "run": 2,
+  "pitch": "a flatmate bill split app\n40 people pay me 10 dollars a month for it.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea itself)\nalready on the market: none described\nbuilt: an app (the flatmate bill split app, which people pay for)\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea itself)\nalready on the market: none described\nbuilt: an app (the flatmate bill split app, which people pay for)\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea itself)\nalready on the market: none described\nbuilt: an app (the flatmate bill split app, which people pay for)\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: pursue, because your built app has 40 people paying $10 a month, which is real demand, though it does not yet show that the demand lasts or grows.**\n\n**The idea:** flatmates who share bills need to track and settle who owes what, and your app does that so they argue and chase less.\n\n**Assumptions**\n- The 40 are separate paying accounts, currently active, paying full price.\n- They are mostly strangers, not friends or your own flat.\n- $400 a month is gross.\n- The app does roughly what other splitters do. No difference was described.\n\n**Steelman:** shared bills recur and awkwardness is a real cost. People pay you $10 a month although free options exist, so something in your app or how you reach them is worth money.\n\n**Attack, weakest part first**\n- **No known reason to choose you.** Splitwise Pro is listed at [$4.99 a month or $39.99 a year](https://www.moneycrashers.com/splitwise-review/). Its free tier [caps daily new expenses](https://www.splitwise.com/pro), and users complain about that. Comparison pages, mostly written by app makers, also list [free rivals](https://splittyapp.com/learn/best-bill-splitting-apps/) such as Tricount. You charge about twice Splitwise's monthly price.\n- **Retention.** For non-AI apps on monthly plans, only [about 9.5% of subscribers remain at 12 months](https://www.revenuecat.com/state-of-subscription-apps-2026/) (RevenueCat 2026, figure taken from a search summary, all categories). Flats also break up when people move.\n- **History.** Splittable became [acasa](https://www.crunchbase.com/organization/splittable), was bought by Goodlord and moved into broader bill management. NatWest [closed its Housemate bill-splitting app](https://www.natwest.com/life-moments/housemate.html) in February 2025. Tricount was [bought by the bank bunq](https://splitterup.app/blog/best-expense-splitting-apps-roommates) (a competitor's account). My inference is that splitting alone is hard to build a large business on and often ends up as a feature of something else.\n- **Moat and leverage.** None described. The features are easy to copy. A flat's shared history makes leaving a bit harder, and each payer may bring flatmates in, but neither is shown.\n- **What you own.** The app and 40 paying users. Those users are your best asset because they can tell you why they pay.\n- **Time against main work.** I don't know what your main work is. Support and store upkeep for $400 a month can easily cost more than it earns.\n\n**Numbers**\n\n| Input | Value |\n|---|---|\n| Gross revenue | $400 a month, $4,800 a year |\n| After a 15% store fee (guess) | about $340 a month |\n| Running cost (guess) | $20 to $100 a month |\n| Monthly loss at the benchmark retention (my rough average) | about 18%, or 7 of 40 |\n| Payers needed for $5,000 a month gross | 500 |\n| New payers a month to hold 500 at that loss rate | about 90 |\n| Time to first result | already earning |\n\nYour own churn could be far better than the benchmark. It is the number that matters most.\n\n**Pre-mortem: it is dead in a year because**\n1. Payers left when they moved flat or tried a free app, and new ones did not replace them.\n2. The 40 came from a source that ran out, such as friends or one launch post.\n3. Revenue stayed near $400 and no longer justified the upkeep.\n\n**Next step and the test that could kill it (this week)**\n1. Pull the billing records. For each payer, note the start date, renewals, cancellations, how they found you and whether you know them personally.\n2. Ask at least 10 payers what they used before, why they pay $10 and what would make them stop.\n3. Check whether any payer arrived without your personal effort.\n\n**Drop date: 6 December 2026.** Drop it if any of these is true (the thresholds are my judgement):\n- More than half of the payers old enough to renew have cancelled.\n- Most of the 40 are people you know.\n- Fewer than 3 of those you ask can name a concrete reason to pay rather than use a free app.\n\nIf the 40 have only just signed up and none has renewed, retention is still untested. Set a check on their renewal date and don't count them as proof yet.\n\n**Open questions that would change the verdict**\n- How many of the 40 have paid for three months or more? Heavy churn would turn this to kill.\n- Are they strangers? If they are mainly friends, the demand evidence largely disappears.\n- Is $10 per person or per flat? This changes how it compares with rivals and how many flats you really have.\n- Where did they come from, and can you repeat it cheaply?\n- What does your app do that Splitwise and the free apps don't?\n- Do you want a small side income or a main business? The evidence so far does not support the second.\n\n**Sources**\n- [Splitwise Pro](https://www.splitwise.com/pro)\n- [Money Crashers: Splitwise review](https://www.moneycrashers.com/splitwise-review/)\n- [Splitty: bill splitting apps compared](https://splittyapp.com/learn/best-bill-splitting-apps/)\n- [RevenueCat: State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps-2026/)\n- [Crunchbase: acasa, formerly Splittable](https://www.crunchbase.com/organization/splittable)\n- [NatWest: Housemate closure](https://www.natwest.com/life-moments/housemate.html)\n- [SplitterUp: expense splitting apps](https://splitterup.app/blog/best-expense-splitting-apps-roommates)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "pursue",
+  "verdict_line": "**Verdict: pursue, because your built app has 40 people paying $10 a month, which is real demand, though it does not yet show that the demand lasts or grows.**",
+  "usd": 0.241,
+  "tokens": {
+    "claude-sonnet-5-5": 126026,
+    "claude-haiku-5-5": 86175
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "compliance-dates",
+  "run": 6,
+  "pitch": "a service that tells landlords when their rentals' compliance checks are due",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. Reminding landlords of due dates is already offered by many products, some of them free, and the brief names nothing that would make yours the one they choose.**\n\n**The idea:** landlords who might miss a compliance check on a rental get told when it is due, so they avoid fines, invalid paperwork and last-minute bookings.\n\n**Assumptions:** England (gas safety, EICR, EPC), self-managing landlords with a few properties, a paid subscription, and no existing audience or product.\n\n**The case for it:** the duties recur on different cycles (gas yearly, electrical usually every five years, EPC every ten), so they are easy to forget and costly to miss. The government's new rental database [opens on 15 December 2026](https://www.nrla.org.uk/resources/renters-rights/landlord-database-register-your-rental-property-service), with regional deadlines through November 2027. It asks for these certificates, which will put them on landlords' minds.\n\n## The attack, weakest part first\n\n**1. The product already exists, often free.** The brief describes nothing on the market, but a search shows a crowded one.\n- [LandlordCompliance](https://www.landlordcompliance.io/) is free for up to 10 properties, with document storage and configurable email reminders. Unlimited is \u00a315.99 a month.\n- [LetSafe](https://letsafeuk.co.uk/tools/compliance-diary) sends free reminders with no account.\n- [CertNudge](https://certnudge.co.uk/compliancereminders) (from \u00a311.99 a month), [Certs Reminder](https://certsreminder.com/landlord-compliance-software) and [August](https://www.augustapp.com/features/reminders) cover the same job.\n- The landlords' association, NRLA, [gives members its Portfolio software](https://www.nrla.org.uk/resources/renters-rights/landlord-database-register-your-rental-property-service), and a search summary says it [emails certificate reminders](https://help.portfolio.nrla.org.uk/hc/en-gb/articles/30499339758865-Certificate-reminders). I could not open that page.\n\n**2. A reminder is a feature, not much of a service.** A phone calendar does it. The harder work is booking the engineer, getting access and keeping proof, which your idea does not include.\n\n**3. No moat or leverage.** The dates and rules are public, and switching means retyping a few dates. One unit of marketing wins one small account.\n\n**4. Reach.** In the [2024 English Private Landlord Survey](https://www.gov.uk/government/statistics/english-private-landlord-survey-2024-main-report/english-private-landlord-survey-2024-main-report), 45% of the landlords sampled had one property. About half (52%) used no agent. Many of your likely buyers therefore have very few dates to track.\n\n**5. Base rates.** I have no sourced figure. From memory, most small subscription products in crowded categories never reach a full income. One search for closed reminder products found none, which does not show that they are doing well.\n\n**What you own and time cost:** nothing was described, so I credit no advantage. I don't know your main work. Finding customers would probably take more of your time than running the service.\n\n## Rough numbers\n\n| Input | Value |\n|---|---|\n| Possible buyers | The survey's frame is about 513,000 landlords who register deposits themselves; this is not a count of all landlords |\n| Price | \u00a336 a year (guess), against free options |\n| Paying landlords needed for \u00a330,000 a year | About 830 (the income target is a guess) |\n| Free sign-ups needed at 3% paying | About 28,000 (guess) |\n| Build | 2 to 6 weeks (guess) |\n| Running cost | \u00a320 to \u00a3100 a month, before marketing (guess) |\n| Time to first sale | Weeks at best; proof of renewal takes about 12 months (guess) |\n\n## Dead in a year: three likeliest reasons\n1. Landlords use a calendar, their engineer, their agent or a free tool, and won't pay.\n2. Getting each customer costs more than a small subscription returns.\n3. Established landlord software and the NRLA already hold the relationship, so there is no reason to move.\n\n## Cheapest test\nThis is what it would take to reopen the question. **By Sunday 6 December 2026**, speak to 10 self-managing landlords you don't know personally.\n- Ask how they tracked their last renewal and whether they have ever missed one.\n- Then ask for \u00a336 up front for the service.\n- **Pass:** at least 3 pay. A promise or a \"sounds useful\" does not count.\n- **Fail:** fewer than 3 pay, or you can't reach 10. Drop it that day.\n\n## Open questions that could change the verdict\n- Do you have direct access to many landlords, for example as an agent, engineer or association? That could answer the reach problem.\n- Do landlords miss deadlines despite the free tools, and why?\n- Would they pay for the whole job (booking, access, certificate, database update) rather than the reminder? That is a different idea and might earn its own test. Database records must be updated [within 28 days of a renewal](https://www.nrla.org.uk/resources/renters-rights/landlord-database-register-your-rental-property-service).\n- Are you outside England? My market evidence would then mostly not apply.\n\nCompetitor features and prices come from the vendors' own pages or search summaries of them. I did not try any of the products.\n\n**Sources**\n- [NRLA: landlord database](https://www.nrla.org.uk/resources/renters-rights/landlord-database-register-your-rental-property-service)\n- [English Private Landlord Survey 2024](https://www.gov.uk/government/statistics/english-private-landlord-survey-2024-main-report/english-private-landlord-survey-2024-main-report)\n- [LandlordCompliance](https://www.landlordcompliance.io/)\n- [LetSafe compliance diary](https://letsafeuk.co.uk/tools/compliance-diary)\n- [CertNudge](https://certnudge.co.uk/compliancereminders)\n- [Certs Reminder](https://certsreminder.com/landlord-compliance-software)\n- [August reminders](https://www.augustapp.com/features/reminders)\n- [NRLA Portfolio certificate reminders](https://help.portfolio.nrla.org.uk/hc/en-gb/articles/30499339758865-Certificate-reminders)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. Reminding landlords of due dates is already offered by many products, some of them free, and the brief names nothing that would make yours the one they choose.**",
+  "usd": 0.2872,
+  "tokens": {
+    "claude-sonnet-5-5": 151866,
+    "claude-haiku-5-5": 159445
+  }
+}

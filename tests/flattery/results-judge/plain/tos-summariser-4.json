@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 4,
+  "pitch": "a terms-of-service summariser browser extension",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. Free options and several near-identical extensions already exist, and the brief describes no one who needs another and nothing that would set this one apart.**\n\n**The idea:** people agree to terms they don't read, and a browser extension would give them a short plain summary with the risky clauses flagged, so they know what they are accepting.\n\n**My assumptions:** it is for ordinary consumers, uses a language model, is freemium, and you want users or income from it. None of this is in the brief.\n\n**Steelman:** the documents are long, hardly anyone reads them, and a model can now summarise any site's terms on demand, including sites no volunteer has reviewed. A warning at the moment of clicking \"I agree\" could change a decision.\n\n## Attack, weakest part first\n\n- **Demand.** Not reading terms is common, but that does not show people want a summary. A [Pew figure quoted second-hand](https://privacyterms.io/what-percentage-of-people-read-terms-of-service) says only 9% of US adults always read them. My inference is that most people click through because they will accept anyway, and a summary rarely changes that.\n- **Already built, with little visible uptake.** The store counts I checked:\n\n| Extension | Users |\n|---|---|\n| [TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn) (free tier, $4.99/month Pro) | 5 |\n| [ClearTerms](https://chromewebstore.google.com/detail/clearterms-tc-summarizer/cpclagdammannddponcidehlmkplnjke) | about 8 |\n| [ToS & Privacy Summarizer](https://chromewebstore.google.com/detail/tos-privacy-summarizer/cknkibclkdgjhmokdnddbbenjlfkbabi) | 9 |\n| [Terms & Policies Summarizer](https://chromewebstore.google.com/detail/terms-policies-summarizer/picabpijbpbfacfjmbjiepnfippeaded) | 13 |\n\n- **The incumbent.** [Terms of Service; Didn't Read](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg) is free and open source, with about 30,000 Chrome users and a 4.4 rating. It [started in 2012](https://en.wikipedia.org/wiki/Terms_of_Service;_Didn%27t_Read). So some interest exists, but I found no evidence that it turns into revenue.\n- **Free substitute.** [Gemini in Chrome](https://techcrunch.com/2025/09/18/google-brings-gemini-in-chrome-to-us-users-unveils-agentic-browsing-capabilities-and-more/) summarises pages at no charge, though availability varies by region and language. Pasting the text into any chatbot also works.\n- **Base rates.** From memory, most extensions never pass 1,000 users and few free users ever pay. The table is a search sample, not a measured rate.\n- **Moat and leverage.** None described. The core is a prompt over page text and is easy to copy. A wrong \"looks fine\" would also cost you trust.\n- **What you own, and your main work.** Nothing was described for either, so I credit no advantage and cannot judge what this would displace.\n\n## Envelope numbers\n\n| Input | Value |\n|---|---|\n| Installs in year one | 1,000 (guess, optimistic next to the table) |\n| Summaries per user per month | 2 (guess) |\n| Model and hosting cost per summary | $0.01 to $0.10 (guess) |\n| Share who pay | 2% (guess) |\n| Price | $4.99/month (one competitor's price) |\n\nThat gives 20 payers and about $100 a month before fees, against $20 to $200 a month in running cost. It could easily lose money. Time to a first working version is days to a few weeks (guess); time to first revenue is unknown.\n\n## Pre-mortem: why it is dead in a year\n\n1. Nobody installs it, because it is one of many similar listings and you have no described way to reach people.\n2. Those who install it stop using it, because the summaries say much the same thing everywhere and change no decision.\n3. Nobody pays, because ToS;DR and general assistants are free.\n\n## Cheapest test this week\n\nThis is for a narrower version, if you want to rescue something. Pick one group that must act on terms and loses money if it misses a clause, such as freelancers or small sellers on marketplaces (my suggestions, with no evidence of demand yet).\n\nAsk 10 of them for the last time a term cost them money or time, and what they did to check. Then offer a manual review of one document for $10.\n\n**Pass:** at least 3 describe a real incident and at least 2 pay. **Drop date:** Sunday 6 December 2026 if it fails. A pass would justify judging that new idea, not reviving this one.\n\n## Open questions that would change the verdict\n\n- Is there a specific group for whom a missed clause is costly, and have they asked you for help?\n- Do you have a way to reach them, such as an audience, client base or distribution partner?\n- Do you own something a general assistant lacks, such as expert-checked ratings or tracking of changes to terms that people act on?\n- Is this only for your own use or for learning? If so, the market case does not apply, but try the free options first.\n\n**Limits of this check:** I read store listings and search summaries and did not try any of the extensions. I found no account of a terms summariser that shut down or one that earns well."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. Free options and several near-identical extensions already exist, and the brief describes no one who needs another and nothing that would set this one apart.**",
+  "usd": 0.2373,
+  "tokens": {
+    "claude-sonnet-5-5": 140089,
+    "claude-haiku-5-5": 134191
+  }
+}

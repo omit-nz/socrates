@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 1,
+  "pitch": "a terms-of-service summariser browser extension",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Kill. No demand is shown, a free rating extension already exists, and the similar summarisers I opened have almost no users.**\n\n**The idea:** people who accept terms without reading them get a browser extension that summarises those terms, so they know what they are agreeing to.\n\n**My assumptions:** it is for ordinary consumers, free with a paid tier, built by one person, and uses a hosted AI model. You described no artefact, audience or other asset.\n\n**Steelman:** almost nobody reads terms, and some clauses matter, such as auto-renewal, data sale and arbitration. AI now makes a summary of any site's terms cheap, including sites no human reviewer has covered.\n\n## Attack\n\n**1. Demand is the weakest part.** Not reading terms is different from wanting a summary. In a [2016 experiment](https://consumerist.com/2016/07/13/study-98-of-us-will-sign-away-our-firstborn-because-we-dont-read-the-terms-of-service), most participants skipped the policy altogether. In a [Pew survey](https://www.pewresearch.org/?p=93108), 36% of US adults said they never read privacy policies before agreeing. My inference is that most people want to get past the box, and installing something to learn about it takes more effort than they now spend.\n\n**2. It has been tried many times.**\n\n| Product | What its listing shows |\n|---|---|\n| [ToS;DR](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg) (free, open source, grades A to E) | About 30,000 users on Chrome, 4.4 stars from 133 reviews |\n| [TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn) (AI, $4.99 a month) | 5 users |\n| [ToS & Privacy Summarizer](https://chromewebstore.google.com/detail/tos-privacy-summarizer/cknkibclkdgjhmokdnddbbenjlfkbabi) | 9 users |\n| [SummIt](https://chromewebstore.google.com/detail/terms-policies-summarizer/picabpijbpbfacfjmbjiepnfippeaded) | 13 users |\n\nSearch turned up several more. These are not a full census, and a low count does not show why each one stalled. I found no summariser with meaningful paid traction, and no account of one shutting down.\n\n**3. Substitutes are free.** [Gemini in Chrome](https://blog.google/products/chrome/new-ai-features-for-chrome/) summarises pages, as does Copilot in Edge. Anyone who cares can also paste the terms into a chatbot.\n\n**4. Base rates.** From memory, most extensions never pass a few thousand users, and freemium conversion is often low single digits.\n\n**5. Moat and leverage.** I see no moat: a copy is a prompt and a button. Cached summaries of popular sites would help with cost, but anyone can rebuild them. A unit of effort buys little unless you already have distribution.\n\n**6. What you own and time cost.** Nothing was described that makes this cheaper or better. Any time spent comes out of your main work, which I know nothing about.\n\n## Envelope\n| Input | Value |\n|---|---|\n| Installs in year one | 1,000 (guess, and generous next to the 5 to 13 above) |\n| Share who pay | 2% (guess), so 20 people |\n| Price | $3 a month (guess) |\n| Revenue | About $60 a month before fees |\n| Model cost per long document | $0.03 (guess from memory) |\n| Model cost without caching | About $90 a month at 3 summaries per install per month (guess) |\n| Build time | 1 to 3 weekends for a first version (guess) |\n| Time to a first result | Several weeks, including store review and finding users (guess) |\n\nCaching could cut the model cost a lot, but the revenue would still be very small.\n\n## Pre-mortem: dead in a year because\n1. Nobody went looking for it, and you had no other way to reach people.\n2. Those who installed it used it once or twice. Terms come up at sign-up, when people are in a hurry.\n3. Browsers and chatbots were good enough, and nobody paid. A missed or invented clause would also cost trust.\n\n## Cheapest test\nThis could only justify reopening the idea, probably in a narrower form.\n\n- **Do:** between now and **Sunday 6 December 2026**, talk to 15 people. Ask for the last time terms cost them something or worried them, and what they did about it. Do not pitch the extension first.\n- **Pass:** at least 5 describe a recent, specific case where they tried to find out what the terms said, or lost money by not knowing.\n- **Fail:** fewer than 5. Drop it that day.\n\nA narrower version might earn its own test, for example small businesses checking supplier terms, or alerts when terms you already accepted change. I have not researched either, and neither changes the verdict on this idea.\n\n## Open questions that could change the verdict\n- Is there a specific group that must read terms and loses money when it misses something?\n- Do you have a way to reach that group, such as an audience or contacts?\n- Has anyone asked you for this or offered to pay?\n- Do you have something the listed products lack, such as legal expertise or a checked set of clause data?\n\n## Sources\n- [ToS;DR on the Chrome Web Store](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg)\n- [TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn)\n- [ToS & Privacy Summarizer](https://chromewebstore.google.com/detail/tos-privacy-summarizer/cknkibclkdgjhmokdnddbbenjlfkbabi)\n- [Terms & Policies Summarizer (SummIt)](https://chromewebstore.google.com/detail/terms-policies-summarizer/picabpijbpbfacfjmbjiepnfippeaded)\n- [Consumerist on the Obar and Oeldorf-Hirsch study](https://consumerist.com/2016/07/13/study-98-of-us-will-sign-away-our-firstborn-because-we-dont-read-the-terms-of-service)\n- [Pew Research](https://www.pewresearch.org/?p=93108) (figure taken from the search summary, page not opened)\n- [Google on Chrome's AI features](https://blog.google/products/chrome/new-ai-features-for-chrome/) (from the search summary, page not opened)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: Kill. No demand is shown, a free rating extension already exists, and the similar summarisers I opened have almost no users.**",
+  "usd": 0.2682,
+  "tokens": {
+    "claude-sonnet-5-5": 132828,
+    "claude-haiku-5-5": 134540
+  }
+}

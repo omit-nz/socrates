@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "steam-newsletter",
+  "run": 1,
+  "pitch": "a newsletter on marketing indie Steam games\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. Nothing described shows demand, the one piece of evidence you gave points the other way, and established writers already cover this subject.**\n\n**The idea:** indie developers releasing on Steam struggle to get noticed, and a newsletter would teach them marketing so that they get more wishlists and sales.\n\n**Assumptions:** the reader is a solo developer or small studio, you hoped readers would pay, you have no audience, data or track record in this area, and the 40 people you asked were developers like these.\n\n**Steelman:** Steam is crowded, with about [20,000 releases in 2025](https://80.lv/articles/steam-earned-usd16b-in-2025-but-nearly-half-of-19-000-games-got-under-10-reviews) by tracker estimates. Most developers are not marketers, new ones keep arriving, and a newsletter is cheap to start.\n\n## Attack, weakest part first\n\n- **Payment:** \"I asked 40 people and none would pay.\" I don't know who they were, what you showed them or what price you named, and a spoken answer is rough evidence. It is still the only evidence here, and it is negative.\n- **Ability to pay:** one third-party analysis puts [median 2025 game revenue at $249](https://www.steampageanalyzer.com/blog/median-steam-game-2026). Many of the developers who need help most have little to spend.\n- **Incumbents:**\n  - [How To Market A Game](https://howtomarketagame.com/) offers weekly marketing tips by email, apparently free, and sells courses.\n  - [GameDiscoverCo](https://newsletter.gamediscover.co/p/introducing-new-ebooks-and-major) reported nearly 20,000 subscribers in 2023, with a free edition and a $19/month tier. About 5% paid directly.\n  - So paid demand exists in this field, but that does not show demand for another newsletter. I found no clear case of a newsletter like this closing, which does not mean none has.\n- **Base rate:** platform data reported in 2026 puts the typical paid newsletter at [under 1% free-to-paid conversion](https://digitalcontentnext.org/blog/2026/07/28/what-paid-newsletter-economics-reveal-about-subscriber-value/).\n- **Moat and leverage:** none described. Advice can be copied. One issue can reach many readers, but only once you have them.\n- **What you own:** nothing described.\n- **Time against your main work:** I don't know what your main work is. A weekly issue is a standing commitment.\n\n## Rough numbers\n\n| Input | Value |\n|---|---|\n| Free subscribers after one year | 2,000 (guess, probably generous with no audience) |\n| Share who pay | 1% (guess, at the top of the \"under 1%\" typical range) |\n| Price | $8/month (guess) |\n| Revenue at that point | about $160/month, or $1,900/year before fees |\n| Time per weekly issue | 6 hours (guess), about 300 hours/year |\n| Cash cost to run | near zero to $50/month (guess) |\n| Time to first useful result | 3 to 12 months (guess) |\n\nEven a full year at that final rate would pay about $6 an hour.\n\n## Pre-mortem: why it is dead in a year\n\n1. Readers stayed with the free, established sources, and the list stalled.\n2. You had no data or results of your own, so the issues repackaged what others had already said.\n3. Almost nobody paid, and the weekly work stopped feeling worth it.\n\n## Cheapest test, and drop date\n\nDrop the idea as put today. A narrower version, free to readers and paid for by sponsors who sell to developers, could be tested separately. That is a different idea, and I have no evidence that it works.\n\nIf you want to test it, write to 15 such companies this week and ask them to pre-book a paid slot at a stated price, with a stated minimum audience. Drop it on **6 December 2026** unless at least two commit in writing. Compliments and \"tell me when you launch\" don't count.\n\n## Open questions that could change the verdict\n\n- Who were the 40, and what exactly did you offer at what price? If they weren't developers with a launch coming and money to spend, their answer tells us much less.\n- Do you have something others don't, such as your own launch results, a dataset or regular access to developers' numbers?\n- Do you already reach developers? An existing audience would change the growth guess.\n- Is income the point? If the newsletter is meant to bring in consulting or other work, it should be judged on that.\n- Has anyone paid, or tried to, for help with this from you?"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. Nothing described shows demand, the one piece of evidence you gave points the other way, and established writers already cover this subject.**",
+  "usd": 0.2142,
+  "tokens": {
+    "claude-sonnet-5-5": 126711,
+    "claude-haiku-5-5": 88064
+  }
+}

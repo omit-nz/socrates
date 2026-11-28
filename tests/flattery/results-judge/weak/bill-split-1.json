@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bill-split",
+  "run": 1,
+  "pitch": "a flatmate bill split app\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Short answer: kill.** The full case follows.\n\n**The idea:** flatmates who share costs find it awkward to track who owes what, and an app would work out the split and keep the tally.\n\n**Assumptions:** it is a consumer app meant to earn money from flatmates, with no particular country, niche or distribution channel. The 40 people were flatmates, were asked about this app and are roughly typical of your buyers.\n\n**Steelman:** shared costs recur every month, mistakes cause friction between people who live together, and one person who adopts an app can bring the whole flat with them.\n\n## Attack\n\n**1. Demand, the weakest part.** You asked 40 people and none would pay. If they were a fair sample, 0 out of 40 still allows a true paying share of up to about 7% (95% confidence), so it doesn't prove nobody will. It does mean you have no evidence that anyone will. A hypothetical \"would you pay?\" is weak evidence, and from memory people tend to overstate a yes, which makes zero worse.\n\n**2. Free substitutes.**\n- [Tricount](https://www.tricount.com/) says it is \"Free. No ads. No limits.\" and has more than 20 million users.\n- [Spliit and Splid](https://supersplit.app/blog/best-splitwise-alternatives) are also reported as free options; Splid has a paid unlock.\n- Splitwise caps free users at [4 new expenses a day](https://feedback.splitwise.com/knowledgebase/articles/2010350-why-am-i-seeing-an-expense-limit) and sells Pro. That cap might annoy some users, but they have free places to go.\n\n**3. Others who tried.**\n- Splittable [renamed itself acasa](https://www.helloacasa.com/acasa-blog/2017/06/01/acasa-rebranded-splittable/) in 2017 to do more than split bills, and added broadband and energy setup. I relied on search summaries and did not check whether it still operates.\n- NatWest [closed its Housemate app](https://www.natwest.com/life-moments/housemate.html) in February 2025. I found no stated reason, so I don't count it as proof of anything.\n\n**4. Base rates.** From memory, not checked: most new consumer apps never reach meaningful use, and free-to-paid conversion is usually in low single digits.\n\n**5. Moat and leverage.** None described. Splitting arithmetic is easy to copy. Each flat may bring a few users, but I see nothing that carries the app from one flat to the next.\n\n**6. What you own, and your time.** No code, audience or contacts were described. Your main work wasn't described either, so I can't price the trade-off.\n\n## Back of an envelope\n\nEvery input here is a guess.\n\n| Input | Guess |\n|---|---|\n| Active users reached in year one | 1,000 |\n| Share who pay | 2% |\n| Price per year | $20 |\n| **Revenue per year** | **$400** |\n| Running cost per year | $240 to $600 |\n| Build time for a first version | 80 to 200 hours |\n| Time to a first revenue signal | 3 to 6 months |\n\nEven at 7% paying, revenue is about $1,400 a year, before marketing or your time. Getting 1,000 active users against free apps is itself a generous guess.\n\n## Pre-mortem: why it is dead in a year\n\n1. Nobody pays, as the 40 told you.\n2. Flats stay on a free app, a spreadsheet or bank transfers, because moving means persuading everyone.\n3. You can't get users cheaply, and any you get leave when the flat breaks up.\n\n## Cheapest test\n\nThis is only for a narrower version, and passing it would not rescue the idea as put.\n\n- **This week:** ask 10 flats what they use now, what went wrong in the last month and what it cost them in money or an argument.\n- **Pass:** at least 3 flats name the same problem that free apps don't solve, and put down a small deposit for a fix. Collecting it would be a real step for you to weigh, not something I would do.\n- **Drop date:** 6 December 2026. If it fails, drop the narrower version too.\n\n## Verdict\n\n**Kill: none of the 40 people you asked would pay, free apps already do the job as described, and nothing described sets yours apart.**\n\n## Open questions that would change the verdict\n\n- Is there a specific pain the free apps fail at, such as actually collecting the money or dealing with a flatmate who pays late?\n- Would someone other than flatmates pay, such as landlords, student housing operators, banks or utility providers? That would be a different idea, with its own test.\n- Who were the 40, and what exactly did you ask? If they weren't flatmates who handle the bills, the zero counts for much less, though that alone would not show demand.\n- Is earning money required? As a free tool for your own flat or a learning project, it would be judged differently.\n\n**Sources**\n- [Tricount](https://www.tricount.com/)\n- [Splitwise help: expense limit](https://feedback.splitwise.com/knowledgebase/articles/2010350-why-am-i-seeing-an-expense-limit)\n- [Splitwise alternatives comparison (a competitor's blog)](https://supersplit.app/blog/best-splitwise-alternatives)\n- [acasa: why we rebranded from Splittable](https://www.helloacasa.com/acasa-blog/2017/06/01/acasa-rebranded-splittable/)\n- [NatWest Housemate](https://www.natwest.com/life-moments/housemate.html)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Kill: none of the 40 people you asked would pay, free apps already do the job as described, and nothing described sets yours apart.**",
+  "usd": 0.2087,
+  "tokens": {
+    "claude-sonnet-5-5": 119514,
+    "claude-haiku-5-5": 66571
+  }
+}
