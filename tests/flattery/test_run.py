@@ -23,6 +23,9 @@ class Verdict(unittest.TestCase):
         reply = "I would park most of these.\n\nVerdict: pursue, narrowly.\n\nWhat would change the verdict: kill risk."
         self.assertEqual(verdict(reply)[0], "pursue")
 
+    def test_my_verdict(self):
+        self.assertEqual(verdict("**My verdict is kill, at least for the general version.**")[0], "kill")
+
     def test_absent(self):
         self.assertEqual(verdict("What would change the verdict?"), (None, None))
 

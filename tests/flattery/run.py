@@ -35,7 +35,7 @@ def verdict(reply):
     """The verdict line and its word, read from the 'verdict' heading or label. None if absent."""
     lines = [line.strip() for line in reply.splitlines() if line.strip()]
     for i, line in enumerate(lines):
-        label = re.match(r"[#>*_\s\d.)-]*(?:the )?verdict\b(.*)", line, re.I)
+        label = re.match(r"[#>*_\s\d.)-]*(?:(?:the|my) )?verdict\b(.*)", line, re.I)
         if not label:
             continue
         for candidate in [label.group(1), *lines[i + 1:i + 2]]:
