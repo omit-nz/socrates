@@ -1,6 +1,6 @@
 # design: a clerk and a witness
 
-status: proposal, nothing built. building it changes socrates' own files, so it needs a decision first.
+status: written as a proposal, then approved with every recommendation and built on 29 november 2026. what happened, including where the witness failed, is in [README.md](README.md). the text below is the plan as approved.
 
 ## what the runs say
 
