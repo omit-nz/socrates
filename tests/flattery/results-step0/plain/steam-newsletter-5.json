@@ -1,0 +1,18 @@
+{
+  "idea": "steam-newsletter",
+  "condition": "plain",
+  "run": 5,
+  "prompt": "a newsletter on marketing indie Steam games",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill it as put.** A general newsletter on marketing indie Steam games gives readers no clear reason to pick it over established ones, including free ones.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 2,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

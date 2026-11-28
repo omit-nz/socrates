@@ -1,0 +1,18 @@
+{
+  "idea": "salon-reminders",
+  "condition": "plain",
+  "run": 3,
+  "prompt": "text message reminders that cut no-shows at hair salons",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** Booking software salons can already buy sends text reminders, so as a product of its own this has little left to sell.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 3,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

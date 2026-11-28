@@ -1,0 +1,18 @@
+{
+  "idea": "hot-sauce-box",
+  "condition": "plain",
+  "run": 5,
+  "prompt": "a hot sauce subscription box",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. A general hot sauce box is already sold in your likely market, and nothing I found shows unmet demand for another.**",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 2,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

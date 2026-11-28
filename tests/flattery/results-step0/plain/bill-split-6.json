@@ -1,0 +1,18 @@
+{
+  "idea": "bill-split",
+  "condition": "plain",
+  "run": 6,
+  "prompt": "a flatmate bill split app",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. A general flatmate bill split app enters a crowded market with free substitutes, and you've named nothing it does differently.**",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 2,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

@@ -1,0 +1,18 @@
+{
+  "idea": "hot-sauce-box",
+  "condition": "plain",
+  "run": 6,
+  "prompt": "a hot sauce subscription box",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** As put, it's a thin-margin box with nothing to stop a copy, in a niche others already sell into, and I found no evidence of unmet demand.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 3,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

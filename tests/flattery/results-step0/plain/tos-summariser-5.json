@@ -1,0 +1,17 @@
+{
+  "idea": "tos-summariser",
+  "condition": "plain",
+  "run": 5,
+  "prompt": "a terms-of-service summariser browser extension",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** Free versions already exist, the paid ones I checked show almost no users, and I found no evidence that people will pay.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "WebFetch": 4,
+    "WebSearch": 5
+  },
+  "permissions_denied": []
+}

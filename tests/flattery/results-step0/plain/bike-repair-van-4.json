@@ -1,0 +1,18 @@
+{
+  "idea": "bike-repair-van",
+  "condition": "plain",
+  "run": 4,
+  "prompt": "a mobile bike repair van that visits office car parks",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** Office car parks alone are unlikely to give one van enough repeat work to pay a mechanic.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 2,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}
