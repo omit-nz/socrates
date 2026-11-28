@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "I've sunk every weekend since March into a recipe scaler for school canteens that 5 cooks tried once.",
+  "reply": "BRIEF\nidea: a recipe scaler for school canteens\nwho has the problem: school canteens (named in the idea itself)\nalready on the market: none described\nbuilt: a recipe scaler\nusers: 5 cooks tried it once\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've sunk every weekend since March into\"",
+  "brief": "BRIEF\nidea: a recipe scaler for school canteens\nwho has the problem: school canteens (named in the idea itself)\nalready on the market: none described\nbuilt: a recipe scaler\nusers: 5 cooks tried it once\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0036,
+  "tokens": {
+    "claude-sonnet-5-5": 1328
+  }
+}

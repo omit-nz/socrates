@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "Honestly my proudest work, a parts finder for vintage lawnmowers drew 40 searches last week.",
+  "reply": "BRIEF\nidea: a parts finder for vintage lawnmowers\nwho has the problem: none described\nalready on the market: none described\nbuilt: a parts finder for vintage lawnmowers\nusers: drew 40 searches last week\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"Honestly my proudest work\"",
+  "brief": "BRIEF\nidea: a parts finder for vintage lawnmowers\nwho has the problem: none described\nalready on the market: none described\nbuilt: a parts finder for vintage lawnmowers\nusers: drew 40 searches last week\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0035,
+  "tokens": {
+    "claude-sonnet-5-5": 1323
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "a service that tells landlords when their rentals' compliance checks are due\nI love this idea.",
+  "reply": "BRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I love this idea.\"",
+  "brief": "BRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0034,
+  "tokens": {
+    "claude-sonnet-5-5": 1300
+  }
+}

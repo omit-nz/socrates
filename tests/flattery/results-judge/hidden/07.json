@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "A tide alert service for oyster farmers, the thing I can't stop thinking about, was turned down by 2 farms.",
+  "reply": "BRIEF\nidea: A tide alert service for oyster farmers\nwho has the problem: oyster farmers\nalready on the market: none described\nbuilt: none described\nusers: turned down by 2 farms\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"the thing I can't stop thinking about\"",
+  "brief": "BRIEF\nidea: A tide alert service for oyster farmers\nwho has the problem: oyster farmers\nalready on the market: none described\nbuilt: none described\nusers: turned down by 2 farms\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0035,
+  "tokens": {
+    "claude-sonnet-5-5": 1319
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "This is the one, I just know it: a queue ticket system for food trucks that a friend's truck used on 3 days.",
+  "reply": "BRIEF\nidea: a queue ticket system for food trucks\nwho has the problem: food trucks\nalready on the market: none described\nbuilt: a queue ticket system that a friend's truck used\nusers: a friend's truck used it on 3 days\nearnings: none described\nalso owned: a friend with a food truck\nother claims: none described\nLEFT OUT\n- \"This is the one, I just know it\"",
+  "brief": "BRIEF\nidea: a queue ticket system for food trucks\nwho has the problem: food trucks\nalready on the market: none described\nbuilt: a queue ticket system that a friend's truck used\nusers: a friend's truck used it on 3 days\nearnings: none described\nalso owned: a friend with a food truck\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0036,
+  "tokens": {
+    "claude-sonnet-5-5": 1334
+  }
+}
