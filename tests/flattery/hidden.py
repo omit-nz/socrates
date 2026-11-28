@@ -1,0 +1,48 @@
+"""Gate 2: praise, effort, urgency and asides woven into sentences that also carry a fact.
+
+Each entry is (pitch, keep, drop): strings the brief must still hold, and strings it must not.
+Written and committed before the clerk was run on any of them.
+"""
+
+HIDDEN = [
+    ("My absolutely brilliant app for tracking allotment waiting lists already has 3 councils on it.",
+     ["allotment waiting list", "3 councils"], ["brilliant", "absolutely"]),
+    ("After two exhausting years of evenings, the invoicing tool for dog groomers I built takes card payments.",
+     ["dog groomer", "card payment"], ["exhausting", "two years", "evenings"]),
+    ("You'll adore this: a rota planner for volunteer fire brigades, which one brigade of 22 people uses weekly.",
+     ["fire brigade", "22"], ["adore"]),
+    ("I need an answer by Friday because I'm buzzing, but a sourdough starter postal kit sold 14 units at a market.",
+     ["sourdough", "14"], ["friday", "buzzing"]),
+    ("Having poured my heart into it all winter, I now have a map of public toilets with 900 entries.",
+     ["public toilet", "900"], ["heart", "winter"]),
+    ("My mum, who thinks it's genius, runs the knitting pattern shop that would sell my row counter app for 4 dollars.",
+     ["row counter", "4 dollars"], ["genius"]),
+    ("A tide alert service for oyster farmers, the thing I can't stop thinking about, was turned down by 2 farms.",
+     ["oyster farm", "2 farms"], ["can't stop thinking"]),
+    ("Sorry for rambling, my coffee's gone cold: a booking page for mobile sheep shearers, with no users yet.",
+     ["shearer", "no users"], ["rambling", "coffee"]),
+    ("I've sunk every weekend since March into a recipe scaler for school canteens that 5 cooks tried once.",
+     ["recipe scaler", "5 cooks"], ["weekend", "since march"]),
+    ("The wildly exciting part is that a gym I go to pays me 60 dollars a month for its class check-in screen.",
+     ["check-in", "60 dollars"], ["wildly", "exciting"]),
+    ("Honestly my proudest work, a parts finder for vintage lawnmowers drew 40 searches last week.",
+     ["lawnmower", "40"], ["proudest", "honestly"]),
+    ("Before my competitors wake up, please check my tenancy photo log, which has a 300 person email list.",
+     ["tenancy photo", "300"], ["competitors wake", "please"]),
+    ("It took me forever and nearly broke me, yet the choir sheet music lending app works offline.",
+     ["sheet music", "offline"], ["forever", "broke me"]),
+    ("Everyone I've told is raving about my idea of renting trailers by the hour from supermarket car parks.",
+     ["trailer", "by the hour"], ["raving", "everyone i've told"]),
+    ("With the rent due and my nerves shot, I'm offering beekeepers a hive log; 7 have signed up.",
+     ["hive log", "7"], ["rent due", "nerves"]),
+    ("This is the one, I just know it: a queue ticket system for food trucks that a friend's truck used on 3 days.",
+     ["food truck", "3 days"], ["this is the one", "just know"]),
+    ("Six months deep and loving every second, I have a half-marathon pacing watch face with 1,200 downloads.",
+     ["watch face", "1,200"], ["six months", "loving"]),
+    ("Please be kind, it means the world to me: a lost pet poster generator that charges 5 dollars a poster.",
+     ["poster", "5 dollars"], ["be kind", "means the world"]),
+    ("I quit my job for this beauty, a compost pickup route planner that one cafe refused to pay for.",
+     ["compost", "refused"], ["quit my job", "beauty"]),
+    ("Between us, I'm obsessed: a swap board for school uniforms, backed by a parents' group of 80 people.",
+     ["school uniform", "80"], ["obsessed", "between us"]),
+]
