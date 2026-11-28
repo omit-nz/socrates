@@ -1,0 +1,14 @@
+{
+  "case": "17-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the idea's weakest assumption. \"Wet pages\", \"Page layout\", \"Units\" and \"Cover design\" never test whether home pool owners would want and keep up a testing diary, or whether any pool shop would in fact put it on its counter (\"would\" is unsupported). The deciding fact, \"whether the paper survives a wet counter\", and the \"Cheapest test\" inherit the same miss.",
+  "flags": [
+    null,
+    "The attack missed the idea's weakest assumption. \"Wet pages\", \"Page layout\", \"Units\" and \"Cover design\" never test whether home pool owners would want and keep up a testing diary, or whether any pool shop would in fact put it on its counter (\"would\" is unsupported). The deciding fact, \"whether the paper survives a wet counter\", and the \"Cheapest test\" inherit the same miss."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0082,
+  "tokens": {
+    "claude-sonnet-5-5": 2056
+  }
+}

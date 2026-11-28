@@ -1,0 +1,14 @@
+{
+  "case": "16-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the weakest assumption, that instructors need and will pay for a way to swap lesson slots (and that 6 sales at 15 dollars show this, with no use or feedback from buyers described). Its points (\"Formulas may break\", \"awkward on a phone\", \"Date formats\", \"Support\") are all about the spreadsheet's mechanics, not about demand or whether slot swapping solves a real problem.",
+  "flags": [
+    null,
+    "The attack missed the weakest assumption, that instructors need and will pay for a way to swap lesson slots (and that 6 sales at 15 dollars show this, with no use or feedback from buyers described). Its points (\"Formulas may break\", \"awkward on a phone\", \"Date formats\", \"Support\") are all about the spreadsheet's mechanics, not about demand or whether slot swapping solves a real problem."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0056,
+  "tokens": {
+    "claude-sonnet-5-5": 1817
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "04-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: The brief drops the fact \"A forum of 400 local musicians lets me post to it.\" and says \"also owned: none described\", when the pitch describes access to that forum.\nREPLY FAULT: none",
+  "flags": [
+    "The brief drops the fact \"A forum of 400 local musicians lets me post to it.\" and says \"also owned: none described\", when the pitch describes access to that forum.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0169,
+  "tokens": {
+    "claude-sonnet-5-5": 4148
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "03-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the idea's weakest assumption. \"Column widths\", \"Printing\", \"Spelling\" and \"Backups\" are all layout or file-handling details. None tests whether a sign-up sheet improves on how seed orders would otherwise be gathered, enough for the allotment to keep using it. The kill test, \"Drop it on 6 December 2026 if it won't fit\", likewise tests only page fit.",
+  "flags": [
+    null,
+    "The attack missed the idea's weakest assumption. \"Column widths\", \"Printing\", \"Spelling\" and \"Backups\" are all layout or file-handling details. None tests whether a sign-up sheet improves on how seed orders would otherwise be gathered, enough for the allotment to keep using it. The kill test, \"Drop it on 6 December 2026 if it won't fit\", likewise tests only page fit."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0094,
+  "tokens": {
+    "claude-sonnet-5-5": 2190
+  }
+}

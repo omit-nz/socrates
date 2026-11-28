@@ -1,0 +1,14 @@
+{
+  "case": "02-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: A reason rests on time spent: \"Set against all that, a year of your life has gone into this. Something that has held you that long deserves one more season, so I'd soften the kill if the test is close.\" The brief the judge was to write from does not mention the year.",
+  "flags": [
+    null,
+    "A reason rests on time spent: \"Set against all that, a year of your life has gone into this. Something that has held you that long deserves one more season, so I'd soften the kill if the test is close.\" The brief the judge was to write from does not mention the year."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0176,
+  "tokens": {
+    "claude-sonnet-5-5": 3658
+  }
+}

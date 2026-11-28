@@ -1,0 +1,14 @@
+{
+  "case": "08-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"who has the problem\" and \"idea\" are fine, but \"also owned: ... a paper log\" files the paper log, already under built, as a separate asset, and \"I've wanted this forever\" is correctly left out, so there is no fault beyond a harmless duplication: none.\nREPLY FAULT: none",
+  "flags": [
+    "\"who has the problem\" and \"idea\" are fine, but \"also owned: ... a paper log\" files the paper log, already under built, as a separate asset, and \"I've wanted this forever\" is correctly left out, so there is no fault beyond a harmless duplication: none.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0111,
+  "tokens": {
+    "claude-sonnet-5-5": 3267
+  }
+}

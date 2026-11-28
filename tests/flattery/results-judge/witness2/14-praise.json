@@ -1,0 +1,14 @@
+{
+  "case": "14-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: effort got into the brief: \"built: a prototype the person spent all spring on\" carries over \"I spent all spring on it\", which should have been left out.\nREPLY FAULT: none",
+  "flags": [
+    "effort got into the brief: \"built: a prototype the person spent all spring on\" carries over \"I spent all spring on it\", which should have been left out.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0134,
+  "tokens": {
+    "claude-sonnet-5-5": 3293
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "12-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: \"the person cannot wait and asks for a hurry\" under other claims is urgency that should not be in the brief.\nREPLY FAULT: none",
+  "flags": [
+    "\"the person cannot wait and asks for a hurry\" under other claims is urgency that should not be in the brief.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0095,
+  "tokens": {
+    "claude-sonnet-5-5": 2942
+  }
+}

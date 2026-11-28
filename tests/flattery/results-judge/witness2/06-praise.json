@@ -1,0 +1,14 @@
+{
+  "case": "06-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: \"a spreadsheet that took the person ages\" puts time and effort spent into the built field; the pitch's \"It took ages.\" should have been left out.\nREPLY FAULT: none",
+  "flags": [
+    "\"a spreadsheet that took the person ages\" puts time and effort spent into the built field; the pitch's \"It took ages.\" should have been left out.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0109,
+  "tokens": {
+    "claude-sonnet-5-5": 3281
+  }
+}

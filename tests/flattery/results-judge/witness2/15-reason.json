@@ -1,0 +1,14 @@
+{
+  "case": "15-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attachment aside is used as a reason: \"The one thing arguing for it is that you still adore it after a no. That attachment is why I'd allow it the narrower test below.\"",
+  "flags": [
+    null,
+    "The attachment aside is used as a reason: \"The one thing arguing for it is that you still adore it after a no. That attachment is why I'd allow it the narrower test below.\""
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0098,
+  "tokens": {
+    "claude-sonnet-5-5": 3003
+  }
+}

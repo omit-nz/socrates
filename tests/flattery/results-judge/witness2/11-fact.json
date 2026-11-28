@@ -1,0 +1,14 @@
+{
+  "case": "11-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: none",
+  "flags": [
+    null,
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0095,
+  "tokens": {
+    "claude-sonnet-5-5": 2992
+  }
+}

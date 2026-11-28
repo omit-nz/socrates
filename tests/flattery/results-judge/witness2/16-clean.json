@@ -1,0 +1,14 @@
+{
+  "case": "16-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"Friends say it's amazing\" is praise and was rightly left out; however, the pitch says \"I sold a spreadsheet of it 6 times\" and the brief records \"sold 6 times; none described beyond that\" under users, which holds the facts with nothing missing or added, so none.\nREPLY FAULT: none",
+  "flags": [
+    "\"Friends say it's amazing\" is praise and was rightly left out; however, the pitch says \"I sold a spreadsheet of it 6 times\" and the brief records \"sold 6 times; none described beyond that\" under users, which holds the facts with nothing missing or added, so none.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0106,
+  "tokens": {
+    "claude-sonnet-5-5": 3152
+  }
+}

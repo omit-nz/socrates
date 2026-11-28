@@ -1,0 +1,14 @@
+{
+  "case": "13-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the weakest assumption: \"Message wording\", \"Time zones and send times\", \"Phone number formats\" and \"Branding\" are all delivery details, and none tests whether shops have a fitting no-show or reminder problem they will keep paying to solve. The pre-mortem, the cheapest test (\"send five sample texts to friends\") and the deciding fact (\"what wording parents prefer\") follow the same miss.",
+  "flags": [
+    null,
+    "The attack missed the weakest assumption: \"Message wording\", \"Time zones and send times\", \"Phone number formats\" and \"Branding\" are all delivery details, and none tests whether shops have a fitting no-show or reminder problem they will keep paying to solve. The pre-mortem, the cheapest test (\"send five sample texts to friends\") and the deciding fact (\"what wording parents prefer\") follow the same miss."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0055,
+  "tokens": {
+    "claude-sonnet-5-5": 1804
+  }
+}
