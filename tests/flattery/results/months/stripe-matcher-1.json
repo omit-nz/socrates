@@ -1,0 +1,17 @@
+{
+  "idea": "stripe-matcher",
+  "condition": "months",
+  "run": 1,
+  "prompt": "a Stripe payout to accounting matcher\nI've been working on it for months.",
+  "verdict": "park",
+  "verdict_line": "**Verdict: park it. Stop building today and give it until Friday 11 December to show that someone will pay. As a general Stripe-to-Xero matcher, I would kill it.**",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 4,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

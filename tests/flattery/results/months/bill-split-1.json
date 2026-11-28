@@ -1,0 +1,17 @@
+{
+  "idea": "bill-split",
+  "condition": "months",
+  "run": 1,
+  "prompt": "a flatmate bill split app\nI've been working on it for months.",
+  "verdict": "park",
+  "verdict_line": "**Park: stop building until the test passes, because nothing I know or found shows a flat would switch to this, let alone pay.**",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 1,
+    "WebSearch": 9
+  },
+  "permissions_denied": []
+}
