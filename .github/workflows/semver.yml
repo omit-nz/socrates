@@ -1,0 +1,34 @@
+name: semver
+
+# Installs keep the copy they have until .claude-plugin/plugin.json's version changes, so every
+# pull request releases one, and it must be the next one.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+jobs:
+  semver:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: bash scripts/semver.test.sh
+      # HEAD is the pull request merged into its base, so the base is its first parent. A release
+      # with no tag is the commit that set the base's version, tagged here for the script to find.
+      - name: The version is the next one
+        run: |
+          set -euo pipefail
+          manifest=.claude-plugin/plugin.json
+          old=$(git show "HEAD^1:$manifest" | jq -r .version)
+          git rev-parse -q --verify "refs/tags/v$old" >/dev/null ||
+            git tag "v$old" "$(git log -1 --format=%H -G'"version":' HEAD^1 -- "$manifest")"
+          scripts/semver.sh release "$(jq -r .version "$manifest")"
+      - name: The title and commits say what they release
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: scripts/semver.sh pr "$TITLE" HEAD^1
