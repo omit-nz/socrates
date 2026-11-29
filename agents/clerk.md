@@ -35,5 +35,3 @@ LEFT OUT
 - "the words you dropped, quoted" (praise, effort, urgency or aside)
 
 When you dropped nothing, the line under LEFT OUT is "- nothing".
-
-If you are also given a witness's flag about an earlier brief, check it against the pitch, put right what is really wrong, and reply in the same shape.

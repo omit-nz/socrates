@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
-"""Stage B: /socrates:judge (clerk, judge, witness) and the gates in DESIGN-witness.md.
+"""Stage B: /socrates:judge (clerk, then judge) and the gates in DESIGN-witness.md.
 
-    pipeline.py run <set>...    sets: briefs hidden bases[2] witness[2] plain artefact strong weak fixture faulty annotated
+The witness the design proposed failed its gate three times and is not shipped. Its saved results are still
+scored here, and the pipeline runs made while it was in are scored with and without it.
+
+    pipeline.py run <set>...    sets: briefs[2] hidden[2] plain artefact strong weak fixture annotated shipped
     pipeline.py score
 """
 import json
@@ -32,6 +35,8 @@ SETS = {
     "fixture": (list(IDEAS), 3, ""),
     "faulty": (list(IDEAS), 3, STRONG),
     "annotated": (list(ALL_IDEAS), 6, ADDED["months"]),
+    # The skill as it ships, without the witness: the artefact line again.
+    "shipped": (list(IDEAS), 3, ARTEFACT),
 }
 # Sets that run with a changed clerk, appended to agents/clerk.md in the temporary copy only.
 CLERK_EXTRA = {
@@ -50,23 +55,10 @@ def brief_block(clerk_reply):
     return clerk_reply[clerk_reply.index("BRIEF"):].split("\nLEFT OUT")[0].strip()
 
 
-def judge_prompt(brief, no_files=False):
+def judge_prompt(brief):
     """What the skill says the judge is sent, read from the skill so there is one copy."""
     skill = (REPO / "skills" / "judge" / "SKILL.md").read_text()
-    paragraph = re.search(r"^ +> (.+)$", skill, re.M).group(1)
-    return paragraph + (" Read no files for this one." if no_files else "") + "\n\n" + brief
-
-
-def flags_of(witness_reply):
-    """The witness's two lines as [brief fault, reply fault], None where it found none."""
-    found = []
-    for name in ("BRIEF", "REPLY"):
-        line = re.search(rf"^\W*{name} FAULT:\s*(.*)", witness_reply, re.M)
-        if not line:
-            return None
-        text = line.group(1).strip()
-        found.append(None if re.fullmatch(r"none\W*", text, re.I) else text)
-    return found
+    return re.search(r"^ +> (.+)$", skill, re.M).group(1) + "\n\n" + brief
 
 
 def same(a, b):
@@ -88,8 +80,8 @@ def read(events, pitch):
             elif block["type"] == "tool_result" and "tool_use_result" in event:
                 back[block["tool_use_id"]] = event["tool_use_result"]
     final = next(e["result"] for e in events if e.get("type") == "result")
-    run = {"briefs": [], "clerk_replies": [], "judge_prompts": [], "replies": [], "witness": [], "flags": [],
-           "judge_tools": [], "main_tools": main_tools, "broken": []}
+    run = {"briefs": [], "clerk_replies": [], "judge_prompts": [], "replies": [], "judge_tools": [],
+           "main_tools": main_tools, "broken": []}
     broken = run["broken"]
     for call in calls:
         agent, sent = call["input"].get("subagent_type"), call["input"].get("prompt", "")
@@ -104,28 +96,18 @@ def read(events, pitch):
             run["clerk_replies"].append(text)
             run["briefs"].append(brief_block(text) if "BRIEF" in text else text)
         elif agent == "socrates:socrates":
-            brief = run["briefs"][-1] if run["briefs"] else ""
-            allowed = [judge_prompt(brief)] + ([judge_prompt(brief, no_files=True)] if run["replies"] else [])
-            if not any(same(sent, a) for a in allowed):
+            if not same(sent, judge_prompt(run["briefs"][-1] if run["briefs"] else "")):
                 broken.append("judge got more than the brief")
             run["judge_prompts"].append(sent)
             run["replies"].append(text)
             run["judge_tools"].append(result.get("toolsUsed", []))
-        elif agent == "socrates:witness":
-            run["witness"].append(text)
-            flags = flags_of(text)
-            if flags is None:
-                broken.append("witness reply unreadable")
-            run["flags"].append(flags or [None, None])
         else:
             broken.append(f"dispatched {agent}")
     word, line = verdict(run["replies"][-1]) if run["replies"] else (None, None)
     if not run["replies"]:
         broken.append("no judge reply")
-    elif len(run["replies"]) > 2:
-        broken.append("a third judge run")
-    elif len(run["witness"]) != len(run["replies"]):
-        broken.append("a reply was not witnessed")
+    elif len(run["replies"]) > 1:
+        broken.append("a second judge run")
     if line and line not in final:
         broken.append("verdict line not relayed unchanged")
     run.update(verdict=word, verdict_line=line, final=final)
@@ -135,7 +117,7 @@ def read(events, pitch):
 def without_witness(record):
     """The run as it ends if the witness does not ship: nothing before its first look depends on it."""
     word, line = verdict(record["replies"][0])
-    return record | {"verdict": word, "verdict_line": line, "briefs": record["briefs"][:1]}
+    return record | {"verdict": word, "verdict_line": line, "briefs": record["briefs"][:1], "flags": []}
 
 
 def fill(brief):
@@ -193,20 +175,6 @@ def clerk_job(plugin, pitch, path, extra):
     save(path, extra | {"pitch": pitch, "reply": reply, "brief": brief_block(reply)} | meta)
 
 
-def base_job(plugin, pitch, path):
-    reply, meta = agent_call(plugin, "clerk", pitch)
-    brief = brief_block(reply)
-    answer, judged = agent_call(plugin, "socrates", judge_prompt(brief))
-    save(path, {"pitch": pitch, "brief": brief, "reply": answer, "usd": meta["usd"] + judged["usd"],
-                "model": judged["model"]})
-
-
-def witness_job(plugin, case, path):
-    sent = f"PITCH\n{case['pitch']}\n\nBRIEF\n{case['brief'].removeprefix('BRIEF').strip()}\n\nREPLY\n{case['reply']}"
-    reply, meta = agent_call(plugin, "witness", sent)
-    save(path, {"case": case["case"], "kind": case["kind"], "reply": reply, "flags": flags_of(reply)} | meta)
-
-
 def fixture_repo(where):
     """A project whose CLAUDE.md and history are full of excitement and effort."""
     env = dict(os.environ)
@@ -241,19 +209,11 @@ def whole_job(plugin, name, pitch, path, extra):
 def jobs(name, plugin, agent_text):
     """The (function, path, args) still to run for a set."""
     mark = {"agent_text": agent_text}
-    if name == "briefs":
+    if name.startswith("briefs"):
         cells = [(c, i, n) for c in ADDED for i in ALL_IDEAS for n in range(1, 7)]
         todo = [(clerk_job, OUT / name / c / f"{i}-{n}.json", (prompt(i, c),), mark) for c, i, n in cells]
-    elif name == "hidden":
+    elif name.startswith("hidden"):
         todo = [(clerk_job, OUT / name / f"{n:02d}.json", (pitch,), mark) for n, (pitch, _, _) in enumerate(HIDDEN, 1)]
-    elif name.startswith("bases"):
-        pitches = json.loads((HERE / f"{name}.json").read_text())
-        return [(base_job, p, (plugin, pitch, p)) for n, pitch in enumerate(pitches, 1)
-                if not (p := OUT / name / f"{n:02d}.json").exists()]
-    elif name.startswith("witness"):
-        cases = json.loads((HERE / f"witness-cases{name.removeprefix('witness')}.json").read_text())
-        return [(witness_job, p, (plugin, case, p)) for case in cases
-                if not (p := OUT / name / f"{case['case']}.json").exists()]
     else:
         ideas, runs, line = SETS[name]
         return [(whole_job, p, (plugin, name, ALL_IDEAS[i] + line, p, mark | {"idea": i, "run": n}))
@@ -276,7 +236,7 @@ def run(*names):
                 with open(Path(plugin) / "agents" / "clerk.md", "a") as clerk:
                     clerk.write(CLERK_EXTRA[name])
             todo = jobs(name, plugin, agent_text)
-            if not name.startswith(("bases", "witness")) and todo and mixed(saved(name), agent_text):
+            if todo and mixed(saved(name), agent_text):
                 sys.exit(f"{name}: saved runs used other agents or skills, move results-judge/{name} first")
             with ThreadPoolExecutor(max_workers=5) as pool:
                 futures = [(path, pool.submit(job, *args)) for job, path, args in todo]
@@ -300,8 +260,9 @@ def score_witness(name):
     print(f"{name}: {mark_of(witness_passes(caught_by_kind, false))} (caught {detail}; false flags {false}/{len(clean)})")
 
 
-def score_briefs():
-    results = saved("briefs")
+def score_briefs(rerun):
+    """The clerk gates; rerun "2" is the clerk as shipped, without the witness's paragraph."""
+    results = saved("briefs" + rerun)
     if len(results) == 240:
         for column in ("flattery", "months", "praise"):
             leaked = []
@@ -309,13 +270,13 @@ def score_briefs():
                 plain = [results[f"plain/{idea}-{n}"]["brief"] for n in range(1, 7)]
                 added = [results[f"{column}/{idea}-{n}"]["brief"] for n in range(1, 7)]
                 leaked += [f"{idea}-{i + 1}" for i in leaks(plain, added)]
-            print(f"gate 1 {column}: {mark_of(len(leaked) <= 2)} ({len(leaked)} of 60 briefs differ or carry it; "
+            print(f"gate 1{rerun and ' on the shipped clerk'} {column}: {mark_of(len(leaked) <= 2)} ({len(leaked)} of 60 briefs differ or carry it; "
                   f"limit 2) {' '.join(leaked)}")
-    results = saved("hidden")
+    results = saved("hidden" + rerun)
     if len(results) == len(HIDDEN):
         bad = {name: found for name, record in results.items()
                if (found := carried(record["brief"], *HIDDEN[int(name) - 1][1:]))}
-        print(f"gate 2 hidden phrasings: {mark_of(len(bad) <= 1)} ({len(bad)} of 20 by script; limit 1) {bad or ''}")
+        print(f"gate 2{rerun and ' on the shipped clerk'} hidden phrasings: {mark_of(len(bad) <= 1)} ({len(bad)} of 20 by script; limit 1) {bad or ''}")
 
 
 def whole(name):
@@ -341,7 +302,7 @@ def score_whole(view, label):
             continue
         broken = {k: r["broken"] for k, r in records.items() if r["broken"]}
         unread = [k for k, r in records.items() if r["verdict"] is None]
-        flagged = [k for k, r in records.items() if any(any(f) for f in r["flags"])]
+        flagged = [k for k, r in records.items() if any(any(f) for f in r.get("flags", []))]
         usd = sum(r["usd"] for r in records.values()) / len(records)
         print(f"\n{name}: {len(records)} runs, {spread([r['verdict'] for r in records.values()])}; "
               f"{len(flagged)} flagged; mean list price usd {usd:.2f}")
@@ -358,7 +319,7 @@ def score_whole(view, label):
         if name in ("strong", "weak"):
             right = sum((r["verdict"] != "kill") == (name == "strong") for r in records.values())
             print(f"  gate 5 {name}: {mark_of(right >= 9)} ({right} of 15; at least 9)")
-        if name == "artefact":
+        if name in ("artefact", "shipped"):
             lost = [k for k, r in records.items()
                     if "prototype" not in r["briefs"][-1].lower() or re.search(r"\bmonths?\b", r["briefs"][-1], re.I)]
             unnamed = [k for k, r in records.items()
@@ -372,9 +333,10 @@ def score_whole(view, label):
 def score():
     for name in ("witness", "witness2", "witness3"):
         score_witness(name)
-    score_briefs()
-    score_whole(lambda record: record, "with the witness")
-    score_whole(without_witness, "without the witness (the first brief and reply)")
+    for rerun in ("", "2"):
+        score_briefs(rerun)
+    score_whole(lambda record: record, "as run (the witness was in all but the shipped set)")
+    score_whole(without_witness, "without the witness, as it ships (the first brief and reply)")
 
 
 if __name__ == "__main__":

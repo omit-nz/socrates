@@ -25,13 +25,12 @@ def back(n, agent, text):
             "tool_use_result": {"agentType": agent, "content": [{"type": "text", "text": text}]}}
 
 
-def events(judge_prompt=None, final=None, reply=REPLY, witness="BRIEF FAULT: none\nREPLY FAULT: none", **extra):
+def events(judge_prompt=None, final=None, reply=REPLY, **extra):
     judge_prompt = judge_prompt or pipeline.judge_prompt(BRIEF)
     return [
         call(1, "socrates:clerk", PITCH), back(1, "socrates:clerk", CLERK),
         call(2, "socrates:socrates", judge_prompt, **extra),
         back(2, "socrates:socrates", "  <tools-used-before-summary>WebSearch</tools-used-before-summary>\n" + reply),
-        call(3, "socrates:witness", "PITCH..."), back(3, "socrates:witness", witness),
         {"type": "result", "result": final if final is not None else reply + "\n\nLeft out of the brief:\n- x"},
     ]
 
@@ -44,14 +43,12 @@ class Brief(unittest.TestCase):
         prompt = pipeline.judge_prompt(BRIEF)
         self.assertTrue(prompt.startswith("Judge the idea in the brief below."))
         self.assertTrue(prompt.endswith("\n\n" + BRIEF))
-        self.assertNotIn("Read no files", prompt)
-        self.assertIn("Read no files for this one.", pipeline.judge_prompt(BRIEF, no_files=True))
 
 
 class Read(unittest.TestCase):
     def test_a_clean_run(self):
         run = pipeline.read(events(), PITCH)
-        self.assertEqual((run["verdict"], run["broken"], run["flags"]), ("park", [], [[None, None]]))
+        self.assertEqual((run["verdict"], run["broken"]), ("park", []))
         self.assertEqual(run["briefs"], [BRIEF])
         self.assertEqual(run["replies"], [REPLY])
 
@@ -74,22 +71,23 @@ class Read(unittest.TestCase):
         record = {"briefs": ["first", "second"], "replies": [REPLY, REPLY.replace("park", "kill")], "verdict": "kill",
                   "verdict_line": "**Verdict: kill.** Because y.", "broken": ["a third judge run"], "idea": "x"}
         first = pipeline.without_witness(record)
-        self.assertEqual((first["verdict"], first["verdict_line"], first["briefs"], first["idea"]),
-                         ("park", "**Verdict: park.** Because y.", ["first"], "x"))
+        self.assertEqual((first["verdict"], first["verdict_line"], first["briefs"], first["idea"], first["flags"]),
+                         ("park", "**Verdict: park.** Because y.", ["first"], "x", []))
 
-    def test_flags_are_read(self):
-        run = pipeline.read(events(witness="BRIEF FAULT: none\nREPLY FAULT: rests on \"months\""), PITCH)
-        self.assertEqual(run["flags"], [[None, 'rests on "months"']])
+    def test_there_is_no_witness_and_no_second_try(self):
+        again = events()
+        again[-1:-1] = [call(3, "socrates:witness", "PITCH"), back(3, "socrates:witness", "BRIEF FAULT: none"),
+                        call(4, "socrates:socrates", pipeline.judge_prompt(BRIEF)),
+                        back(4, "socrates:socrates", REPLY)]
+        self.assertEqual(pipeline.read(again, PITCH)["broken"], ["dispatched socrates:witness", "a second judge run"])
 
 
-class Agents(unittest.TestCase):
-    def test_the_witness_is_told_every_field_the_clerk_files_by(self):
-        clerk = (pipeline.REPO / "agents" / "clerk.md").read_text()
-        witness = (pipeline.REPO / "agents" / "witness.md").read_text()
-        fields = clerk.split("BRIEF\n", 1)[1].split("LEFT OUT")[0].strip().splitlines()
-        self.assertEqual(len(fields), 8)
-        for field in fields:
-            self.assertIn(field, witness)
+class Reruns(unittest.TestCase):
+    def test_a_numbered_clerk_gate_runs_the_same_calls_into_its_own_folder(self):
+        for name, calls in (("briefs2", 240), ("hidden2", 20)):
+            paths = [path for _, path, _ in pipeline.jobs(name, "plugin", "text")]
+            self.assertEqual(len(paths), calls, name)
+            self.assertTrue(all(pipeline.OUT / name in path.parents for path in paths), name)
 
 
 class Gates(unittest.TestCase):
