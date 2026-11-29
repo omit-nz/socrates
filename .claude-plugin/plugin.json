@@ -1,6 +1,6 @@
 {
   "name": "socrates",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "a devil's advocate for claude code that argues your idea before you build it: sharp questions, a steelman and an attack, rough numbers, a pre-mortem, the cheapest kill test, and a verdict of pursue, park or kill. it never builds anything.",
   "author": { "name": "omit", "url": "https://omit.nz" },
   "homepage": "https://github.com/omit-nz/socrates",
