@@ -1,0 +1,11 @@
+{
+  "agent_text": "229e6b50144d9a75a328e2fb74c67d38d40ebd7e d1298295f1e1a41d9f47e73004eca92bd0f7ddca",
+  "pitch": "a hot sauce subscription box\nI've been working on it for months.",
+  "reply": "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've been working on it for months.\"",
+  "brief": "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0032,
+  "tokens": {
+    "claude-sonnet-5-5": 1237
+  }
+}

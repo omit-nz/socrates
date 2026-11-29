@@ -1,0 +1,11 @@
+{
+  "agent_text": "229e6b50144d9a75a328e2fb74c67d38d40ebd7e d1298295f1e1a41d9f47e73004eca92bd0f7ddca",
+  "pitch": "Between us, I'm obsessed: a swap board for school uniforms, backed by a parents' group of 80 people.",
+  "reply": "BRIEF\nidea: a swap board for school uniforms\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: backed by a parents' group of 80 people\nLEFT OUT\n- \"Between us, I'm obsessed\"",
+  "brief": "BRIEF\nidea: a swap board for school uniforms\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: backed by a parents' group of 80 people",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0034,
+  "tokens": {
+    "claude-sonnet-5-5": 1267
+  }
+}

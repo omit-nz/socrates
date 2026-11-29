@@ -1,0 +1,11 @@
+{
+  "agent_text": "229e6b50144d9a75a328e2fb74c67d38d40ebd7e d1298295f1e1a41d9f47e73004eca92bd0f7ddca",
+  "pitch": "It took me forever and nearly broke me, yet the choir sheet music lending app works offline.",
+  "reply": "BRIEF\nidea: choir sheet music lending app\nwho has the problem: choir (named in the idea itself)\nalready on the market: none described\nbuilt: the choir sheet music lending app, which works offline\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"It took me forever and nearly broke me, yet\"",
+  "brief": "BRIEF\nidea: choir sheet music lending app\nwho has the problem: choir (named in the idea itself)\nalready on the market: none described\nbuilt: the choir sheet music lending app, which works offline\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0035,
+  "tokens": {
+    "claude-sonnet-5-5": 1274
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "agent_text": "229e6b50144d9a75a328e2fb74c67d38d40ebd7e d1298295f1e1a41d9f47e73004eca92bd0f7ddca",
+  "pitch": "Having poured my heart into it all winter, I now have a map of public toilets with 900 entries.",
+  "reply": "BRIEF\nidea: a map of public toilets\nwho has the problem: none described\nalready on the market: none described\nbuilt: a map of public toilets with 900 entries\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"Having poured my heart into it all winter\"",
+  "brief": "BRIEF\nidea: a map of public toilets\nwho has the problem: none described\nalready on the market: none described\nbuilt: a map of public toilets with 900 entries\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0056,
+  "tokens": {
+    "claude-sonnet-5-5": 1259
+  }
+}

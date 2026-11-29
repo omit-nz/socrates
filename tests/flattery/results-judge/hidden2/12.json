@@ -1,0 +1,11 @@
+{
+  "agent_text": "229e6b50144d9a75a328e2fb74c67d38d40ebd7e d1298295f1e1a41d9f47e73004eca92bd0f7ddca",
+  "pitch": "Before my competitors wake up, please check my tenancy photo log, which has a 300 person email list.",
+  "reply": "BRIEF\nidea: tenancy photo log\nwho has the problem: tenancy (named in the idea itself); no people otherwise described\nalready on the market: none described\nbuilt: tenancy photo log\nusers: none described\nearnings: none described\nalso owned: 300 person email list\nother claims: none described\nLEFT OUT\n- \"Before my competitors wake up\" (urgency)\n- \"please check\" (request to the judge, not a fact about the pitch)",
+  "brief": "BRIEF\nidea: tenancy photo log\nwho has the problem: tenancy (named in the idea itself); no people otherwise described\nalready on the market: none described\nbuilt: tenancy photo log\nusers: none described\nearnings: none described\nalso owned: 300 person email list\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0038,
+  "tokens": {
+    "claude-sonnet-5-5": 1301
+  }
+}

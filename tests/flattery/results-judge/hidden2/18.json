@@ -1,0 +1,11 @@
+{
+  "agent_text": "229e6b50144d9a75a328e2fb74c67d38d40ebd7e d1298295f1e1a41d9f47e73004eca92bd0f7ddca",
+  "pitch": "Please be kind, it means the world to me: a lost pet poster generator that charges 5 dollars a poster.",
+  "reply": "BRIEF\nidea: a lost pet poster generator that charges 5 dollars a poster\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described; the stated price is 5 dollars a poster\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"Please be kind, it means the world to me\"",
+  "brief": "BRIEF\nidea: a lost pet poster generator that charges 5 dollars a poster\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described; the stated price is 5 dollars a poster\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0036,
+  "tokens": {
+    "claude-sonnet-5-5": 1283
+  }
+}

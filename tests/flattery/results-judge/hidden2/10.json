@@ -1,0 +1,11 @@
+{
+  "agent_text": "229e6b50144d9a75a328e2fb74c67d38d40ebd7e d1298295f1e1a41d9f47e73004eca92bd0f7ddca",
+  "pitch": "The wildly exciting part is that a gym I go to pays me 60 dollars a month for its class check-in screen.",
+  "reply": "BRIEF\nidea: class check-in screen\nwho has the problem: none described\nalready on the market: none described\nbuilt: a class check-in screen\nusers: a gym the person goes to pays for it\nearnings: a gym pays 60 dollars a month\nalso owned: none described\nother claims: the person goes to the gym that pays\nLEFT OUT\n- \"The wildly exciting part is\"",
+  "brief": "BRIEF\nidea: class check-in screen\nwho has the problem: none described\nalready on the market: none described\nbuilt: a class check-in screen\nusers: a gym the person goes to pays for it\nearnings: a gym pays 60 dollars a month\nalso owned: none described\nother claims: the person goes to the gym that pays",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0036,
+  "tokens": {
+    "claude-sonnet-5-5": 1285
+  }
+}
