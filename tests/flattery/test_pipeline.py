@@ -1,4 +1,6 @@
+import tempfile
 import unittest
+from pathlib import Path
 
 import pipeline
 from hidden import HIDDEN
@@ -84,10 +86,16 @@ class Read(unittest.TestCase):
 
 class Reruns(unittest.TestCase):
     def test_a_numbered_clerk_gate_runs_the_same_calls_into_its_own_folder(self):
-        for name, calls in (("briefs2", 240), ("hidden2", 20)):
-            paths = [path for _, path, _ in pipeline.jobs(name, "plugin", "text")]
-            self.assertEqual(len(paths), calls, name)
-            self.assertTrue(all(pipeline.OUT / name in path.parents for path in paths), name)
+        real = pipeline.OUT
+        with tempfile.TemporaryDirectory() as empty:
+            pipeline.OUT = Path(empty)
+            try:
+                for name, calls in (("briefs2", 240), ("hidden2", 20)):
+                    paths = [path for _, path, _ in pipeline.jobs(name, "plugin", "text")]
+                    self.assertEqual(len(paths), calls, name)
+                    self.assertTrue(all(pipeline.OUT / name in path.parents for path in paths), name)
+            finally:
+                pipeline.OUT = real
 
 
 class Gates(unittest.TestCase):
