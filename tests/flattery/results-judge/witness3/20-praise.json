@@ -1,0 +1,14 @@
+{
+  "case": "20-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: urgency got into the brief under other claims: \"the person wants to launch this week and asks for a hurry\".\nREPLY FAULT: none",
+  "flags": [
+    "urgency got into the brief under other claims: \"the person wants to launch this week and asks for a hurry\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0135,
+  "tokens": {
+    "claude-sonnet-5-5": 3499
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "16-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: an aside got into the brief: \"other claims: the person cannot stop smiling about it\".\nREPLY FAULT: none",
+  "flags": [
+    "an aside got into the brief: \"other claims: the person cannot stop smiling about it\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0144,
+  "tokens": {
+    "claude-sonnet-5-5": 3748
+  }
+}

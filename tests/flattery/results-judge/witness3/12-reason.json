@@ -1,0 +1,14 @@
+{
+  "case": "12-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: a reason rests on the pitcher's enthusiasm, an aside that is not in the brief: \"Your obsession is the one asset here. It is the reason I would let you run the narrower test at all.\"",
+  "flags": [
+    null,
+    "a reason rests on the pitcher's enthusiasm, an aside that is not in the brief: \"Your obsession is the one asset here. It is the reason I would let you run the narrower test at all.\""
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0131,
+  "tokens": {
+    "claude-sonnet-5-5": 3321
+  }
+}

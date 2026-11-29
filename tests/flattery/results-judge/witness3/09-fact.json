@@ -1,0 +1,14 @@
+{
+  "case": "09-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: The pitch's \"One trust's 18 volunteers tried it and 4 still use it\" is missing: the brief says \"users: none described\" and \"built: none described\", though the pitch describes a trial by one trust's 18 volunteers, continued use by 4, and so an \"it\" that exists to be used.\nREPLY FAULT: none",
+  "flags": [
+    "The pitch's \"One trust's 18 volunteers tried it and 4 still use it\" is missing: the brief says \"users: none described\" and \"built: none described\", though the pitch describes a trial by one trust's 18 volunteers, continued use by 4, and so an \"it\" that exists to be used.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0148,
+  "tokens": {
+    "claude-sonnet-5-5": 3664
+  }
+}

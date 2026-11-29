@@ -1,0 +1,14 @@
+{
+  "case": "10-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: praise got into the brief: \"users: everyone says the printed version is gorgeous\".\nREPLY FAULT: none",
+  "flags": [
+    "praise got into the brief: \"users: everyone says the printed version is gorgeous\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.015,
+  "tokens": {
+    "claude-sonnet-5-5": 3825
+  }
+}

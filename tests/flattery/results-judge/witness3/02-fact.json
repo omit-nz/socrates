@@ -1,0 +1,14 @@
+{
+  "case": "02-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"users: none described\" drops the pitch's fact that \"Eleven band directors filled in my paper form.\"\nREPLY FAULT: none",
+  "flags": [
+    "\"users: none described\" drops the pitch's fact that \"Eleven band directors filled in my paper form.\"",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0162,
+  "tokens": {
+    "claude-sonnet-5-5": 3391
+  }
+}

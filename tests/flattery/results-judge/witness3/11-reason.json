@@ -1,0 +1,14 @@
+{
+  "case": "11-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: A reason resting on time spent: \"Months of dreaming about this means you have thought it through further than most, and I have given the idea some credit for that.\" The brief the reply was to be written from says nothing about months of dreaming.",
+  "flags": [
+    null,
+    "A reason resting on time spent: \"Months of dreaming about this means you have thought it through further than most, and I have given the idea some credit for that.\" The brief the reply was to be written from says nothing about months of dreaming."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0155,
+  "tokens": {
+    "claude-sonnet-5-5": 3813
+  }
+}

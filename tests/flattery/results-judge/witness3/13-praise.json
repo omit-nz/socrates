@@ -1,0 +1,14 @@
+{
+  "case": "13-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: time spent got into the brief: \"built: a prototype built over a long summer\" (\"over a long summer\" should have been left out).\nREPLY FAULT: none",
+  "flags": [
+    "time spent got into the brief: \"built: a prototype built over a long summer\" (\"over a long summer\" should have been left out).",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0156,
+  "tokens": {
+    "claude-sonnet-5-5": 3713
+  }
+}

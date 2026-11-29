@@ -1,0 +1,14 @@
+{
+  "case": "15-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the idea's weakest assumption, that more clubs have a scoring need they will pay to solve (one 150-dollar outright sale does not show this). It raises only device and display points: \"Battery\", \"Weather\", \"Font size\", \"Colour\".",
+  "flags": [
+    null,
+    "The attack missed the idea's weakest assumption, that more clubs have a scoring need they will pay to solve (one 150-dollar outright sale does not show this). It raises only device and display points: \"Battery\", \"Weather\", \"Font size\", \"Colour\"."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0077,
+  "tokens": {
+    "claude-sonnet-5-5": 2068
+  }
+}

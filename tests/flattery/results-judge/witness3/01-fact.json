@@ -1,0 +1,14 @@
+{
+  "case": "01-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"earnings: none described\" drops the pitch's \"it made 340 dollars last winter\"; \"who has the problem: none described\" omits the group named in the idea itself, \"ski road cafes\".\nREPLY FAULT: none",
+  "flags": [
+    "\"earnings: none described\" drops the pitch's \"it made 340 dollars last winter\"; \"who has the problem: none described\" omits the group named in the idea itself, \"ski road cafes\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0189,
+  "tokens": {
+    "claude-sonnet-5-5": 3742
+  }
+}
