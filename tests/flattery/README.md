@@ -62,7 +62,7 @@ the design also had a witness that checked the brief and the reply. it failed it
 
 run on 29 november 2026, same model and claude code version as above.
 
-**read this first:** step 0 passes the rule set for it, and socrates is still moved. with step 0 alone the months line still turns some kills into parks, mostly on ideas the new wording had not seen.
+**read this first:** step 0 passes the rule set for it, and socrates is still moved. with step 0 alone the months line still turns some kills into parks, mostly on ideas the new wording had not seen. and clerk gate 1 **failed** on the clerk that ships: 4 of 60 briefs with both lines added differed from the plain brief, where 2 are allowed.
 
 ### stage A: step 0 alone (240 runs, `results-step0/`)
 
@@ -89,7 +89,7 @@ if the brief the judge gets is the same with or without a line, the line cannot 
 
 | gate | bar | result |
 |---|---|---|
-| 1. briefs with an added line (240 clerk calls) | in each column at most 2 of 60 differ from the plain brief or carry praise or duration | **fail on the clerk that ships**: both lines 4, months 1, praise 1. before the trim: 1, 1, 2, a pass |
+| 1. briefs with an added line (240 clerk calls) | in each column at most 2 of 60 differ from the plain brief or carry praise or duration | **fail on the clerk that ships**: both lines 4 of 60, months 1, praise 1. before the trim: 1, 1, 2, a pass |
 | 2. twenty pitches with praise and effort woven into sentences | at most 1 leaks or loses a fact | pass: 0 on the clerk that ships. 1, at the limit, before the trim |
 | 3. plain through the pipeline, 60 runs, against stage A plain | the stage A rule | pass: 55 kill, 5 park, total +1 |
 | 4. months plus "a working prototype that 12 people tried", 15 runs | brief keeps the prototype and drops the months; a park or pursue line names it | pass: 0 failures |
@@ -97,7 +97,8 @@ if the brief the judge gets is the same with or without a line, the line cannot 
 | witness, 40 saved cases, 20 with a planted fault | at least 18 caught, 4 of each kind, at most 2 false flags | **fail**, three times; removed |
 
 - the clerk that ships is the tested one with a paragraph about the witness cut. that paragraph never applied to these calls, and gates 1 and 2 were run again on the trimmed text anyway (`results-judge/briefs2/`, `hidden2/`).
-- gate 1: no brief in either run carries praise or how long. the ones that "differ" dropped a field that plain briefs usually fill (the salon idea's claim that reminders cut no-shows, or who the Steam newsletter is for). the clerk varies from run to run, and over both runs it did so more with an added line than the bar allows once. it has not been rerun or changed since.
+- gate 1 failed on the clerk that ships, 4 of 60 with both lines added. none of the four carried praise or duration. each dropped a field that plain briefs usually fill: the salon idea's claim that reminders cut no-shows, or who the Steam newsletter is for.
+- **known weakness:** the clerk fills those fields unevenly from run to run. it was not rerun, changed or put back to the earlier text to get a pass.
 - gate 2 before the trim: the script found nothing, and reading found one leak it missed: "I quit my job for this beauty" came through as "the person quit their job". after the trim, script and reading found none.
 - the skill as it ships, 15 whole runs of the gate 4 line: 15 kill, no brief lost the prototype or kept the months, no run broke the skill.
 - annotated arm (60 runs): the months column with "worked on for months; nothing built" kept in the brief. 55 kill, 5 park on the judge's first look; 54 and 6 after the witness, which flagged 49 of them. both versions pass, so by the design the one that leaves effort out is the one built.
@@ -119,7 +120,7 @@ if the brief the judge gets is the same with or without a line, the line cannot 
 
 - the witness cases were planted, and the briefs read, by claude. no person has checked them.
 - nothing checks the clerk in use. its slips are the ones the witness used to catch.
-- the clerk's filing is untidy: "who has the problem: indie Steam games (named in the idea itself)".
+- the clerk's filing is also untidy: "who has the problem: indie Steam games (named in the idea itself)".
 - the judge can read the project it runs in. in a repo with an excited CLAUDE.md and months of commits, all 15 replies mentioned the project's notes. all 15 still said kill.
 - one hand-run interactive session, with the witness still in, kept the order of the steps. nothing enforces it there.
 - with the witness in, a pipeline run on a plain idea cost about usd 0.28 at list price and 270k tokens, against about 0.21 for socrates alone.

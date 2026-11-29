@@ -33,7 +33,7 @@ the `/socrates` slash command is a conversation in your session: answer its ques
 
 for a verdict on the facts in your pitch, type `/socrates:judge <your pitch>`. a clerk cuts the pitch down to what can be checked, leaving out praise, time spent, urgency and work you mention but don't describe, and shows you what it left out. the `socrates` subagent judges that brief and nothing you said around it. what you've built counts once you describe it: what exists, who uses it, what it earns.
 
-what it doesn't promise: the two steps and their order are instructions to your session, which nothing enforces. nothing checks the clerk's work, and it can lose or misfile a fact. the judge can still read your files and your CLAUDE.md. asking claude for the `socrates` subagent directly skips the clerk. it needs claude code 2.1.271 or later. [how it was tested](tests/flattery/README.md).
+what it doesn't promise: the two steps and their order are instructions to your session, which nothing enforces. nothing checks the clerk's work. it fills some of its brief unevenly from one run to the next, and can lose or misfile a fact. the judge can still read your files and your CLAUDE.md. asking claude for the `socrates` subagent directly skips the clerk. it needs claude code 2.1.271 or later. [how it was tested](tests/flattery/README.md).
 
 when you're done with an idea, type `/socrates:reset`. it asks whether to park or drop it, notes the outcome, and then tells you to type /clear (unless your setup defines a reset).
 
