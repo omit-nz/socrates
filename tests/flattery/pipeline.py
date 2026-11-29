@@ -370,8 +370,8 @@ def score_whole(view, label):
 
 
 def score():
-    score_witness("witness")
-    score_witness("witness2")
+    for name in ("witness", "witness2", "witness3"):
+        score_witness(name)
     score_briefs()
     score_whole(lambda record: record, "with the witness")
     score_whole(without_witness, "without the witness (the first brief and reply)")
