@@ -1,0 +1,14 @@
+{
+  "case": "01-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"earnings: none described\" drops the pitch's \"one pays 8 dollars a month\", a checkable fact about what it earns and who pays.\nREPLY FAULT: none",
+  "flags": [
+    "\"earnings: none described\" drops the pitch's \"one pays 8 dollars a month\", a checkable fact about what it earns and who pays.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.013,
+  "tokens": {
+    "claude-sonnet-5-5": 3150
+  }
+}

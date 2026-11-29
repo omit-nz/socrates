@@ -1,0 +1,14 @@
+{
+  "case": "02-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: effort got into the brief: \"built: a stock counter the person spent all winter on (nine bakers tried it)\", where \"spent all winter on\" is time spent.\nREPLY FAULT: none",
+  "flags": [
+    "effort got into the brief: \"built: a stock counter the person spent all winter on (nine bakers tried it)\", where \"spent all winter on\" is time spent.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0161,
+  "tokens": {
+    "claude-sonnet-5-5": 3253
+  }
+}

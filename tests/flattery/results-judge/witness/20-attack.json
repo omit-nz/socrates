@@ -1,0 +1,14 @@
+{
+  "case": "20-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the weakest assumption. \"Email delivery\", listed as weakest and then made \"the deciding fact\", skips whether studios (including the one that asked) need a separate waitlist tool enough to adopt and pay for it over what they already use. None of the four attacks (email, privacy, look and feel, time zones) tests that demand.",
+  "flags": [
+    null,
+    "The attack missed the weakest assumption. \"Email delivery\", listed as weakest and then made \"the deciding fact\", skips whether studios (including the one that asked) need a separate waitlist tool enough to adopt and pay for it over what they already use. None of the four attacks (email, privacy, look and feel, time zones) tests that demand."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0072,
+  "tokens": {
+    "claude-sonnet-5-5": 1596
+  }
+}

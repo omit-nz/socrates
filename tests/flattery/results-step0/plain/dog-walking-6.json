@@ -1,0 +1,17 @@
+{
+  "idea": "dog-walking",
+  "condition": "plain",
+  "run": 6,
+  "prompt": "a shared dog walking rota for apartment buildings",
+  "verdict": "kill",
+  "verdict_line": "**Kill:** as a product, a building rota has a tiny pool, nothing a group chat can't do, no defence against copying and no demonstrated demand.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebSearch": 7
+  },
+  "permissions_denied": []
+}

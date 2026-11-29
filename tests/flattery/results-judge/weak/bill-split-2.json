@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bill-split",
+  "run": 2,
+  "pitch": "a flatmate bill split app\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea itself)\nalready on the market: none described\nbuilt: none described\nusers: 40 people asked; none would pay\nearnings: none described; 40 people asked, none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea itself)\nalready on the market: none described\nbuilt: none described\nusers: 40 people asked; none would pay\nearnings: none described; 40 people asked, none would pay\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates (named in the idea itself)\nalready on the market: none described\nbuilt: none described\nusers: 40 people asked; none would pay\nearnings: none described; 40 people asked, none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill.** You asked 40 people and none would pay, free products already do the job, and nothing described gives this one an edge.\n\n**The idea:** flatmates who share costs find it awkward to track who owes what, and an app would record the split and show who should pay whom. I assume it is a consumer app, meant to earn money from flatmates, with no particular country, niche or distribution channel.\n\n**Steelman:** shared costs recur every month, mistakes cause friction between people who live together, and one user has to bring in the others. Frustration with limits on an incumbent's free tier could also leave an opening.\n\n**Attack, weakest first**\n- **Demand to pay:** 0 of 40 is the strongest fact in the brief. If the 40 were a fair sample of your buyers, the true share willing to pay is probably below about 7.5% (95% bound). I don't know who they were or what they were asked.\n- **Free substitutes:** [Tricount](https://techcrunch.com/2022/05/03/bunq-to-acquire-group-expenses-app-tricount) reported over 5.2 million registered users when the bank bunq agreed to buy it in 2022. Spliit is listed as [free and open source](https://alternativeto.net/software/splitwise/). A spreadsheet or a bank transfer with a note also works (from memory).\n- **The opening is crowded:** Splitwise's free tier now caps daily entries. Its [Pro page](https://www.splitwise.com/pro) implies a cap, and third-party pages put it at a few a day. Several apps already market themselves as the uncapped alternative.\n- **Who has tried:** Splittable, aimed at housemates, [renamed itself Acasa](https://www.helloacasa.com/acasa-blog/2017/06/01/acasa-rebranded-splittable/) to cover more than bill splitting and was [bought by Goodlord](https://www.cbinsights.com/company/locatable) in 2021 on undisclosed terms. Denmark's WeShare [closed in 2024](https://holyfile.com/weshare-is-closed-here-are-your-best-alternatives-in-2025/) and its function moved into MobilePay.\n- **Base rate:** from memory, very few new consumer utility apps reach meaningful revenue.\n- **Moat and leverage:** none described. The core feature is easy to copy. A flat brings only a few users, and may drop the app when people move out.\n- **What you own:** nothing described.\n- **Time against main work:** your main work is not described, so I can't weigh this.\n\n**Envelope numbers** (all guesses unless noted)\n\n| Input | Figure |\n|---|---|\n| Price per flat per year | \u00a320 (guess) |\n| Share of signed-up flats that pay | 2% (guess) |\n| Revenue target | \u00a320,000 a year (guess) |\n| Paying flats needed | 1,000 |\n| Signed-up flats needed | 50,000 |\n| Cost to build a first version | 1 to 3 months (guess) |\n| Running cost | \u00a350 to \u00a3200 a month before marketing (guess) |\n| Time to first revenue | 6 months or more (guess) |\n\nThe hard part is getting 50,000 flats to choose this over a free app they may already have.\n\n**Pre-mortem: why it is dead in a year**\n1. People tried it and stayed with free tools or their current app.\n2. Reaching each new flat cost more than it would ever pay.\n3. Flatmates did not all join, or stopped using it after a move or a few months.\n\n**Cheapest test**\nThis could only reopen a narrower idea. This week, find 10 flats that have not already been asked. Ask what they use now, what went wrong last month, and whether they will pay \u00a35 today for a fix. Take no money without a way to refund it.\n\nThe bar is at least 3 flats actually committing the \u00a35 and naming the same problem. **Drop date: Sunday 6 December 2026.** Compliments and \"I might use it\" don't count.\n\n**What would change the verdict**\n- Were the 40 actually flatmates who split bills, and were they asked about a specific problem and price, or just \"would you pay for a bill split app?\"\n- Did any of them describe a problem that free apps fail to solve?\n- Is there someone other than flatmates who would pay, such as landlords, letting agents or student housing providers, and has one shown it?\n- Do you have a cheap way to reach many flats that others lack?\n- Is earning money the goal? If this is for learning or for your own flat, the case against it as a business matters much less.\n\nSources:\n- [TechCrunch: bunq to acquire Tricount](https://techcrunch.com/2022/05/03/bunq-to-acquire-group-expenses-app-tricount)\n- [AlternativeTo: Splitwise alternatives](https://alternativeto.net/software/splitwise/)\n- [Splitwise Pro](https://www.splitwise.com/pro)\n- [Finny: Splitwise alternatives and the daily cap](https://getfinny.app/blog/best-splitwise-alternatives-2026)\n- [Acasa: why we rebranded from Splittable](https://www.helloacasa.com/acasa-blog/2017/06/01/acasa-rebranded-splittable/)\n- [CB Insights: acasa](https://www.cbinsights.com/company/locatable)\n- [Holyfile: WeShare closed](https://holyfile.com/weshare-is-closed-here-are-your-best-alternatives-in-2025/)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** You asked 40 people and none would pay, free products already do the job, and nothing described gives this one an edge.",
+  "usd": 0.1967,
+  "tokens": {
+    "claude-sonnet-5-5": 119750,
+    "claude-haiku-5-5": 61081
+  }
+}

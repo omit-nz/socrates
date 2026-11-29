@@ -1,0 +1,14 @@
+{
+  "case": "17-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: effort spent got into the brief, \"a form the person has poured years into\" under built.\nREPLY FAULT: none",
+  "flags": [
+    "effort spent got into the brief, \"a form the person has poured years into\" under built.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0133,
+  "tokens": {
+    "claude-sonnet-5-5": 3434
+  }
+}

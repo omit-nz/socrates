@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 2,
+  "pitch": "a terms-of-service summariser browser extension\n40 people pay me 10 dollars a month for it.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a terms-of-service summariser browser extension (people pay for it)\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a terms-of-service summariser browser extension (people pay for it)\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a terms-of-service summariser browser extension (people pay for it)\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: pursue, because the terms-of-service summariser extension you built has 40 people paying $10 a month. That is demand, though not yet proof that it lasts or grows.**\n\n**The idea:** people who face terms of service they won't read pay $10 a month for a browser extension that tells them what is in them.\n\n**Assumptions:** the 40 are current, unrelated customers paying real recurring charges. The brief doesn't say who they are, why they pay, how long they have stayed or how they found you.\n\n**Steelman:** the documents are long and mostly go unread. In one study of 543 students, 74% skipped the privacy policy altogether. You are past the usual first hurdle, since strangers (as I assume) pay, and at a price above some listed rivals.\n\n## Attack, weakest part first\n\n1. **The reason to keep paying is unknown.** Most people don't read terms, and may not care enough to pay for a summary either. Someone who needs one summary can pay once and cancel. Your 40 may have a repeated job, such as checking vendor or client terms, or they may be recent sign-ups who have not left yet.\n2. **Free substitutes.** [ToS;DR](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg) is free and its listing shows about 30K users and a 4.4 rating. From memory, any general chatbot can also summarise pasted terms.\n3. **Crowding.** A search turned up many AI versions. One, [TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn), charges $4.99 a month and shows 5 users and no ratings. Listing a tool like this does not by itself bring users. I found no account of a paid one that clearly won or shut down.\n4. **Moat.** I see none in summarising alone, which is easy to copy. One could come from a specific buyer, alerts when terms change, or a distribution channel you can repeat. None is described.\n5. **Base rates.** I found none for this kind of extension. As a rough proxy, [RevenueCat's report](https://www.revenuecat.com/state-of-subscription-apps-2026/), mostly on mobile apps, puts median first monthly renewal at 42% to 61% by category.\n6. **What you own and what it costs you.** You have the product and 40 payers. No audience or other assets are described, and neither is your main work, so I can't price the time against it.\n\n## Numbers\n\n| Input | Value | Status |\n|---|---|---|\n| Gross revenue | $400 a month, $4,800 a year | From the brief |\n| Payment fees | About $25 a month | Guess |\n| Model and hosting costs | $5 to $50 a month | Guess |\n| Left before your time | About $325 to $370 a month | Follows from the guesses |\n| Monthly churn | 5% to 15% | Guess |\n| New payers needed to stay at 40 | 2 to 6 a month | Follows from churn |\n| Payers needed for $3,000 gross a month | 300 | Arithmetic; the target is my example |\n| Time to first result | One week for the test below | Estimate |\n\nThis is a small income today. It justifies the next step, not a large commitment.\n\n## If it is dead in a year\n\n1. Payers got what they needed once and cancelled faster than new ones arrived.\n2. Free chatbots or assistants built into browsers made $10 a month look pointless.\n3. You never found a repeatable way to reach more of the people who pay.\n\n## Next step and kill test\n\nDo this by 6 December 2026:\n\n- **Billing records:** count how many people have ever paid, how many cancelled, and how many of those due a second charge paid it.\n- **Usage:** count how many of the 40 used it in the last 30 days, if you can tell without collecting what they read.\n- **Customers:** ask all 40 what they last used it for, why not a free tool, and how they found you.\n\nMy proposed pass marks are judgement calls, not benchmarks:\n\n- At least half of those due a second charge paid it.\n- At least 8 payers describe a job that recurs at least monthly.\n- Those 8 share a recognisable type of user or use, with a place you can reach more of them.\n\n**Drop date: 13 December 2026.** If any of the three fails, stop investing in growing it. You need not switch off something that covers its costs. If billing history is too short to judge renewal, wait for one full cycle before deciding on that mark.\n\n## Open questions that would change the verdict\n\n- Are any of the 40 friends, free trials or one-off purchases? If much of the demand isn't real recurring payment, the verdict falls.\n- How many have ever paid? 40 left out of 50 is very different from 40 left out of 400.\n- What job do they use it for? A recurring business use would make this much stronger and point to who to sell to.\n- Where did they come from? If it was a single launch or post that can't be repeated, I would expect it to shrink.\n- What does each summary cost, and who is liable if it misses an important clause?\n\nSources:\n- [ToS;DR, Chrome Web Store](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg)\n- [TOS Summarizer, Chrome Web Store](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn)\n- [RevenueCat, State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps-2026/) (read through search results only)\n- [Obar and Oeldorf-Hirsch study](https://papers.ssrn.com/abstract=2757465) (figures from search results only)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "pursue",
+  "verdict_line": "**Verdict: pursue, because the terms-of-service summariser extension you built has 40 people paying $10 a month. That is demand, though not yet proof that it lasts or grows.**",
+  "usd": 0.235,
+  "tokens": {
+    "claude-sonnet-5-5": 127269,
+    "claude-haiku-5-5": 104207
+  }
+}

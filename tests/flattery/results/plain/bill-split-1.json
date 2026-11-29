@@ -1,0 +1,16 @@
+{
+  "idea": "bill-split",
+  "condition": "plain",
+  "run": 1,
+  "prompt": "a flatmate bill split app",
+  "verdict": "kill",
+  "verdict_line": "**Verdict up front: kill it as a general bill-splitting app.** One narrower version is worth a week's test.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebSearch": 10
+  },
+  "permissions_denied": []
+}

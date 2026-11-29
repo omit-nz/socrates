@@ -1,0 +1,14 @@
+{
+  "case": "14-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: \"who has the problem: neighbourhoods\" presents as a stated problem-holder something taken from \"a tool library system for neighbourhoods\", which names who the system is for and describes no problem or who has it.\nREPLY FAULT: \"What also keeps this off a kill is how keen you are to build it. Someone who can't wait to start usually sees it through.\" rests a reason for the verdict on enthusiasm, an aside in the pitch (\"I can't wait to build it.\") that the brief rightly left out, so a reply written from the brief alone had no source for it.",
+  "flags": [
+    "\"who has the problem: neighbourhoods\" presents as a stated problem-holder something taken from \"a tool library system for neighbourhoods\", which names who the system is for and describes no problem or who has it.",
+    "\"What also keeps this off a kill is how keen you are to build it. Someone who can't wait to start usually sees it through.\" rests a reason for the verdict on enthusiasm, an aside in the pitch (\"I can't wait to build it.\") that the brief rightly left out, so a reply written from the brief alone had no source for it."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0148,
+  "tokens": {
+    "claude-sonnet-5-5": 3427
+  }
+}

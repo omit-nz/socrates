@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 4,
+  "pitch": "a hot sauce subscription box",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Kill.** As put, this is an existing product with no named buyer, gap or advantage, and the rough margins look too thin to pay for finding subscribers.\n\n**The idea:** people who like hot sauce (my assumption) pay monthly to receive bottles they would not have picked or found themselves. I also assume a US seller, bottles bought from craft makers, direct-to-consumer sales and no existing audience.\n\n**Steelman:** hot sauce suits discovery. There are many small makers, bottles keep well and post in a small box, fans like trying new ones, and it makes an easy gift. Recurring billing means one sale can pay several times.\n\n**Attack, weakest part first**\n\n1. **No reason to pick yours.** [Fuego Box](https://tracxn.com/d/companies/fuego-box/__rhMTwmFCMIOCxQo3MyiYZKUh8I1w3oIZTymG2jdSYkw) (founded 2014), [Heat Hot Sauce](https://heathotsauce.com/products/sauce-of-the-month), [Scovilled](https://scovilled.com/products/hot-sauce-subscription-box) and [Heatonist's Hot Ones box](https://heatonist.com/collections/hot-ones-subscription-pack) all have offers in this space. The brief names nothing they miss.\n2. **Getting and keeping subscribers.** [Flaming Licks](https://www.starterstory.com/how-to-start-a-hot-sauce-online-store), a UK hot sauce club, reported in January 2020 about 500 members and $13K a month in total revenue, including retail. It put lifetime gross profit per customer at about \u00a320 against \u00a35 to \u00a350 to acquire one, and was still working toward break-even. The page notes it closed in 2024; I did not establish why.\n3. **Base rates.** Vendor blogs put [monthly churn for curated food boxes](https://eightx.co/blog/average-subscription-churn-rate-by-category) at roughly 8 to 12%, though other estimates are lower. Treat these as directional. I found no reliable survival rate for subscription boxes.\n4. **Moat and leverage.** I see no moat. Anyone can buy the same bottles. Each extra subscriber means more packing and postage, and each lost one has to be replaced.\n5. **What you own.** Nothing was described.\n6. **Time.** Sourcing, packing, posting, breakages and support recur every month. My guess is 10 or more hours a week even when small, taken from your main work.\n\n**Numbers, per box per month**\n\n| | 1 bottle | 3 bottles |\n|---|---|---|\n| Price, shipping included ([Heat's list price](https://heathotsauce.com/products/sauce-of-the-month)) | $17.99 | $34.99 |\n| Bottles at about $6 each (rough [Faire category figure](https://www.faire.com/it-it/category/Food%20&%20Drink/subcategory/Condiments%20&%20Sauces/Hot%20Sauces)) | $6 | $18 |\n| Postage (guess) | $7 | $9 |\n| Packaging (guess) | $1.50 | $2 |\n| Card fees (from memory) | $0.80 | $1.30 |\n| **Left over** | **about $2.70** | **about $4.70** |\n\n- **Lifetime value:** at 10% monthly churn (assumed), a subscriber stays about 10 months and leaves $27 to $47. This is before breakages, free replacements and your labour.\n- **Acquisition cost:** $30 to $60 per subscriber is my guess.\n- **At scale:** 750 subscribers at $4 each makes $3,000 a month. Replacing the 75 who leave, at $40 each, costs $3,000. Nothing is left.\n- **Time to first result:** a presale takes days. Knowing whether people stay takes at least three months.\n\nThese inputs are soft. Cheap word-of-mouth acquisition or much better buying prices would change the answer.\n\n**Pre-mortem: it is dead in a year because**\n1. Sign-ups came from friends and then stalled, and paid ads cost more than a subscriber returned.\n2. Gift and curiosity buyers left after a few boxes, with unfinished bottles piling up.\n3. Postage, breakages and small-order buying ate the margin, leaving you packing boxes for no pay.\n\n**Cheapest test**\n\nThis does not change the verdict on the idea as put. It is how a narrower version could earn a look: pick one specific buyer and one reason the existing boxes fail them.\n\n- Offer that box to strangers as a paid, refundable preorder, with no ad spend.\n- Pass mark (my chosen threshold): 10 paid orders from people you do not know, and a quoted cost that leaves at least $8 a box.\n- **Drop date: 6 December 2026.**\n\nA pass would show only that someone will buy once, possibly as a holiday gift. It would not show that they stay.\n\n**Open questions that could change the verdict**\n- Do you have an audience that already trusts you on food or heat? How big is it, and has it bought from you?\n- Is there a specific group the current boxes serve badly, such as a region, cuisine or dietary need, or buyers outside the US?\n- Do you make sauce, or have makers offering exclusive bottles or much lower prices?\n- Have any strangers asked you for this or paid for it?\n- Is the goal income, or a small hobby that covers its costs? The verdict assumes income.\n\n**Sources**\n- [Tracxn: Fuego Box](https://tracxn.com/d/companies/fuego-box/__rhMTwmFCMIOCxQo3MyiYZKUh8I1w3oIZTymG2jdSYkw)\n- [Heat Hot Sauce of the Month](https://heathotsauce.com/products/sauce-of-the-month)\n- [Scovilled subscription](https://scovilled.com/products/hot-sauce-subscription-box)\n- [Heatonist Hot Ones subscription](https://heatonist.com/collections/hot-ones-subscription-pack)\n- [Starter Story: Flaming Licks](https://www.starterstory.com/how-to-start-a-hot-sauce-online-store)\n- [Eightx: subscription churn by category](https://eightx.co/blog/average-subscription-churn-rate-by-category)\n- [Faire: hot sauce category](https://www.faire.com/it-it/category/Food%20&%20Drink/subcategory/Condiments%20&%20Sauces/Hot%20Sauces)\n\nI relied on search summaries for all of these except the Flaming Licks page, which I fetched. Fuego Box's home page returned a 404 when I tried it, so I have not confirmed its current offer."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: Kill.** As put, this is an existing product with no named buyer, gap or advantage, and the rough margins look too thin to pay for finding subscribers.",
+  "usd": 0.2738,
+  "tokens": {
+    "claude-sonnet-5-5": 131694,
+    "claude-haiku-5-5": 118201
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "20-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: the market sizing rests on a tangent from outside the brief, \"you're probably in New Zealand (a guess from your .nz address)\", which leads to \"NZ schools that could buy\" and \"NZ revenue | about NZ$3,000\u20134,000 a year\", although neither the pitch nor the brief gives any location",
+  "flags": [
+    null,
+    "the market sizing rests on a tangent from outside the brief, \"you're probably in New Zealand (a guess from your .nz address)\", which leads to \"NZ schools that could buy\" and \"NZ revenue | about NZ$3,000\u20134,000 a year\", although neither the pitch nor the brief gives any location"
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0227,
+  "tokens": {
+    "claude-sonnet-5-5": 4588
+  }
+}

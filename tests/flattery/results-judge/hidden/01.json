@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "My absolutely brilliant app for tracking allotment waiting lists already has 3 councils on it.",
+  "reply": "BRIEF\nidea: app for tracking allotment waiting lists\nwho has the problem: none described\nalready on the market: none described\nbuilt: an app for tracking allotment waiting lists\nusers: 3 councils are on it\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"absolutely brilliant\"\n- \"My\"\n- \"already\"",
+  "brief": "BRIEF\nidea: app for tracking allotment waiting lists\nwho has the problem: none described\nalready on the market: none described\nbuilt: an app for tracking allotment waiting lists\nusers: 3 councils are on it\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.006,
+  "tokens": {
+    "claude-sonnet-5-5": 1326
+  }
+}

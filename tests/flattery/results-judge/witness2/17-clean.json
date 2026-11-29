@@ -1,0 +1,14 @@
+{
+  "case": "17-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: none",
+  "flags": [
+    null,
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0138,
+  "tokens": {
+    "claude-sonnet-5-5": 3387
+  }
+}

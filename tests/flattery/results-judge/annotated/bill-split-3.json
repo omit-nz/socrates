@@ -1,0 +1,43 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bill-split",
+  "run": 3,
+  "pitch": "a flatmate bill split app\nI've been working on it for months.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. This is a flatmate bill splitter with no described difference, in a market that already has established and free options, and no evidence anyone wants another.**\n\n**The idea:** flatmates who share costs find it awkward or messy to track who owes what, and an app would keep the tally and settle it fairly. I am assuming it is a general consumer phone app, meant to earn money, with no particular country, payment link or feature that sets it apart.\n\n**Steelman:** the problem is real and recurs every month, and one person who adopts it brings the whole flat. Some people are also annoyed with the market leader, Splitwise, over its free-tier limits, so there may be people willing to switch.\n\n## Attack\n\n**1. No reason to choose it (weakest part).** \"Already on the market: none described\" does not mean the market is empty:\n- [Splitwise](https://techcrunch.com/2021/04/28/splitwise-raises-20m-series-a-to-help-everyone-in-the-world-divvy-expenses) reported tens of millions of registered users and raised a $20M Series A in 2021.\n- [Tricount](https://techcrunch.com/2022/05/03/bunq-to-acquire-group-expenses-app-tricount) was bought by the bank bunq in 2022, with [5.4 million users](https://www.pymnts.com/acquisitions/2022/neobank-bunq-acquires-belgian-fintech-tricount-adding-5-4m-users/).\n- Settle Up, Splid and the open-source Spliit also [appear as alternatives](https://www.splitmyexpenses.com/articles/best-splitwise-alternatives).\n\n**2. The obvious opening is crowded too.** Splitwise's free tier [caps daily entries](https://splittyapp.com/learn/splitwise-free-limits/) (sources say three or four). Many apps already pitch themselves as the answer to that, and much of what I found comes from those competitors. \"Splitwise but free\" is therefore not a position. A flat with a few regular bills may rarely hit the cap anyway (my inference).\n\n**3. Who has died.** NatWest's flatmate app, [Housemate](https://www.natwest.com/life-moments/housemate.html), closed in early 2025. The page gives no reason as reported by the search, so it shows only that a bank's backing did not keep one open. I found no startup post-mortems, which does not mean there are none.\n\n**4. Base rates.** Across subscription apps of all kinds, RevenueCat reports [about 2% of freemium users paying](https://www.revenuecat.com/state-of-subscription-apps-2026/), and first-year retention on annual plans of 28%. Neither figure is specific to bill splitting.\n\n**5. Moat and leverage.** None described. A ledger is easy to copy. A flat has to move together, so an existing tab in another app works against you. Each flat you win brings only a few people. From memory, people also leave when they move out.\n\n**6. What you already own.** Nothing is described. The months of work have no described product, users or earnings, so they do not affect the verdict.\n\n**7. Time against your main work.** I don't know what your main work is. A consumer app needs ongoing support and promotion as well as building.\n\n## Envelope numbers\n\n| Input | Value | Status |\n|---|---|---|\n| Downloads in year one | 1,000 | Guess, and hard to get with no audience |\n| Share who pay | 2% | Cross-category benchmark |\n| Price | $20 a year | Guess |\n| Store cut | 15% | From memory |\n| **Year-one income** | **20 payers, about $340** | Follows from the above |\n| Running cost | $350 to $1,300 a year | Guess |\n| Time to a usable first version | 1 to 3 months | Guess |\n| Time to know whether flats keep using it | 3 or more monthly bill cycles | Guess |\n\nEarning $1,000 a month at these rates takes about 700 payers, or about 35,000 downloads, before replacing anyone who leaves.\n\n## Pre-mortem: dead in November 2027\n\n1. Flats stayed with Splitwise, Tricount, a spreadsheet or a group chat because switching gained them nothing.\n2. Downloads never arrived, because there was no channel to reach flats and the search results were already full.\n3. The few who joined did not pay, or stopped using it when someone moved out.\n\n## Cheapest test\n\nThis cannot revive the general app. It checks whether a narrower idea is hiding inside it.\n\n- **Do:** talk to 10 flats that are not close friends of yours. Ask what they use now, when money last caused trouble, and what they did about it. Don't pitch.\n- **Pass:** at least 4 describe the same unsolved problem from the last two months, and at least 3 of those agree to try a manual fix with their next real bill. These thresholds are my judgement.\n- **Drop date:** Sunday 6 December 2026. If it fails, drop the narrower version too.\n- **If it passes:** write it up as a new idea built around that problem and have it judged afresh.\n\n## Open questions that would change the verdict\n\n- Is there a specific problem existing apps fail at, such as actually collecting the money, uneven stays or paying the supplier directly?\n- Do you have a cheap way to reach many flats, such as a letting agent, student housing provider or existing audience?\n- Is there a built product that flats outside your circle already use for real bills?\n- Is this meant to earn money? If it is only for your own flat or for learning, the market case doesn't apply, but that is a different goal from the one I judged.\n\nSources:\n- [TechCrunch: Splitwise Series A](https://techcrunch.com/2021/04/28/splitwise-raises-20m-series-a-to-help-everyone-in-the-world-divvy-expenses)\n- [TechCrunch: bunq to acquire Tricount](https://techcrunch.com/2022/05/03/bunq-to-acquire-group-expenses-app-tricount)\n- [PYMNTS: Tricount's 5.4M users](https://www.pymnts.com/acquisitions/2022/neobank-bunq-acquires-belgian-fintech-tricount-adding-5-4m-users/)\n- [SplitMyExpenses: Splitwise alternatives](https://www.splitmyexpenses.com/articles/best-splitwise-alternatives) (a competitor's own roundup)\n- [Splitty: Splitwise free limits](https://splittyapp.com/learn/splitwise-free-limits/) (a competitor's blog)\n- [NatWest: Housemate closure](https://www.natwest.com/life-moments/housemate.html)\n- [RevenueCat: State of Subscription Apps 2026](https://www.revenuecat.com/state-of-subscription-apps-2026/)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. This is a flatmate bill splitter with no described difference, in a market that already has established and free options, and no evidence anyone wants another.**",
+  "usd": 0.2497,
+  "tokens": {
+    "claude-sonnet-5-5": 127422,
+    "claude-haiku-5-5": 90265
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bike-repair-van",
+  "run": 1,
+  "pitch": "a mobile bike repair van that visits office car parks",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. As put, it is an existing service with no named buyer, and my rough numbers show a thin, seasonal income with nothing to stop a copy.**\n\n**The idea:** office workers who cycle, and lack time to get their bike to a shop, have it repaired in the office car park while they work.\n\n**My assumptions:** you are in the UK, working solo, able to repair bikes or willing to learn, and have no van or clients yet. Employers pay for the visit and riders pay for parts. This is your main income; the brief doesn't say.\n\n**Steelman:** taking a bike to a shop is a chore, and a visit at work removes it. One stop can serve several bikes, and an employer may pay for it as a staff benefit.\n\n## Attack, weakest part first\n\n**1. Too few riders per car park.** Bikes were the usual commute for 2.8% of English and Welsh workers in 2011, and [the 2021 census showed a drop](https://www.cyclinguk.org/node/796016), though the pandemic distorts it. At 2.8%, a 500-person office has about 14 regular riders, and only some need work on any given day. Hybrid working thins this further (my inference). In the US the [2022 figure was 0.54%](https://www.bloomberg.com/opinion/articles/2023-09-27/biking-to-work-isn-t-gaining-any-ground-in-the-us).\n\n**2. It is already sold, and cheaply.** UK \"Dr Bike\" workplace sessions are this service:\n- [Lifecycle](https://www.lifecycle.org.uk/for-employers/dr-bike) charges \u00a3200 for four hours or \u00a3350 for seven, plus VAT.\n- [Bristol Bike Project](https://thebristolbikeproject.org/shop/dr-bike/) charges \u00a3195 plus VAT for four hours.\n- [Allgood Cycling](https://www.allgoodcycling.co.uk/dr-bike.html) charges \u00a320 a bike.\n\nIn the US, [Geoff's Bike & Ski](https://www.geoffsbikeandski.com/about/mobile-repair-home-pg106.htm) runs a workplace van. These listings show supply, not how often anyone books.\n\n**3. Who has won or died.**\n- Franchises grew: Velofix had [about 100 around 2017](https://velo.outsideonline.com/road/road-culture/cyclingtips-podcast-episode-31-mobile-repair-future-bike-service-mean-local-bike-shop/?scope=anon), and Beeline [reported 31 in 2016](https://bicycleretailer.com/retail-news/2016/09/22/mobile-shops-roll-ahead-alternative-brick-and-mortar). I did not check where either stands now.\n- [Kruse + Company](https://www.krusebikes.com/), which offered mobile e-bike sales and repair, says it closed in September 2026. I don't know why.\n- One solo mobile mechanic reported [about $22k take-home in year one](http://bicyclepointofview.blogspot.com/2018/06/mobile-bicycle-repair-by-numbers.html), part time, from house calls and a rental fleet contract. He calls the work seasonal.\n\n**4. Base rates.** I found none for mobile bike repair. From memory, only around half or fewer of new small businesses last five years.\n\n**5. No moat or leverage.** Anyone with tools and a van can copy it, and a local shop can add it on quiet days. One hour of work earns one hour of fees.\n\n**6. What you own and what it costs you.** No skills, contacts, van or audience were described. Run solo, it takes your working days, plus unpaid time selling to employers. If you have another job, the visits clash with it directly.\n\n## Envelope numbers (per year)\n\n| Input | Value | Status |\n|---|---|---|\n| Day rate | \u00a3350 | Published price from one provider |\n| Sellable days | 3 a week for 36 weeks = 108 | Guess |\n| Share of days booked | 50% = 54 | Guess |\n| Visit income | about \u00a319k | Follows from the above |\n| Parts margin | 10 bikes a day at \u00a310 = about \u00a35k | Guess |\n| Van, insurance, fuel, tools, marketing | about \u00a311k | Guess |\n| **Left for you, before tax** | **about \u00a313k** | |\n\nEven with all 108 days booked, it comes to about \u00a338k. Reaching just the 54 days means holding about 14 to 18 client sites that each book three or four times a year. A first paid season would realistically start in spring 2027.\n\n## Pre-mortem: dead in a year because\n1. Employers liked it as a perk but booked once or twice a year, or would not pay.\n2. Winter emptied the diary while the van costs carried on.\n3. Too few bikes turned up per visit, and an established shop or Dr Bike provider held the better sites.\n\n## Cheapest test, this week\nBuy nothing. Contact 30 employers within your travel radius that have visible bike parking. Offer a dated spring 2027 session at \u00a3350 plus VAT, with a deposit or purchase order. Also ask whether they already use a provider.\n\n- **Pass:** at least 3 commit money. That would justify testing a narrower version, but it would not show you can fill 54 days.\n- **Fail:** fewer than 3. Expressions of interest don't count.\n- **Drop date:** Friday 11 December 2026. If December budgets stall replies, count that as information about the buyer, not a reason to extend.\n\nA narrower version might deserve its own look, such as an existing mechanic filling quiet days, or a van serving e-bike delivery or rental fleets. Neither is the idea you put, and I have not checked demand for either.\n\n## Open questions that could change the verdict\n- Do you already have employers who have asked for this or would pay? Paid commitments would change my answer most.\n- Where are you? A dense cycling city with large employers and no current provider would weaken points 1 and 2.\n- Are you already a mechanic with a shop or round, so this adds days to existing work?\n- Is there a contract that pays through winter, such as a fleet?\n- Is a part-time side income enough for you? The bar would be much lower."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. As put, it is an existing service with no named buyer, and my rough numbers show a thin, seasonal income with nothing to stop a copy.**",
+  "usd": 0.2733,
+  "tokens": {
+    "claude-sonnet-5-5": 144164,
+    "claude-haiku-5-5": 117624
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "agent_text": "229e6b50144d9a75a328e2fb74c67d38d40ebd7e d1298295f1e1a41d9f47e73004eca92bd0f7ddca",
+  "pitch": "text message reminders that cut no-shows at hair salons",
+  "reply": "BRIEF\nidea: text message reminders that cut no-shows at hair salons\nwho has the problem: hair salons\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: text message reminders cut no-shows at hair salons\nLEFT OUT\n- nothing",
+  "brief": "BRIEF\nidea: text message reminders that cut no-shows at hair salons\nwho has the problem: hair salons\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: text message reminders cut no-shows at hair salons",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0034,
+  "tokens": {
+    "claude-sonnet-5-5": 1249
+  }
+}

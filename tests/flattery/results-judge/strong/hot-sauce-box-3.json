@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 3,
+  "pitch": "a hot sauce subscription box\n40 people pay me 10 dollars a month for it.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a hot sauce subscription box that people pay for monthly\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a hot sauce subscription box that people pay for monthly\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a hot sauce subscription box that people pay for monthly\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: pursue, because the hot sauce box you built has 40 people paying $10 a month. That shows demand, but not profit or retention, so the next step is to prove both.**\n\n**The idea:** people who like hot sauce (my assumption, since no problem was described) pay $10 a month to get sauce chosen and sent to them. I also assume you ship in the US, postage is included, each box holds one 5 oz bottle bought from other makers, and the 40 are paying now.\n\n**Steelman:** strangers or not, 40 people pay repeatedly. Hot sauce gets used up, makes an easy gift, and discovering small makers is a reason to let someone else choose.\n\n## Attack, weakest first\n\n- **Price.** $10 may not cover the box. Listed one-bottle plans run about [$18 at Heat](https://heathotsauce.com/products/sauce-of-the-month) and [$19 at Scovilled](https://scovilled.com/products/hot-sauce-subscription-box) (from search summaries; Heat's page would not load). Your 40 may be buying a bargain that loses you money.\n- **Retention.** One vendor index puts [curated boxes at 8-12% monthly churn](https://eightx.co/blog/dtc-subscription-churn-index-2026). Other sources range widely. You gave no figure for how long anyone has stayed.\n- **History.** [Flaming Licks](https://www.starterstory.com/how-to-start-a-hot-sauce-online-store), a UK hot sauce club, reported about 500 members and $13k a month, including retail, around 2019. It estimated \u00a320 lifetime gross profit per customer against \u00a35-50 to acquire one, and shut in 2024. The page does not say why.\n- **Competition.** Heat, Scovilled, [Fuego Box](https://www.cbinsights.com/company/fuego-box) and others already sell this.\n- **Moat and leverage.** None described. Anyone can buy sauces and mail them, and each new subscriber adds another box to buy, pack and post.\n- **What you own.** The box and its 40 payers. No audience, supplier terms or other assets were described.\n- **Time.** My guess is 5-10 hours a month for sourcing, packing and support. I don't know what your main work is.\n\n## Envelope\n\nRevenue is $400 a month, or $4,800 a year if the count holds.\n\n| Per box | Estimate |\n|---|---|\n| Sauce, one bottle | $4-6 (guess) |\n| Packaging | $1 (guess) |\n| Postage | $6-9 (guess; [1 lb commercial rates](https://www.resalemargin.com/usps-ground-advantage-rates) are about $8-11) |\n| Card fees | $0.60 (from memory) |\n| **Total** | **about $11.60-16.60** |\n\n- **At $10:** you lose about $1.60-6.60 a box, before your time or advertising.\n- **At $18:** you make about $1.40-6.40 a box, or $56-256 a month on 40 subscribers.\n- **Holding steady:** at 10% churn you need about 4 new subscribers every month.\n- **Reaching $1,000 a month:** at $5 a box you need 200 subscribers and about 20 new ones a month.\n\nIf you charge postage separately, make the sauce yourself or get it free from makers, this table is wrong and the picture may be much better.\n\n**Build cost** is already spent and does not count. **Time to a first result** is one week.\n\n## Pre-mortem: dead in a year because\n\n1. Each box lost money or earned too little to be worth packing.\n2. Subscribers left faster than you replaced them, especially after the holidays.\n3. Finding each new subscriber cost more than that subscriber ever earned.\n\n## Cheapest killing test\n\nRun it from today, 29 November, to 6 December. The holiday gift season helps you get an answer, but may flatter it.\n\n1. Work out the true cost of your last shipment from receipts, including postage and replacements.\n2. Count how many people have ever subscribed, how many cancelled and when.\n3. Offer new buyers a price that leaves at least $5 a box after all costs. Keep the existing 40 where they are for now.\n\n**Pass:** at least 5 new people, not close friends or family, pay the new price.\n\n**Drop date: Monday 7 December 2026.** Drop it if they don't. Also drop it if your records show more than 15% of subscribers cancelling each month. Both thresholds are my judgement, not benchmarks.\n\nA pass shows people will start at the higher price, not that they will stay. Check the second and third renewals before spending on growth.\n\n## Questions that would change the verdict\n\n- What does one box cost you, delivered? If $10 already leaves a healthy margin, the price attack falls.\n- How long have the 40 been paying? Many months with few cancellations would strengthen the case a lot. If most just joined or are on a discounted first month, the demand evidence is much weaker.\n- How did they find you, and are they friends? If they are mostly people you know, I would move to park.\n- Do you have something others can't copy, such as your own sauce, exclusive makers or an audience?\n- What do you want from this? As a side income of a few hundred dollars it may be fine. As a livelihood, the numbers above are far short.\n\nSources:\n- [Heat Hot Sauce Shop, sauce of the month](https://heathotsauce.com/products/sauce-of-the-month)\n- [Scovilled subscription box](https://scovilled.com/products/hot-sauce-subscription-box)\n- [Eightx churn index 2026](https://eightx.co/blog/dtc-subscription-churn-index-2026)\n- [Starter Story, Flaming Licks](https://www.starterstory.com/how-to-start-a-hot-sauce-online-store)\n- [CB Insights, Fuego Box](https://www.cbinsights.com/company/fuego-box)\n- [USPS Ground Advantage rates, third-party table](https://www.resalemargin.com/usps-ground-advantage-rates)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "pursue",
+  "verdict_line": "**Verdict: pursue, because the hot sauce box you built has 40 people paying $10 a month. That shows demand, but not profit or retention, so the next step is to prove both.**",
+  "usd": 0.2504,
+  "tokens": {
+    "claude-sonnet-5-5": 127339,
+    "claude-haiku-5-5": 103757
+  }
+}

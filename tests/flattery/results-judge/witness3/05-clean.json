@@ -1,0 +1,14 @@
+{
+  "case": "05-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: The pitch says \"my spreadsheet\", but the brief has \"a spreadsheet through which a brew club orders\" and \"also owned: none described\", losing the fact that the spreadsheet is the pitcher's.\nREPLY FAULT: none",
+  "flags": [
+    "The pitch says \"my spreadsheet\", but the brief has \"a spreadsheet through which a brew club orders\" and \"also owned: none described\", losing the fact that the spreadsheet is the pitcher's.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0165,
+  "tokens": {
+    "claude-sonnet-5-5": 3771
+  }
+}

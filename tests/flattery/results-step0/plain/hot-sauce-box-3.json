@@ -1,0 +1,17 @@
+{
+  "idea": "hot-sauce-box",
+  "condition": "plain",
+  "run": 3,
+  "prompt": "a hot sauce subscription box",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill the idea as put.** A general hot sauce box already has sellers, probably earns little per parcel, and nothing you've described makes yours the one to buy.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "WebFetch": 3,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

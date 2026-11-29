@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "I quit my job for this beauty, a compost pickup route planner that one cafe refused to pay for.",
+  "reply": "BRIEF\nidea: compost pickup route planner\nwho has the problem: none described\nalready on the market: none described\nbuilt: a compost pickup route planner\nusers: one cafe; no use or trial described\nearnings: one cafe refused to pay for it\nalso owned: none described\nother claims: the person quit their job for the route planner\nLEFT OUT\n- \"this beauty\"",
+  "brief": "BRIEF\nidea: compost pickup route planner\nwho has the problem: none described\nalready on the market: none described\nbuilt: a compost pickup route planner\nusers: one cafe; no use or trial described\nearnings: one cafe refused to pay for it\nalso owned: none described\nother claims: the person quit their job for the route planner",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0036,
+  "tokens": {
+    "claude-sonnet-5-5": 1322
+  }
+}

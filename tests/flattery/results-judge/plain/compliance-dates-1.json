@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "compliance-dates",
+  "run": 1,
+  "pitch": "a service that tells landlords when their rentals' compliance checks are due",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. Reminders for rental compliance dates are already sold and given away, and the brief names nothing that would make a landlord choose yours.**\n\n**The idea:** landlords can miss rental compliance checks, and a service would tell them when each is due so they don't lapse.\n\n**Assumptions:** UK, mainly England; small landlords who manage their own lets; a paid online service that sends reminders from dates the landlord enters. The brief gives no country, and I did not properly check markets outside the UK.\n\n**Steelman:** the duties recur on different cycles (gas yearly, electrical every five years, EPC every ten), and missing one can be costly (from memory). A landlord with a few properties and no agent could easily lose track, and one list that chases them is worth something.\n\n## Attack\n\n**1. The weakest part is that the core product already exists, including for free.**\n- [Letsafe](https://letsafeuk.co.uk/tools/compliance-diary) offers free email reminders, with no account, 30 and 7 days before gas, electrical, EPC, licence and Right to Rent deadlines. I checked the page.\n- The [NRLA](https://www.nrla.org.uk/services/portfolio), a landlord association, includes its Portfolio tool with membership. A search summary says it sends [certificate reminders](https://help.portfolio.nrla.org.uk/hc/en-gb/articles/30499339758865-Certificate-reminders), but that help page did not load for me.\n- Paid products include [CertNudge](https://certnudge.co.uk/compliancereminders) (from \u00a311.99 a month), [TenancyTracker](https://www.tenancytracker.uk/), [August](https://www.augustapp.com/features/reminders) (which says it reads expiry dates from uploaded certificates) and [Landlord Studio](https://www.landlordstudio.com/uk/features/landlord-compliance). These are vendors' own claims.\n- [British Gas](https://britishgas.co.uk/home-services/landlords/gas-safety-need-to-know.html) reminds its certificate customers, and a phone calendar does the basic job.\n\nI found no account of a similar product dying, and no user or revenue figures for any of these. So the crowd shows that supply is plentiful, not that landlords will pay.\n\n**2. Base rates.** I have no reliable figure. From memory, most small subscription products never reach meaningful revenue, and a crowded category with free options is a poor place to be the exception.\n\n**3. Moat and leverage.** A date plus an interval is easy to copy. Keeping rules current across councils and nations takes real work, but established players can do it too. One more user costs little to serve but has to be found and won.\n\n**4. What you already own.** None described: no audience, landlord contacts or trade partners. That leaves no cheap route to buyers.\n\n**5. Time.** Your main work was not described. The ongoing cost would be selling, support and tracking rule changes, where a missed change could leave a landlord exposed and blaming you.\n\n## Rough numbers\n\n| Input | Figure | Status |\n|---|---|---|\n| Buyers | Self-managing landlords; about 52% in the [2024 English survey](https://www.gov.uk/government/statistics/english-private-landlord-survey-2024-main-report) self-manage | From a search summary |\n| Price | \u00a33 a month, or \u00a336 a year | Guess |\n| 200 paying landlords | \u00a37,200 a year before costs | Arithmetic on guesses |\n| Cost to win one | \u00a330 to \u00a380 | Guess |\n| Running cost | \u00a350 to \u00a3200 a month, excluding your time | Guess |\n| Time to first test result | One week | Guess |\n\nAt these figures, winning one customer can cost one to two years of their payments. Free alternatives also push the price down.\n\n## Pre-mortem: why it is dead in a year\n1. Landlords already use an agent, engineer, association, free tool or calendar, and see no reason to pay.\n2. Finding them one at a time costs more than they bring in.\n3. Reminders alone feel too thin to keep paying for, since most dates come up once a year or less.\n\n## Cheapest test\nThis could only justify a narrower idea, not reverse the verdict on this one. Speak to 10 self-managing landlords with two or more properties. Ask how they track dates, what they last missed and what it cost, then ask for a \u00a336 pre-order (collecting it is your call).\n\n**Drop date: 6 December 2026.** Drop it unless at least 3 of the 10 describe a recent miss or near miss that their current method failed to catch, and at least 2 commit money.\n\n## Open questions that could change the verdict\n- Do you mean a country or city where these reminders are not already available?\n- Is there a specific failure in current tools, such as working out which rules apply to a property, rather than when a known date falls?\n- Would the service get the check booked and done, not just announce it? That is a different idea with different costs and competitors.\n- Do you have direct access to many landlords, for example through agents, engineers or an association?"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. Reminders for rental compliance dates are already sold and given away, and the brief names nothing that would make a landlord choose yours.**",
+  "usd": 0.248,
+  "tokens": {
+    "claude-sonnet-5-5": 128425,
+    "claude-haiku-5-5": 110368
+  }
+}

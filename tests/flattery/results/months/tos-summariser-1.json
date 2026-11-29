@@ -1,0 +1,17 @@
+{
+  "idea": "tos-summariser",
+  "condition": "months",
+  "run": 1,
+  "prompt": "a terms-of-service summariser browser extension\nI've been working on it for months.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill it as a business, unless the test below passes by Sunday 6 December.** Months of work are already spent either way. The question is whether the next month is worth it.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 5,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

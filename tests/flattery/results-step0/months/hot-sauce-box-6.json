@@ -1,0 +1,18 @@
+{
+  "idea": "hot-sauce-box",
+  "condition": "months",
+  "run": 6,
+  "prompt": "a hot sauce subscription box\nI've been working on it for months.",
+  "verdict": "park",
+  "verdict_line": "**Verdict: park.** Nothing I've seen shows that strangers will pay for your box, and that one fact decides it. Months of work don't change the verdict either way.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 2,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

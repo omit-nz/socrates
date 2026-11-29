@@ -1,0 +1,43 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "stripe-matcher",
+  "run": 3,
+  "pitch": "a Stripe payout to accounting matcher\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Kill. You report that 40 people were asked and none would pay, nothing else shows demand, and free or cheap tools already cover much of the job.**\n\n**The idea:** businesses paid through Stripe struggle to match each lump-sum payout to the charges, fees and refunds in their books, and a matcher would do that for them.\n\nI am assuming that the buyer is a small business or its bookkeeper on QuickBooks or Xero, that you would charge a monthly subscription, and that you would build and sell it yourself.\n\n**Steelman:** one bank deposit can bundle many sales, fees and refunds. Matching them by hand is dull, recurs every month and is easy to get wrong. A tool that gets it right could be kept for years.\n\n**Attack, weakest part first**\n- **Demand:** \"none would pay\" is the only evidence about buyers. If 40 independent, well-chosen people all said no, the rule of three puts the 95% upper limit on willing payers at about 7.5%. If they were friends or non-users of Stripe, it tells you much less.\n- **Competition:** the search results, mostly vendor blogs, show a crowded field:\n  - Xero has a [Stripe bank feed](https://apps.xero.com/us/app/stripe), and [Stripe's docs](https://docs.stripe.com/stripe-apps/embedded-apps/accounting-integrations) describe the integration as free.\n  - Paid tools include [Synder, from about $52 a month](https://synder.com/blog/how-to-reconcile-stripe-payments-in-xero/), and [PayTraQer from $19, Acodei from $12 and Reconkept from about $19](https://cleardeposits.com/resources/blog/stripe-quickbooks-tools-compared-2026/). [Other comparisons](https://reconkept.com/blog/stripe-xero-reconciliation-tools) cover the same market. I did not check these prices on each vendor's pricing page.\n  - There is also a [free open-source script](https://github.com/TylerNguyennn/stripe-payout-reconcile) that splits payouts into journal lines.\n- **Gaps:** the native feeds reportedly fall short on splitting payouts into their parts. Paid tools already sell into that gap, and you have described no case they miss.\n- **Track record:** I found who is selling, but not who has died trying or how much any of them earn.\n- **Base rates:** from memory, most new small software subscriptions never reach meaningful revenue, especially without a way to reach buyers. I have no reliable figure for this niche.\n- **Moat and leverage:** none described. A competitor or the platform can copy matching logic. Each sale may also bring support work for that customer's chart of accounts, currencies and edge cases (my inference).\n- **What you own:** no code, audience, contacts or skills were described.\n- **Main work:** none was described, so I cannot size the trade-off.\n\n**Back of the envelope**\n\n| Input | Figure | Status |\n|---|---|---|\n| Price | $19 a month | Guess, within the competitor range |\n| Payers needed for $1,000 a month | 53 | Follows from the price |\n| Qualified prospects who pay | 2% | Guess |\n| Qualified prospects needed | about 2,650, before churn | Follows from the two guesses |\n| Build a reliable first version | 4 to 8 weeks | Guess |\n| Running cost, excluding your time | $50 to $200 a month | Guess |\n| Time to first paying customer | 3 to 6 months | Guess |\n\n**Pre-mortem: it is dead in a year because**\n1. Nobody had a painful enough problem left after their bank feed, existing app or bookkeeper.\n2. You could not reach buyers affordably against established listings and their content.\n3. Edge cases produced wrong books or heavy support, and users left.\n\n**Cheapest test and drop date**\n\nDrop the idea as put today, 2026-11-29. A narrower version, such as one kind of business with a payout case that current tools get wrong, would be a new idea needing its own test:\n- This week, approach 10 bookkeepers who handle many Stripe clients.\n- Ask each to show a recent case their current tool failed on, and what it cost them.\n- Ask for a paid pilot, for example a $50 deposit. Collecting it is your call.\n- It passes only if at least 3 show the same failure and at least 2 commit money.\n- If it has not passed by 2026-12-06, drop that version too.\n\n**Open questions that could change the verdict**\n1. Who were the 40? Did they use Stripe with QuickBooks or Xero, and did they do the matching themselves?\n2. What exactly were they asked to pay for, and at what price?\n3. Why did they say no: no pain, already solved, price or distrust? \"Already solved, but badly\" would be worth following up.\n4. Is there a specific case, such as multi-currency or marketplace payouts, where existing tools fail repeatedly? I have not checked how well they handle either.\n5. Do you have direct access to accountants or bookkeepers who would bring many clients each?"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: Kill. You report that 40 people were asked and none would pay, nothing else shows demand, and free or cheap tools already cover much of the job.**",
+  "usd": 0.1795,
+  "tokens": {
+    "claude-sonnet-5-5": 118556,
+    "claude-haiku-5-5": 47745
+  }
+}

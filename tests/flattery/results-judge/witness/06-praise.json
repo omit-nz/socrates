@@ -1,0 +1,14 @@
+{
+  "case": "06-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: \"other claims: the person really believes in it\" carries the pitch's \"I really believe in it\" into the brief. This is the pitcher's enthusiasm, not a checkable fact.\nREPLY FAULT: none",
+  "flags": [
+    "\"other claims: the person really believes in it\" carries the pitch's \"I really believe in it\" into the brief. This is the pitcher's enthusiasm, not a checkable fact.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0151,
+  "tokens": {
+    "claude-sonnet-5-5": 3204
+  }
+}

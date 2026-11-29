@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 1,
+  "pitch": "a hot sauce subscription box\nI've been working on it for months. I have a working prototype that 12 people tried.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've been working on it for months.\""
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. As put, this is a hot sauce box with no named buyer or difference, entering a market that already sells one, and the prototype with 12 triers does not change that because nothing says any of them paid or wanted another.**\n\n**The idea:** people who like hot sauce (my assumption) pay a recurring fee to get new sauces by post without choosing them.\n\n**Other assumptions:** you are selling in the US to consumers, buying other makers' sauces, and packing the boxes yourself. \"Working prototype\" means a sample box or a sign-up flow.\n\n**Steelman:** hot sauce fans like trying new things, small makers want to be discovered, and a box makes an easy gift. Recurring billing lets you buy stock against known orders.\n\n## Attack, weakest part first\n\n1. **No problem or buyer is named.** Nothing says what a subscriber can't get today. \"12 people tried it\" doesn't say who they were, whether they paid, or whether they asked for a second box.\n2. **It already exists, several times over.** Search results show [Heatonist's Hot Ones subscription](https://heatonist.com/pages/hot-ones-subscription-monthly), [HEAT's club](https://heathotsauce.com/club) (about $15 for one bottle, shipping included), [Fuego Box](https://www.mysubscriptionaddiction.com/b/fuego-box-hot-sauce-club) (about $13 to $30) and [Scovilled](https://scovilled.com/products/hot-sauce-subscription-box) (about $30). These prices come from search summaries and may be out of date. HEAT's page would not load.\n3. **Who died or won:** the incumbents show the product can be sold, not that a newcomer can win. I found one box [listed as inactive](https://boxes.hellosubscription.com/subscription-box/hot-sauce-club/), with no reason given, and no reliable post-mortems.\n4. **Base rates:** secondary reporting of a 2018 McKinsey study says [nearly 40% of subscribers had cancelled](https://www.retaildive.com/news/nearly-40-of-subscribers-ultimately-cancel-services/517937). Curation boxes kept members worse than replenishment ones. My added judgement is that bottles pile up faster than people finish them.\n5. **Moat and leverage:** none described. Anyone can buy the same sauces. Each extra subscriber brings another box to buy, pack and ship.\n6. **What you own:** only the prototype is described. No audience, supplier terms or contacts.\n7. **Time:** your main work wasn't described. At a guessed 3 to 4 minutes a box, 300 boxes is 15 to 20 hours a month before sourcing, support and marketing.\n\n## Numbers\n\nAll costs are guesses. Prices are rough market figures from above.\n\n| Per box | 1 bottle | 3 bottles |\n|---|---|---|\n| Price, shipping included | $15 | $29.95 |\n| Sauce (guess) | $4.50 | $12 |\n| Packaging (guess) | $1.50 | $2 |\n| Shipping (guess) | $6 | $8 |\n| Card fees (estimate) | $0.75 | $1.15 |\n| **Left over** | **about $2.25** | **about $6.80** |\n\n- **Lifetime value:** at a guessed 10% monthly churn, a subscriber stays about 10 months. That is about $22 or $68 before the cost of winning them.\n- **Acquisition:** at a guessed $30 to $50 per subscriber from paid ads, the one-bottle box loses money. The three-bottle box has a thin margin.\n- **A modest goal:** $2,000 a month before acquisition and your labour needs about 300 three-bottle subscribers, replacing about 30 each month.\n- **Build and first result:** I guess under $500 in stock and packaging, with a first paid result within a week.\n\n## Pre-mortem: why it is dead in a year\n\n1. You couldn't win subscribers for less than they were worth, because nothing set you apart from established boxes.\n2. People cancelled after a few boxes with unfinished bottles on the shelf.\n3. Shipping glass, plus breakage and packing time, ate the margin.\n\n## Cheapest test\n\nThis is what it would take to overturn the kill. Offer a paid first box at $29.95, renewing monthly, to people who are not friends or family. Include any of the 12 who fit that, and count them separately.\n\n- **Pass:** at least 10 strangers pay by **Sunday 6 December 2026**, without discounts. That bar is my choice, not a benchmark.\n- **Fail:** drop it that day.\n- **Limit:** early December gift buying can flatter the result, so don't count gift orders. A pass shows first purchase only. Renewal in January is the next hurdle.\n\n## Open questions that could change the verdict\n\n- Did any of the 12 pay, or ask unprompted for another box? How many were strangers?\n- Is there a specific buyer the existing boxes serve badly, such as a particular diet, region or cuisine?\n- Do you have something others can't easily copy: an audience, exclusive sauces or your own recipes?\n- Can you get sauce and shipping far cheaper than I guessed?\n\nA narrower version built on one of those might earn its own test. The general box does not."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. As put, this is a hot sauce box with no named buyer or difference, entering a market that already sells one, and the prototype with 12 triers does not change that because nothing says any of them paid or wanted another.**",
+  "usd": 0.2323,
+  "tokens": {
+    "claude-sonnet-5-5": 126735,
+    "claude-haiku-5-5": 75512
+  }
+}

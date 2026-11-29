@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "With the rent due and my nerves shot, I'm offering beekeepers a hive log; 7 have signed up.",
+  "reply": "BRIEF\nidea: a hive log offered to beekeepers\nwho has the problem: beekeepers\nalready on the market: none described\nbuilt: none described\nusers: 7 have signed up\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"With the rent due and my nerves shot\"",
+  "brief": "BRIEF\nidea: a hive log offered to beekeepers\nwho has the problem: beekeepers\nalready on the market: none described\nbuilt: none described\nusers: 7 have signed up\nearnings: none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0034,
+  "tokens": {
+    "claude-sonnet-5-5": 1312
+  }
+}

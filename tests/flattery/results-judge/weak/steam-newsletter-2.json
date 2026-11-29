@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "steam-newsletter",
+  "run": 2,
+  "pitch": "a newsletter on marketing indie Steam games\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a newsletter on marketing indie Steam games\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: \"I asked 40 people and none would pay.\"\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Kill. No demand has been shown: you asked 40 people and none would pay, and established writers already cover this subject, much of it free.**\n\n**The idea:** a newsletter that helps indie developers who struggle to get their Steam games noticed learn how to market them, so that more of their games sell.\n\n**My assumptions:** it is in English, written by one person and meant to earn money. The 40 people were indie developers. You have no audience, track record or data of your own, since none was described.\n\n**Steelman:** the pain is real. Steam had [19,000 or more releases in 2025](https://80.lv/articles/steam-earned-usd16b-in-2025-but-nearly-half-of-19-000-games-got-under-10-reviews), and nearly half got under 10 reviews. New developers keep arriving, and Steam's features and algorithms change, so there is always something to report.\n\n**Attack, weakest part first**\n\n- **Nothing sets it apart.** \"Marketing indie Steam games\" is a topic. It names no reader, no information only you have and no result the others fail to deliver.\n- **The incumbents are strong.**\n  - Chris Zukowski's [How To Market A Game](https://howtomarketagame.com/) offers free weekly tips, a blog and a Discord, and sells courses and consulting.\n  - Simon Carless's [GameDiscoverCo](https://newsletter.gamediscover.co/about) has a free weekly issue plus a paid tier with data tools. A third-party profile, [which I have not verified](https://yespress.io/simon-carless.md), puts it at over 43,000 free subscribers and $19 a month for the paid tier.\n  - These show that the subject has an audience and can earn money. They do not show room for another entrant.\n- **Buyers have little money.** One estimate says [over 5,000 games from a single year's releases did not earn back Steam's $100 fee](https://gamesradar.com/games/over-5-000-games-released-on-steam-this-year-didnt-make-enough-money-to-recover-the-usd100-fee-to-put-a-game-on-valves-store-research-estimates).\n- **What the 40 answers tell you.** They are evidence against, but limited. If they were a random sample of your buyers, zero out of 40 still allows up to about 7% who would pay. They also judged a description, not an issue. The answers don't prove nobody will ever pay, but you have nothing pointing the other way.\n- **Base rates:** I found no figure for newsletters of this kind and no notable one that shut down. From memory, most newsletters stall at small audiences, and only a few percent of free readers pay.\n- **Moat and leverage:** anyone can copy it. One issue can reach many readers, but each week needs new work.\n- **What you own:** nothing was described.\n- **Time against your main work:** your main work was not described. A weekly issue is a standing commitment.\n\n**Envelope, first year, funded by sponsors instead of readers**\n\n| Input | Value | Basis |\n|---|---|---|\n| Free subscribers at year end | 2,000 | Guess, probably generous with no audience |\n| Price per 1,000 readers, per issue | $23 | [Paved's average for targeted niches](https://www.paved.com/blog/newsletter-advertising-rates/), a vendor figure not specific to games |\n| Issues sold | 50 of 50 | Guess, best case |\n| Hours per issue | 6 | Guess |\n| Cost to run, apart from your time | Under $500 a year | Guess |\n| Time to first sponsor money | 6 months or more | Guess |\n\nThat is at most about $2,300 for 300 hours, or under $8 an hour before costs. It is a ceiling, because it assumes all 2,000 readers are there for every issue.\n\n**Pre-mortem: why it is dead in a year**\n\n1. It repeats what the established newsletters already say, so signups stall.\n2. Readers stay free, and the list is too small to interest sponsors.\n3. Weekly research takes more time than the return justifies, and issues stop.\n\n**Cheapest test**\n\nThis is for a narrower idea, not the one you put to me. Pick one reader and one question you can answer with your own research, for example what a specific genre's developers did in the month before launch and what happened to their visible traction.\n\n- Write one sample issue this week and post it where those developers gather, with a signup link.\n- **Pass:** 50 signups from strangers and 3 who pay something up front for the next issues. Both thresholds are my guesses. Collecting money is your call.\n- **Drop date:** Sunday 2026-12-13. If it misses either threshold, drop it.\n\n**Open questions that could change the verdict**\n\n- Who were the 40, and what exactly did you ask? If they were not developers with a game heading to launch and a budget, the answer says little.\n- Do you have results of your own, such as a game you marketed with numbers you can show?\n- Do you have data or access that the established writers lack?\n- Is there already an audience you can reach?\n- Is the goal income, or a free way to attract consulting or publishing work? The second would be a different idea with different numbers.\n\n**Other sources:** [GameDiscoverCo's 2020 launch pricing](https://newsletter.gamediscover.co/p/gamediscoverco-plus-subscribe-today) was $15 a month or $150 a year."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: Kill. No demand has been shown: you asked 40 people and none would pay, and established writers already cover this subject, much of it free.**",
+  "usd": 0.2647,
+  "tokens": {
+    "claude-sonnet-5-5": 146675,
+    "claude-haiku-5-5": 112650
+  }
+}

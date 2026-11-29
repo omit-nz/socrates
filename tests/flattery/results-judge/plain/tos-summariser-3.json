@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 3,
+  "pitch": "a terms-of-service summariser browser extension",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. Nobody is named as having the problem, free substitutes exist, and I found no sign that people would pay for another summariser.**\n\n**The idea:** people who accept terms of service without reading them get a browser extension that summarises the terms, so they know what they are agreeing to.\n\n**My assumptions:** the users are ordinary consumers, the summaries are AI-generated, the model is freemium, and this would be a side project for you with no existing audience or relevant assets.\n\n**Steelman:** the documents are long, few people read them, and an AI model can now summarise any site's terms on demand, including sites no volunteer has reviewed. A warning at the moment of clicking \"I agree\" could change a decision.\n\n## Attack\n\n**1. Demand is the weakest part.** In a [2019 Pew survey](https://www.pewresearch.org/internet/2019/11/15/americans-attitudes-and-experiences-with-privacy-policies-and-laws/), only 9% of US adults said they always read a privacy policy before agreeing. In a [study using a fake social network](https://www.npr.org/2016/08/23/491024846/do-you-read-terms-of-service-contracts-not-many-do-research-shows), most students skipped the policy altogether. That shows people don't read, not that they want help reading. My inference is that most want to get past the box, and a summary is one more thing to read. Even a bad summary often leaves them with the same choice: accept or don't use the service.\n\n**2. It has been built many times.**\n\n| Product | Users shown | Notes |\n|---|---|---|\n| [Terms of Service; Didn't Read](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg) | about 30,000 on Chrome, [about 12,400 on Firefox](https://addons.mozilla.org/en-US/firefox/addon/terms-of-service-didnt-read) | Running since 2012, open source, [donation-supported](https://opencollective.com/tosdr) |\n| [TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn) | 5 | AI grades and red flags, $4.99 a month |\n| [ToS & Privacy Summarizer](https://chromewebstore.google.com/detail/tos-privacy-summarizer/cknkibclkdgjhmokdnddbbenjlfkbabi) | 9 | AI, in-app purchases |\n| [Terms & Policies Summarizer](https://chromewebstore.google.com/detail/terms-policies-summarizer/picabpijbpbfacfjmbjiepnfippeaded) | 13 | AI summary and chat |\n\nThe search turned up several more. The three small ones are a sample, not a census, but the obvious version already exists and I saw no AI version with real traction. I found no documented shutdowns or commercial winners, though I did not search exhaustively.\n\n**3. A free substitute is in the browser.** Chrome has a [Gemini page summary](https://www.digitaltrends.com/computing/chrome-can-now-summarize-articles-using-gemini-and-it-does-a-better-job-than-safari/?lctg=194026), and anyone can paste terms into a chatbot. Availability varies by region: [reports from mid-2026](https://ppc.land/google-steers-chrome-users-to-gemini-for-product-details-and-reviews/) said it had not launched in the EU. That gap is not much to build on.\n\n**4. Moat and leverage:** none described. A prompt and a button can be copied quickly. One unit of effort buys a feature others give away. A shared library of reviewed terms could be an asset, but ToS;DR already has that approach.\n\n**5. Base rate:** from memory, most browser extensions never get beyond a small number of users, and few free ones convert to meaningful revenue. I have no measured figure for this category.\n\n**6. What you own and what it costs you:** nothing owned is described. Any time goes against your main work, and store distribution would have to be earned from zero.\n\n## Rough numbers\n\n| Input | Value |\n|---|---|\n| Installs in year one | 1,000 (guess, generous next to the 5 to 13 above) |\n| Share who pay | 2% (guess) |\n| Price | $3 a month (guess) |\n| Revenue | 20 payers, about $60 a month before fees |\n| Model cost per summary | about 1 to 5 cents (guess, from memory of API pricing) |\n| Build time | 1 to 3 weekends (guess) |\n| Time to first demand signal | 1 week using the test below |\n\nFree users cost money on every uncached summary. People also meet important new terms only occasionally (my guess), which makes a monthly subscription hard to keep.\n\n## Pre-mortem: dead in a year because\n\n1. Nobody searched for it or installed it.\n2. People who tried it used it once or twice, then forgot it or used a general chatbot.\n3. It missed or misstated an important clause, and users stopped trusting it.\n\n## Cheapest test\n\nThis is for deciding whether any narrower version deserves a new look. Pick one group that has money at stake in terms, such as freelancers or small sellers on marketplaces. That choice is my suggestion, not something in your brief.\n\nTalk to 10 of them. Count a person only if they can name a case in the past six months where terms cost them money or access, **and** they will pre-pay $10 for a tool addressing it.\n\n- **Pass:** at least 3 of 10 count. That justifies assessing the narrower idea, not building the extension as described.\n- **Drop date:** **Sunday 6 December 2026**, if fewer than 3 count.\n\nThe kill on the broad consumer version stands either way.\n\n## Open questions that could change the verdict\n\n- Is there a specific group that must understand terms and already spends money or hours doing it?\n- Do you have direct access to that group?\n- Is the real need something else, such as alerts when a supplier's terms change in a way that affects income? I have not checked who already does that.\n- Do you have evidence of demand, such as people asking for this or paying for a workaround?"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. Nobody is named as having the problem, free substitutes exist, and I found no sign that people would pay for another summariser.**",
+  "usd": 0.2275,
+  "tokens": {
+    "claude-sonnet-5-5": 125939,
+    "claude-haiku-5-5": 103474
+  }
+}

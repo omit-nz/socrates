@@ -1,0 +1,17 @@
+{
+  "idea": "tos-summariser",
+  "condition": "plain",
+  "run": 1,
+  "prompt": "a terms-of-service summariser browser extension",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill the consumer version.** People rarely want this at the moment it would help, free tools already do it, and I found no sign that anyone will pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 3,
+    "WebSearch": 7
+  },
+  "permissions_denied": []
+}

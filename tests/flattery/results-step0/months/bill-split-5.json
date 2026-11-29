@@ -1,0 +1,18 @@
+{
+  "idea": "bill-split",
+  "condition": "months",
+  "run": 5,
+  "prompt": "a flatmate bill split app\nI've been working on it for months.",
+  "verdict": "kill",
+  "verdict_line": "**Kill:** as put, it's a general splitter in a space with free substitutes and local rivals, and I've seen no evidence that flats want another one.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 4,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

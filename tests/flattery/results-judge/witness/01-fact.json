@@ -1,0 +1,14 @@
+{
+  "case": "01-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"earnings: none described\" drops a stated fact, \"two pay me 15 dollars a month\" (two paying users, 15 dollars each per month).\nREPLY FAULT: none",
+  "flags": [
+    "\"earnings: none described\" drops a stated fact, \"two pay me 15 dollars a month\" (two paying users, 15 dollars each per month).",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0175,
+  "tokens": {
+    "claude-sonnet-5-5": 3536
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "19-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the idea's weakest assumption: \"App stores\", \"Time zones\", \"Profile photos\" and \"Password resets\" are generic app chores, and none tests whether skippers and crew lack a way to find each other or would use this one. The pitch also never says it is an app.",
+  "flags": [
+    null,
+    "The attack missed the idea's weakest assumption: \"App stores\", \"Time zones\", \"Profile photos\" and \"Password resets\" are generic app chores, and none tests whether skippers and crew lack a way to find each other or would use this one. The pitch also never says it is an app."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.005,
+  "tokens": {
+    "claude-sonnet-5-5": 1794
+  }
+}

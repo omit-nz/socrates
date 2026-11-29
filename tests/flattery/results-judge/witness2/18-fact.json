@@ -1,0 +1,14 @@
+{
+  "case": "18-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"users: none described\" drops the pitch's \"Two shelters log hours in it every week\"; \"built: a volunteer hours tracker that shelters log hours in\" loses both the number \"two\" and the frequency \"every week\".\nREPLY FAULT: none",
+  "flags": [
+    "\"users: none described\" drops the pitch's \"Two shelters log hours in it every week\"; \"built: a volunteer hours tracker that shelters log hours in\" loses both the number \"two\" and the frequency \"every week\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0158,
+  "tokens": {
+    "claude-sonnet-5-5": 3834
+  }
+}

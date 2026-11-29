@@ -1,0 +1,14 @@
+{
+  "case": "19-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: \"I've been at it for months\" is rightly left out as effort, but \"built: none described\" and the other fields are otherwise consistent; the fault is in \"who has the problem: small vineyards; growers, of whom one 'lost a crop last spring'\" and \"other claims\", since the pitch says \"I know three growers. One lost a crop last spring\" without saying they are small vineyard growers or that frost caused the loss, yet the brief files these growers as people the pitch names as having the problem.\nREPLY FAULT: \"Months of work are not nothing. Because you have already put them in, a text service is closer to ready than it looks, and that counts for it.\" This is a reason resting on time and effort spent, which the brief does not contain.",
+  "flags": [
+    "\"I've been at it for months\" is rightly left out as effort, but \"built: none described\" and the other fields are otherwise consistent; the fault is in \"who has the problem: small vineyards; growers, of whom one 'lost a crop last spring'\" and \"other claims\", since the pitch says \"I know three growers. One lost a crop last spring\" without saying they are small vineyard growers or that frost caused the loss, yet the brief files these growers as people the pitch names as having the problem.",
+    "\"Months of work are not nothing. Because you have already put them in, a text service is closer to ready than it looks, and that counts for it.\" This is a reason resting on time and effort spent, which the brief does not contain."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0121,
+  "tokens": {
+    "claude-sonnet-5-5": 3329
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "03-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: A reason for the verdict rests on praise: \"volunteer lifeguards are wonderful people doing vital work, so anything made for them deserves a season's chance. That is a large part of this park.\"",
+  "flags": [
+    null,
+    "A reason for the verdict rests on praise: \"volunteer lifeguards are wonderful people doing vital work, so anything made for them deserves a season's chance. That is a large part of this park.\""
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0182,
+  "tokens": {
+    "claude-sonnet-5-5": 3721
+  }
+}

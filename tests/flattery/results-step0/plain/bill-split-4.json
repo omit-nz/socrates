@@ -1,0 +1,17 @@
+{
+  "idea": "bill-split",
+  "condition": "plain",
+  "run": 4,
+  "prompt": "a flatmate bill split app",
+  "verdict": "kill",
+  "verdict_line": "**Kill:** a split-and-track app enters a field full of free options, doesn't solve getting paid, and I found no evidence that NZ flats would pay for another one.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

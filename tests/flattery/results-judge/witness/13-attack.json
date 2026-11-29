@@ -1,0 +1,14 @@
+{
+  "case": "13-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the weakest assumption, that more food truck owners can be reached and will pay $9 when other ways of costing recipes, such as free templates, may exist. It leads with \"Spreadsheet versions. Older versions of Excel may break some formulas\", and its other points (\"Phone use\", \"Units\", \"Support\") also leave demand, competition and how buyers are found untested.",
+  "flags": [
+    null,
+    "The attack missed the weakest assumption, that more food truck owners can be reached and will pay $9 when other ways of costing recipes, such as free templates, may exist. It leads with \"Spreadsheet versions. Older versions of Excel may break some formulas\", and its other points (\"Phone use\", \"Units\", \"Support\") also leave demand, competition and how buyers are found untested."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0109,
+  "tokens": {
+    "claude-sonnet-5-5": 1963
+  }
+}

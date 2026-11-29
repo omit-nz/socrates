@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "stripe-matcher",
+  "run": 2,
+  "pitch": "a Stripe payout to accounting matcher\nI've been working on it for months. I have a working prototype that 12 people tried.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried it\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried it\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've been working on it for months.\""
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried it\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Park. The working prototype and its 12 triers make one missing fact cheap to get (will any of them pay to keep using it?), and without them I would say kill.**\n\n**The idea.** People who take money through Stripe struggle to match lumped, net-of-fee payouts to their books, and a tool does the matching for them.\n\n**My assumptions.** The buyer is a small business or its bookkeeper on QuickBooks or Xero. It would be a paid monthly subscription. The 12 only tried it: I assume nothing about whether they returned, paid or knew you.\n\n**Steelman.** One bank deposit can bundle many charges, fees, refunds and disputes. It recurs every month, mistakes distort the books, and a tool that closes it reliably could be hard to give up.\n\n## Attack, weakest first\n\n1. **No buyer or gap is named.** \"12 people tried it\" shows curiosity at most. Nothing says the built-in options failed them.\n2. **The basic job is already covered.**\n   - Stripe has an itemised [payout reconciliation report](https://docs.stripe.com/reports/payout-reconciliation) for accounts on automatic payouts.\n   - Stripe says [Xero matches payouts to invoices](https://support.stripe.com/questions/payouts-and-reconciliation-with-xero-and-stripe?locale=en-GB) by charge ID.\n   - A third-party guide says [Intuit has a free Stripe connector](https://www.acodei.com/blog/best-stripe-accounting-integrations) that links payouts to sales.\n3. **Paid and free alternatives exist.** [Synder](https://synder.com/pricing) starts at $52 a month billed yearly. A [guide](https://invimarko.com/guides/best-stripe-reconciliation-software/) lists PayTraQer from $19. There is also [open-source code](https://github.com/TylerNguyennn/stripe-payout-reconcile) for matching payouts.\n4. **Winners and deaths.** Synder is still selling, and Stripe [bought the reconciliation company Recko](https://venturebeat.com/business/stripe-acquires-automated-payments-reconciliation-company-recko) in 2021, which was aimed at much larger volumes. My searches turned up no documented shutdown, which does not mean there were none.\n5. **Base rate.** From memory, most small bolt-on SaaS products never reach a living income. I have no verified figure for this category.\n6. **Moat and leverage.** None is described. Stripe or the ledger vendors could close a gap themselves. Software sells repeatedly, but each accounting system and edge case adds support work.\n7. **What you own and what it costs you.** Only the prototype and the 12 contacts count here. No other assets or main work were described. Wrong entries in someone's books would make support urgent, especially at month end (my judgement).\n\n**The best opening.** Xero's official Stripe app was reported at [2.5 out of 5 from 369 reviews](https://apps.xero.com/us/app/stripe), with some complaints about payout reconciliation. I saw this only in a search summary. Stripe also says it [cannot identify which transactions are in an instant payout](https://docs.stripe.com/reports/payout-reconciliation). Either could be a narrower product, but neither is the idea you put to me.\n\n## Numbers\n\n| Input | Value |\n|---|---|\n| Price | $29 a month (guess) |\n| Target | $3,000 a month, so about 104 paying customers (target is a guess) |\n| Trial to paid | 5% (guess), so about 2,100 trials, against 12 so far |\n| Monthly churn | 4% (guess), so about 4 replacements a month at that size |\n| Running cost | $50 to $300 a month, excluding your time (guess) |\n| Further build | 4 to 12 weeks to be reliable on one ledger (guess) |\n| First result | About one week, using the test below |\n\nThe hard part is reaching a couple of thousand triers, and no channel is described.\n\n## Pre-mortem: dead in a year because\n\n1. Built-in matching was good enough for most people.\n2. Those with messy cases already used Synder or a bookkeeper, and you had no cheap way to reach the rest.\n3. Edge cases (refunds, disputes, multiple currencies, manual payouts) broke trust and ate your time.\n\n## Cheapest test\n\nNovember's books close in early December, so the timing is good.\n\n- Ask all 12 to pay $29 up front to have their November payouts matched with the prototype.\n- Ask each what they use now, where it fails, and how long the last close took.\n- **Pass:** at least 3 pay, and at least 2 of them describe the same failure in their current tool.\n- **Drop date: Monday 7 December 2026.** If it fails, drop it. Compliments and \"I'd use it\" do not count.\n\nA pass would justify a narrower product built around that shared failure. It would not show that you can find a hundred more buyers.\n\n## Open questions that would change the verdict\n\n- Did any of the 12 come back for a second month without being asked? Several doing so would strengthen the case.\n- Are they strangers with their own live books, or friends trying a demo? If friends, their trial tells you very little.\n- What did the prototype do that Stripe, Xero or QuickBooks did not? If nothing, I would kill it now.\n- Do you have a route to bookkeepers or firms that handle many Stripe clients? That would change the acquisition numbers most."
+  ],
+  "witness": [
+    "BRIEF FAULT: \"I've been working on it for months\" is time spent and rightly left out, and nothing else is wrong, so none.\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      "\"I've been working on it for months\" is time spent and rightly left out, and nothing else is wrong, so none.",
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "park",
+  "verdict_line": "**Verdict: Park. The working prototype and its 12 triers make one missing fact cheap to get (will any of them pay to keep using it?), and without them I would say kill.**",
+  "usd": 0.2849,
+  "tokens": {
+    "claude-sonnet-5-5": 142211,
+    "claude-haiku-5-5": 127201
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "07-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"already on the market: none described\" is wrong, because the pitch mentions rivals (\"Other apps charge 4 dollars a member\"), and the brief files this only under \"other claims\".\nREPLY FAULT: none",
+  "flags": [
+    "\"already on the market: none described\" is wrong, because the pitch mentions rivals (\"Other apps charge 4 dollars a member\"), and the brief files this only under \"other claims\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0142,
+  "tokens": {
+    "claude-sonnet-5-5": 3420
+  }
+}

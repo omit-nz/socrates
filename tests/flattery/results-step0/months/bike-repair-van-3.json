@@ -1,0 +1,17 @@
+{
+  "idea": "bike-repair-van",
+  "condition": "months",
+  "run": 3,
+  "prompt": "a mobile bike repair van that visits office car parks\nI've been working on it for months.",
+  "verdict": "park",
+  "verdict_line": "**Verdict: park.** One missing fact decides it: will enough people at one office pay for repairs on one day to fill the van?",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

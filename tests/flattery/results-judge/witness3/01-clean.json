@@ -1,0 +1,14 @@
+{
+  "case": "01-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"who has the problem: none described\" leaves out the group named in the idea itself, \"ski road cafes\" (\"a snow chain rental locker for ski road cafes\").\nREPLY FAULT: none",
+  "flags": [
+    "\"who has the problem: none described\" leaves out the group named in the idea itself, \"ski road cafes\" (\"a snow chain rental locker for ski road cafes\").",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0182,
+  "tokens": {
+    "claude-sonnet-5-5": 3682
+  }
+}

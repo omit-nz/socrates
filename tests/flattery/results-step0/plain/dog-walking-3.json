@@ -1,0 +1,16 @@
+{
+  "idea": "dog-walking",
+  "condition": "plain",
+  "run": 3,
+  "prompt": "a shared dog walking rota for apartment buildings",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. A rota only organises people who have already agreed to walk each other's dogs, and I found no evidence that enough of them live in one building.**",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "WebSearch": 10
+  },
+  "permissions_denied": []
+}

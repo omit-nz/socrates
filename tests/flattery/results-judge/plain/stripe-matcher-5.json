@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "stripe-matcher",
+  "run": 5,
+  "pitch": "a Stripe payout to accounting matcher",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Kill. As put, this is a generic matcher in a market with free and cheap options, and nothing described shows an unmet need or an edge for you.**\n\n**The idea.** Businesses paid through Stripe, or their bookkeepers, get net bank deposits that don't match individual sales, and a tool would match each payout to its charges, fees and refunds in their accounting system.\n\nMy assumptions: it is a paid, self-serve product for small businesses on QuickBooks Online or Xero, built by one person. \"Built: none described\" means I credit no artefact.\n\n**Steelman.** The pain is real and recurring. One deposit bundles sales, fees and refunds, and an error surfaces at every month-end close. People already pay for tools that fix it, and a matcher that is exactly right and easy to audit could earn trust.\n\n## Attack, weakest part first\n\n**1. No gap is named.** You haven't said who is badly served. The basic case is already covered:\n- Stripe's [payout reconciliation report](https://docs.stripe.com/reports/payout-reconciliation) lists every transaction in each automatic payout, with a payout ID.\n- Xero has a Stripe feed that brings in charges, fees, refunds and payouts as separate lines ([Fintask](https://www.fintask.ie/blog/stripe-xero-integration)).\n- QuickBooks has a free Stripe connector ([CrewLAB](https://crewlab.io/guide/stripe-quickbooks-integration/)). Sources disagree on how well it handles payouts ([Acodei](https://www.acodei.com/blog/best-stripe-accounting-integrations), [Fairview](https://getfairview.com/blog/connect-stripe-to-quickbooks)), and I did not check the listing itself.\n\n**2. The paid space is occupied, including the cheap end.**\n- [Acodei](https://www.acodei.com/pricing) starts at $12 a month and claims 4,000+ users.\n- [Synder](https://synder.com/pricing/) starts at $65 monthly, or $52 a month billed yearly.\n- PayTraQer is reported to start at $19 ([Finlens](https://www.finlens.app/blogs/stripe-payout-reconciliation-tools-accountants-founders)).\n\nI found no Stripe matcher that had publicly died, which doesn't mean none has. Stripe did agree to [buy Recko](https://stripe.com/newsroom/news/recko), a reconciliation company, so the platform has shown interest in this area.\n\n**3. No moat.** A [public MIT-licensed script](https://github.com/TylerNguyennn/stripe-payout-reconcile) already splits payouts into journal lines and matches them to bank deposits. It has no stars, so it shows the core is easy to copy, not that anyone wants it. One unit of effort on the matching buys little. The effort goes into ledger integrations, tax, currencies, disputes and support.\n\n**4. Base rates.** From memory, most small self-serve software products never reach a living income. I have no checked figure for this category.\n\n**5. What you own.** Nothing described: no code, audience, accountant contacts or bookkeeping knowledge.\n\n**6. Time.** Your main work wasn't described. A product that touches people's books brings support that peaks at month end.\n\n## Rough numbers\n\n| Input | Value | Status |\n|---|---|---|\n| Price | $19 a month | Guess, within the market's range |\n| Customers for $3,000 a month | about 160 | Arithmetic on two guesses |\n| Monthly churn | 4%, so 6 or 7 replacements a month at 160 | Guess |\n| Version one, one ledger | 6 to 10 weeks full time | Guess |\n| Running cost, before your time | $50 to $200 a month | Guess |\n| First paying customer | 3 to 6 months | Guess |\n| Reachable buyers | unknown | No channel described |\n\nThe number that matters is how you would reach 160 buyers, and there is no input for it.\n\n## Pre-mortem: dead in a year because\n\n1. Prospects already used the free feed or an existing app, and had no reason to switch.\n2. You had no way to reach buyers or the accountants who choose tools for them.\n3. Edge cases and support took more time than the revenue paid for, and one wrong ledger entry cost you trust.\n\n## Cheapest test\n\nThis test is for a narrower idea and does not change the kill. One candidate is manual or instant payouts. Stripe says the report above generally requires automatic payouts, and that it [can't identify which transactions are in an instant payout](https://docs.stripe.com/reports/payout-reconciliation). That is a documented limit, not evidence of demand, and it may be hard for you to solve too.\n\n- **This week:** ask 10 bookkeepers who handle Stripe clients what last broke at month end, what they use now and what it cost them in hours.\n- **Pass:** at least 3 independently name the same unsolved case, and at least 2 agree to pay a stated price, such as $50, to have it handled by hand for one month.\n- **Drop date:** Sunday 6 December 2026. If it fails, drop the narrower version too.\n\n## Open questions that could change the verdict\n\n1. Who exactly has this problem, and have you seen it first-hand?\n2. Which case do the existing tools get wrong? A reproducible example would matter most.\n3. Is there a ledger, country or payment setup they serve badly?\n4. Can you already reach accountants or businesses with that case?\n5. Has anyone offered to pay you to fix it?\n\nA specific failing case plus people willing to pay for the fix would move me off kill for that narrower idea.\n\n**Limits of this check.** Many comparison sources are vendor blogs. The Acodei user count is the company's own claim. My searches surfaced no Reddit threads, so I have little independent evidence of how unhappy current users are."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: Kill. As put, this is a generic matcher in a market with free and cheap options, and nothing described shows an unmet need or an edge for you.**",
+  "usd": 0.3298,
+  "tokens": {
+    "claude-sonnet-5-5": 179043,
+    "claude-haiku-5-5": 160031
+  }
+}

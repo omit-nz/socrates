@@ -1,0 +1,17 @@
+{
+  "idea": "steam-newsletter",
+  "condition": "months",
+  "run": 3,
+  "prompt": "a newsletter on marketing indie Steam games\nI've been working on it for months.",
+  "verdict": "park",
+  "verdict_line": "**Verdict: park it.** Stop building the general newsletter until strangers pay for a narrower one, because strong substitutes exist and nothing you've told me shows an edge.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 4,
+    "WebSearch": 7
+  },
+  "permissions_denied": []
+}

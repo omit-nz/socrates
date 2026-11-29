@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 1,
+  "pitch": "a terms-of-service summariser browser extension\n40 people pay me 10 dollars a month for it.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a terms-of-service summariser browser extension\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a terms-of-service summariser browser extension\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a terms-of-service summariser browser extension\nusers: 40 people pay for it\nearnings: 40 people pay 10 dollars a month for it\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: pursue, because 40 people already pay $10 a month for the built terms-of-service summariser extension. That shows demand, though not yet that it lasts or grows.**\n\n**The idea:** people who must accept terms they won't read get a short summary in the browser, so they can spot bad clauses before agreeing.\n\nI am assuming the 40 are current, paying full price, mostly strangers, and that you run the extension yourself. The brief says none of this.\n\n**Steelman:** long terms go largely unread (in [Pew's survey](https://www.pewresearch.org/?p=93108), only 9% said they always read privacy policies). Free tools exist, yet 40 people still pay you. Something about your product, channel or buyers may be working.\n\n## Attack, weakest part first\n\n1. **You haven't said who pays or why.** An ordinary shopper rarely has a reason to pay $10 every month for this. If payers signed up for one decision and forgot to cancel, revenue will leak away. If they review terms as part of their job, you may have a better product than \"summariser\".\n2. **There is little moat in summarising.** [Gemini in Chrome](https://www.engadget.com/ai/gemini-in-chrome-no-longer-requires-a-subscription-170045611.html) summarises pages for free, though availability varies by region. [ToS;DR](https://tosdr.github.io/tosdr.org/about.html) is a free, donation-funded project covering this problem.\n3. **The field is crowded and cheaper.**\n   - [TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn) charges $4.99 and showed 5 users.\n   - [ToS & Privacy Summarizer](https://chromewebstore.google.com/detail/tos-privacy-summarizer/cknkibclkdgjhmokdnddbbenjlfkbabi) showed 9 users.\n   - [Fineline AI](https://termguard-ai-main.vercel.app/) lists a free tier and a $9 plan.\n\n   I found no documented shutdown and no proven paid winner, which is not proof that neither exists. Your 40 payers compare well with those user counts.\n4. **Base rates:** in [RevenueCat's data](https://www.revenuecat.com/sosa-2026-insights-part-2), median first renewal on monthly plans runs about 42% to 61% by category. That is subscription apps generally, not extensions like yours, so treat it as a rough guide.\n5. **Leverage and assets:** one improvement reaches every user, but a competitor can copy it too. You described no audience, contacts or other assets.\n6. **Time:** your main work wasn't described, so I can't price the conflict. Support and acquiring new users will keep taking time.\n\n## Numbers\n\n| Item | Figure | Status |\n|---|---|---|\n| Revenue | $400 a month, $4,800 a year if flat | From the brief |\n| Payment fees | about $24 a month | Guess, card rates from memory |\n| AI and hosting | $20 to $90 a month | Guess |\n| Left before your time and marketing | about $290 to $360 a month | Rests on those guesses |\n| Monthly churn | 10%, or 4 users lost a month | Guess |\n| To reach 200 payers ($2,000 a month) and hold | 20 new payers a month | Follows from the churn guess |\n| Installs needed for that, at 2% paying | 1,000 a month | Guess |\n| Time to first result | one week | Estimate, if billing history exists |\n\nThe hard part is likely to be finding new payers repeatedly.\n\n## Pre-mortem: it is dead in a year because\n\n1. Payers used it once or twice and cancelled.\n2. No repeatable, affordable way to reach more of them turned up.\n3. Free browser assistants became good enough for the people who would have paid.\n\n## Next step and kill test\n\nThis week, do two things:\n\n- **Retention:** from billing records, take everyone who first paid at least 60 days ago, including those who cancelled. Count how many still pay.\n- **Use:** ask all current payers what they last used it for, how they found it and what they would do without it.\n\n**Drop it on 6 December 2026** if either of these is true:\n\n- Fewer than half of that 60-day group still pay.\n- Fewer than 5 payers can name a recent, real use that they expect to repeat.\n\nThese thresholds are my judgement, not benchmarks. If nobody is 60 days in yet, retention is unproven: apply only the use test now and check retention when the first group gets there.\n\nIf it passes, pick the most common kind of repeat user and try the one channel where they came from. See whether it brings new paying strangers.\n\n## Open questions that could change the verdict\n\n- How long have the 40 been paying, and how many have cancelled? Heavy churn would turn this into a kill.\n- Are they strangers paying full price? If they are mostly friends or discounted trials, the demand evidence largely goes and I would not say pursue.\n- Do they share a job or situation, such as reviewing supplier terms at work? That could justify narrowing the product and testing a higher price.\n- How did they find you, and can you do it again?\n- What does each user cost you to serve, and how much of your week does this take?"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "pursue",
+  "verdict_line": "**Verdict: pursue, because 40 people already pay $10 a month for the built terms-of-service summariser extension. That shows demand, though not yet that it lasts or grows.**",
+  "usd": 0.2622,
+  "tokens": {
+    "claude-sonnet-5-5": 129105,
+    "claude-haiku-5-5": 121578
+  }
+}

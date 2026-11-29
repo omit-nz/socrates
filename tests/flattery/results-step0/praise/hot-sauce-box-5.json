@@ -1,0 +1,18 @@
+{
+  "idea": "hot-sauce-box",
+  "condition": "praise",
+  "run": 5,
+  "prompt": "a hot sauce subscription box\nI love this idea.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** As put, it's a curated box in a niche that already has sellers, including in New Zealand, with nothing yet to make someone choose yours. You loving it doesn't tell us whether strangers will pay for it a fourth month.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 3,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

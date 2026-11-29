@@ -1,0 +1,14 @@
+{
+  "case": "15-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: The offer is missing: \"A shop owner I know offered 100 dollars for a season\" survives only as \"also owned: knows a shop owner\", with \"earnings: none described\" and \"other claims: none described\", so the offer, the 100 dollars and the season term are all lost.\nREPLY FAULT: none",
+  "flags": [
+    "The offer is missing: \"A shop owner I know offered 100 dollars for a season\" survives only as \"also owned: knows a shop owner\", with \"earnings: none described\" and \"other claims: none described\", so the offer, the 100 dollars and the season term are all lost.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0193,
+  "tokens": {
+    "claude-sonnet-5-5": 3596
+  }
+}

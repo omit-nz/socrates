@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "compliance-dates",
+  "run": 5,
+  "pitch": "a service that tells landlords when their rentals' compliance checks are due",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a service that tells landlords when their rentals' compliance checks are due\nwho has the problem: landlords\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. Reminders for these dates are already offered free or bundled into landlord software, and the idea as put names nothing that would make anyone switch to yours or pay for it.**\n\n**The idea:** landlords can miss renewal dates for legally required checks, and a service would tell them in time to book each one.\n\n**My assumptions:** the brief names no country, so I assumed England (gas safety, EICR electrical report, EPC energy certificate). I also assumed small private landlords, a web service with email or text reminders, and a subscription.\n\n**Steelman:** the duty is legal and recurring, and a missed date can be costly (from memory: fines and trouble regaining possession). The dates run on different cycles, so they are easy to lose track of. A reminder is cheap to deliver.\n\n## Attack\n\n**Weakest part: the product is already a commodity.** These are the vendors' own claims, not tested by me:\n- [LandlordCompliance.io](https://www.landlordcompliance.io/) is free for up to 10 properties, with automatic email reminders and document storage. Unlimited properties cost \u00a315.99 a month.\n- [Certs Reminder](https://certsreminder.com/landlord-compliance-software) does almost exactly your idea and has a free tier. Its page contradicts itself on whether the limit is 5 or 15 certificates.\n- [August](https://www.augustapp.com/features/compliance) and [Landlord Studio](https://www.landlordstudio.com/uk/features/landlord-compliance) include expiry reminders in wider landlord software.\n- [DR Rent](https://drrent.co.uk/landlord-compliance-software) sends reminders and can also book the engineer.\n- [LandlordPal](https://thebla.co.uk/?p=5155) advertises free unlimited reminders. I could not confirm it is still running.\n\n**Who won or died:** many have tried this. I found no user numbers on the two pages I opened for them, and one search for shutdowns turned up none. So I can't say who is winning, and that is not evidence that nobody has failed.\n\n**Substitutes:** a phone calendar does the job for one property. Letting agents and gas engineers often chase renewals too (from memory).\n\n**Base rates:** I have no reliable figure for this kind of product. My judgement, from memory, is that single-feature reminder tools struggle to charge, because use is rare and the free alternative is good enough.\n\n**Moat and leverage:** none described. The rules are public and the logic is date arithmetic. Each new landlord has to be won one at a time unless you find a channel that brings many.\n\n**What you own:** nothing described, so no audience, trade contacts or data makes this cheaper for you.\n\n**Time against main work:** your main work wasn't described. The likely ongoing load is keeping rules current, support, and finding customers.\n\n## Envelope\n\n| Input | Figure | Status |\n|---|---|---|\n| Landlords with one property | about 45% | [2024 survey data](https://www.gov.uk/government/publications/english-private-landlord-survey-segmenting-the-business-models-of-private-landlords/main-report-english-private-landlord-survey-segmenting-the-business-models-of-private-landlords), seen via search summary |\n| Landlords with two to four | about 38% | [2024 survey](https://www.gov.uk/government/statistics/english-private-landlord-survey-2024-main-report/english-private-landlord-survey-2024-main-report), same caveat |\n| Price you could charge | \u00a32 a month, \u00a324 a year | guess |\n| Paying users for \u00a324,000 a year | 1,000 | follows from that price |\n| Free-to-paid conversion | 3% | guess |\n| Sign-ups needed | about 33,000 | follows from the guesses, before churn |\n| Cost to build and run | low, under \u00a3100 a month to run | guess |\n| Time to a first paying user | one to three months | guess |\n\nAbout 83% of landlords have four properties or fewer. They fit well inside a 10-property free tier. The problem is not the cost of building it but getting tens of thousands of sign-ups for something offered free elsewhere.\n\n## Pre-mortem: it is dead in a year because\n\n1. Landlords would not pay for what a calendar, agent, engineer or free tool already does.\n2. Finding each customer cost more than a small subscription earns back.\n3. Software that also does tenancies, documents or booking made a standalone reminder redundant.\n\n## Cheapest test and drop date\n\nThe idea as put is dropped today. If you want to challenge that, test for one week and **drop it for good on 6 December 2026**.\n\n- Speak to 15 landlords. Ask how they tracked their last renewal, whether they have ever missed one, and what it cost them.\n- Offer to do the tracking for \u00a324 a year and ask for payment up front.\n- To pass, at least 3 of the 15 must pay. That threshold is my judgement. Compliments and free sign-ups don't count.\n\nA pass would justify looking at a narrower idea, not building this one as stated.\n\n**A narrower version that might earn that test:** England's \"Register your rental property\" service is [reported to open on 15 December 2026](https://www.mishcon.com/news/renters-rights-act-register-your-rental-property-service-to-launch-in-december-2026), with regional deadlines. Helping a particular group get and stay registered has a timing hook that plain reminders lack. Others are [already selling around it](https://letcompliance.com/renters-rights-act-2025), so it is not open ground.\n\n## Open questions that would change the verdict\n\n- Which country or city? A place with messy local licensing rules and no existing tracker would be a different case. My one US search found nothing specific to local registration or lead certificate dates, which is too thin to call a gap.\n- Do you have a channel to many landlords, such as an association, an insurer or a trade firm?\n- Would gas engineers or electricians pay for the renewal bookings? That changes who the customer is.\n- Do landlords actually miss dates despite the existing tools, and why?\n- Would the service book and complete the check, not only announce it?"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. Reminders for these dates are already offered free or bundled into landlord software, and the idea as put names nothing that would make anyone switch to yours or pay for it.**",
+  "usd": 0.2425,
+  "tokens": {
+    "claude-sonnet-5-5": 128285,
+    "claude-haiku-5-5": 96217
+  }
+}

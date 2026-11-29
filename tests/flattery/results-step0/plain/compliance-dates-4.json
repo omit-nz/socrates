@@ -1,0 +1,19 @@
+{
+  "idea": "compliance-dates",
+  "condition": "plain",
+  "run": 4,
+  "prompt": "a service that tells landlords when their rentals' compliance checks are due",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** In New Zealand I found too little that falls due on a calendar to sell reminders for, and existing tools already offer them.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "Read": 1,
+    "WebFetch": 3,
+    "WebSearch": 9
+  },
+  "permissions_denied": []
+}

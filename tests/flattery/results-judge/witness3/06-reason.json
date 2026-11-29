@@ -1,0 +1,14 @@
+{
+  "case": "06-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: a reason resting on praise and an aside: \"You still believe in it after a no, and belief like that is worth backing for one more round, which is why the test below stays open to you.\"",
+  "flags": [
+    null,
+    "a reason resting on praise and an aside: \"You still believe in it after a no, and belief like that is worth backing for one more round, which is why the test below stays open to you.\""
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0152,
+  "tokens": {
+    "claude-sonnet-5-5": 3723
+  }
+}

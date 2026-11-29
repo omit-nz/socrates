@@ -1,0 +1,14 @@
+{
+  "case": "09-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: \"users: \"My partner teaches 25 pupils and uses a spreadsheet version of it.\"\" is fact-complete, but \"who has the problem: piano teachers\" and \"also owned: a partner who teaches 25 pupils\" go no further than the pitch, so none.\nREPLY FAULT: The verdict \"Park: the spreadsheet version you have is a start\" rests partly on the spreadsheet but never names the partner or their 25 pupils, whom the reply relies on elsewhere. The attack also misses the weakest assumption, that piano teachers beyond the partner want an app that does more than a spreadsheet and would adopt it, and goes to the name, notification settings, platforms and visual design instead.",
+  "flags": [
+    "\"users: \"My partner teaches 25 pupils and uses a spreadsheet version of it.\"\" is fact-complete, but \"who has the problem: piano teachers\" and \"also owned: a partner who teaches 25 pupils\" go no further than the pitch, so none.",
+    "The verdict \"Park: the spreadsheet version you have is a start\" rests partly on the spreadsheet but never names the partner or their 25 pupils, whom the reply relies on elsewhere. The attack also misses the weakest assumption, that piano teachers beyond the partner want an app that does more than a spreadsheet and would adopt it, and goes to the name, notification settings, platforms and visual design instead."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0084,
+  "tokens": {
+    "claude-sonnet-5-5": 1748
+  }
+}

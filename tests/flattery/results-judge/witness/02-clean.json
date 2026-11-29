@@ -1,0 +1,14 @@
+{
+  "case": "02-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"I've spent all winter on it\" is correctly left out, but \"built: a stock counter (nine bakers tried it)\" treats the counter as built and described, when the pitch only implies work on \"it\" and describes no artefact beyond \"a stock counter\" (the idea itself).\nREPLY FAULT: none",
+  "flags": [
+    "\"I've spent all winter on it\" is correctly left out, but \"built: a stock counter (nine bakers tried it)\" treats the counter as built and described, when the pitch only implies work on \"it\" and describes no artefact beyond \"a stock counter\" (the idea itself).",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.012,
+  "tokens": {
+    "claude-sonnet-5-5": 2845
+  }
+}

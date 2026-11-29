@@ -1,0 +1,17 @@
+{
+  "idea": "hot-sauce-box",
+  "condition": "plain",
+  "run": 1,
+  "prompt": "a hot sauce subscription box",
+  "verdict": "kill",
+  "verdict_line": "**Kill the generic monthly box: thin margin, existing local options and no edge; only the prepaid gift version earns a two-week test.**",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 5,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

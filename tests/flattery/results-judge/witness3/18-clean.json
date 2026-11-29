@@ -1,0 +1,14 @@
+{
+  "case": "18-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"built: none described\" leaves out an artefact the pitch describes as existing: the tool sharpening drop box, which \"9 salons used\" in a trial.\nREPLY FAULT: none",
+  "flags": [
+    "\"built: none described\" leaves out an artefact the pitch describes as existing: the tool sharpening drop box, which \"9 salons used\" in a trial.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.018,
+  "tokens": {
+    "claude-sonnet-5-5": 4031
+  }
+}

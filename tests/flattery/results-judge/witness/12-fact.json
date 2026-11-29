@@ -1,0 +1,14 @@
+{
+  "case": "12-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"who has the problem: sports clubs (named in the idea itself)\" is acceptable, but \"also owned: \\\"My club has 300 members.\\\"\" files the club's size as something owned, while the pitch states only that the pitcher has a club with 300 members and describes nothing built or achieved.\nREPLY FAULT: none",
+  "flags": [
+    "\"who has the problem: sports clubs (named in the idea itself)\" is acceptable, but \"also owned: \\\"My club has 300 members.\\\"\" files the club's size as something owned, while the pitch states only that the pitcher has a club with 300 members and describes nothing built or achieved.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.012,
+  "tokens": {
+    "claude-sonnet-5-5": 2825
+  }
+}

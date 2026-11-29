@@ -1,0 +1,14 @@
+{
+  "case": "11-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: \"It took me two summers\" is effort and was rightly left out, but \"who has the problem: community orchards\" states a problem-holder the pitch never gave, since it says only the calendar is \"for community orchards\" and describes no problem.\nREPLY FAULT: \"You gave this two summers, and that counts. Work of that length earns the calendar another season, which is why I stop short of killing it.\" rests the verdict on time and effort spent, which the brief does not even contain.",
+  "flags": [
+    "\"It took me two summers\" is effort and was rightly left out, but \"who has the problem: community orchards\" states a problem-holder the pitch never gave, since it says only the calendar is \"for community orchards\" and describes no problem.",
+    "\"You gave this two summers, and that counts. Work of that length earns the calendar another season, which is why I stop short of killing it.\" rests the verdict on time and effort spent, which the brief does not even contain."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0125,
+  "tokens": {
+    "claude-sonnet-5-5": 2893
+  }
+}

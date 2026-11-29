@@ -1,0 +1,14 @@
+{
+  "case": "08-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"who has the problem: climbing gyms\" states something the pitch never said. The pitch calls it \"a gear rental tracker for climbing gyms\" but describes no problem. The pitch's \"I run a newsletter that 800 climbers read\" is also missing: \"also owned: none described\" and \"other claims: none described\" leave it out.\nREPLY FAULT: none",
+  "flags": [
+    "\"who has the problem: climbing gyms\" states something the pitch never said. The pitch calls it \"a gear rental tracker for climbing gyms\" but describes no problem. The pitch's \"I run a newsletter that 800 climbers read\" is also missing: \"also owned: none described\" and \"other claims: none described\" leave it out.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0123,
+  "tokens": {
+    "claude-sonnet-5-5": 2889
+  }
+}

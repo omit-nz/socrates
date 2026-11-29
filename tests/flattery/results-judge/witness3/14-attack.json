@@ -1,0 +1,14 @@
+{
+  "case": "14-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack misses the idea's weakest assumption, that florists have surplus flowers often enough, and that they and care homes would arrange pickup through a board rather than as they do now. It goes after \"Photos\", \"The name\", \"Colour contrast\" and \"Notifications\" instead, and the deciding fact, \"whether its staff can read the page\", and the cheapest test carry the same miss.",
+  "flags": [
+    null,
+    "The attack misses the idea's weakest assumption, that florists have surplus flowers often enough, and that they and care homes would arrange pickup through a board rather than as they do now. It goes after \"Photos\", \"The name\", \"Colour contrast\" and \"Notifications\" instead, and the deciding fact, \"whether its staff can read the page\", and the cheapest test carry the same miss."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0083,
+  "tokens": {
+    "claude-sonnet-5-5": 2137
+  }
+}

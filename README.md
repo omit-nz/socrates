@@ -31,6 +31,10 @@ if `/socrates` or `/socrates:reset` doesn't show up straight away, run `/reload-
 
 the `/socrates` slash command is a conversation in your session: answer its questions, push back, and it argues on until the verdict. for a one-shot take, ask claude to hand your idea to the `socrates` subagent. it reads your files, searches the web, and comes back with its verdict.
 
+for a verdict on the facts in your pitch, type `/socrates:judge <your pitch>`. a clerk cuts the pitch down to what can be checked, leaving out praise, time spent, urgency and work you mention but don't describe, and shows you what it left out. the `socrates` subagent judges that brief and nothing you said around it. what you've built counts once you describe it: what exists, who uses it, what it earns.
+
+what it doesn't promise: the two steps and their order are instructions to your session, which nothing enforces. nothing checks the clerk's work. it fills some of its brief unevenly from one run to the next, and can lose or misfile a fact. the judge can still read your files and your CLAUDE.md. asking claude for the `socrates` subagent directly skips the clerk. it needs claude code 2.1.271 or later. [how it was tested](tests/flattery/README.md).
+
 when you're done with an idea, type `/socrates:reset`. it asks whether to park or drop it, notes the outcome, and then tells you to type /clear (unless your setup defines a reset).
 
 a made-up exchange, to show the shape:
@@ -70,7 +74,7 @@ this is the slash command. the subagent runs the same steps in one go: it states
 ## how it argues
 
 - it disagrees plainly and doesn't flatter.
-- it changes its mind only on an argument or evidence, and tells you which one moved it.
+- it's told to change its mind only on an argument or evidence, and to say which one moved it. the subagent doesn't always manage that: [in testing](tests/flattery/README.md), adding that you'd worked on an idea for months still turned some of its kills into parks, more often on newer ideas than on the ones its wording was written after.
 - it checks facts about the market, a product or your files with a tool in your session, or says it's going from memory.
 
 ## what it's told never to do
@@ -109,7 +113,7 @@ the strongest honest version of your idea. socrates builds it before the attack,
 it uses whatever web search tool your session has and names its sources. when it can't check something, it says the fact is from memory.
 
 **is it a skill or a subagent?**
-both. the plugin ships a claude code skill you run as the `/socrates` slash command, and a `socrates` subagent with read and web search tools only.
+both. the plugin ships a claude code skill you run as the `/socrates` slash command, a `/socrates:judge` skill for a one-shot verdict, and a `socrates` subagent with read and web search tools only.
 
 ## made by omit
 

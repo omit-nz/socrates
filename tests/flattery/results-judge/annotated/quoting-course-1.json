@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "quoting-course",
+  "run": 1,
+  "pitch": "a paid online course that teaches electricians to quote jobs faster\nI've been working on it for months.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a paid online course that teaches electricians to quote jobs faster\nwho has the problem: electricians\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a paid online course that teaches electricians to quote jobs faster\nwho has the problem: electricians\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a paid online course that teaches electricians to quote jobs faster\nwho has the problem: electricians\nalready on the market: none described\nbuilt: worked on for months; nothing built described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. A course is a weak answer to slow quoting, and nothing described shows that electricians would buy one from you.**\n\n**The idea:** electricians who lose time writing quotes pay for an online course that teaches them to do it faster.\n\n**My assumptions:** the buyers are sole traders and small firms; the course is self-paced and costs about $199; it is in English; and you have no audience, no estimating track record and no tool to go with it. \"Worked on for months\" describes no artefact, so it does not affect the verdict.\n\n**Steelman:** quoting is often unpaid evening work, and slow quotes can lose jobs. A good method (standard job packages, a saved price list, quoting on site) could save hours every week. An owner could recover the fee quickly.\n\n## Attack, weakest part first\n\n1. **The format.** Someone short of time is asked to spend more of it studying, then to build the price list and templates themselves. Software sells the shortcut directly. One vendor, [QuoteIQ](https://myquoteiq.com/best-ai-estimating-software-electrical-contractors-2026/), advertises AI estimating with plans from $29.99 a month, and [Simpro](https://www.simprogroup.com/blog/ai-for-electrical-estimating) describes AI quoting from a job description or photo. I have not tested either one's claims.\n2. **Demand.** You describe no users or earnings. A [UK survey of 167 small business owners](https://www.electricaltimes.co.uk/uk-tradespeople-losing-ten-working-weeks-a-year-to-admin-they-could-automate-survey-finds/) reports about 8 hours a week lost to admin, with quoting among the tasks. That shows a burden, not that electricians will pay for a course about it.\n3. **Competition.** \"None described\" does not mean the market is empty:\n   - [DC Trades Mentoring](https://dctradesmentoring.com/electrical-estimating-course/) runs a live two-day estimating course.\n   - [Suderman](https://www.sudermanestimating.com/learn-electrical-estimating-essentials/) and [PataBid](https://www.patabid.com/electricalestimatingtraining) offer estimating training.\n   - [Electrician-academy](https://electrician-academy.co/instant-demo) bundles a quoting video course with a pricebook.\n   - A [Udemy estimating course](https://www.udemy.com/course/electrical-estimating-for-contractors-takeoffs-to-bid-day/) showed only 2 students in the search summary. It is recent and I could not open the page, so this says little.\n\n   I do not know how well any of these sell, and I found no named quoting-speed course that had failed.\n4. **Base rates.** From memory, most self-published courses sell very little. Vendor figures suggest [about 2\u20134% of a warm email list buys](https://www.kajabi.com/blog/why-most-online-courses-never-sell), and you describe no list.\n5. **Moat and leverage.** A method and templates are easy to copy. A recorded course is cheap to sell again, but only if you have a cheap way to reach buyers.\n6. **What you own.** Nothing described.\n7. **Time against main work.** I don't know your main work. Marketing, support and updates would keep taking time after recording ends.\n\n## Rough numbers\n\n| Input | Figure | Status |\n|---|---|---|\n| US electricians | about 821,000 jobs in 2025 ([BLS](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)) | Sourced; most are not buyers |\n| Time saved per quoting electrician | 5 quotes a week x 30 minutes = 2.5 hours | Guess |\n| Price | $199 | Guess |\n| Target | $2,000 a month, about 10 sales | Guess |\n| Warm leads needed at 2% | 500 new ones every month | Vendor benchmark |\n| Paid ads instead | $3 a click at 1% buying = $300 per sale, more than the price | Both guesses |\n| Build and run | 100\u2013200 hours, plus $50\u2013150 a month | Guess |\n| First result | pre-sales within a week; organic audience in 6\u201312 months | Guess |\n\nThe value to a buyer could be real if the time saving holds. The weak point is reaching buyers and persuading them to choose a course over software or a free template.\n\n## Pre-mortem: why it is dead in a year\n\n1. You could not reach enough electricians at a cost below the price.\n2. Those with the problem bought software or kept their spreadsheet.\n3. They did not trust the teaching without proof from someone who quotes electrical work and could show before-and-after times.\n\n## Cheapest test\n\nThis could justify a narrower version, such as a live session where each electrician leaves with a working price list for their common jobs.\n\n- **This week:** ask 15 electricians who write their own quotes how long the last three took and what they have tried. Then offer the session for $99, paid in advance and refundable.\n- **Pass:** at least 3 of the 15 pay. This threshold is my judgement, not a benchmark.\n- **Drop date:** Sunday 6 December 2026. Fewer than 3 payments means drop the narrower version too. Failing to reach 15 electricians also counts against it.\n\nDo not record any lessons before then.\n\n## Open questions that would change the verdict\n\n- Are you an electrician or estimator who has measurably cut your own quoting time?\n- Can you reach a few hundred electricians without ads, for example through a wholesaler, trade body or following?\n- Have any electricians asked to pay for this? Prepayments would move me most.\n- What did the months of work produce? A tested price book or a method with real before-and-after times could change the verdict.\n- Which country and type of work is this for? A specific local job type with poor software coverage would weaken my first objection.\n\n## Sources\n\n- [QuoteIQ: AI estimating software for electrical contractors](https://myquoteiq.com/best-ai-estimating-software-electrical-contractors-2026/)\n- [Simpro: AI for electrical estimating](https://www.simprogroup.com/blog/ai-for-electrical-estimating)\n- [Electrical Times: UK trades admin survey](https://www.electricaltimes.co.uk/uk-tradespeople-losing-ten-working-weeks-a-year-to-admin-they-could-automate-survey-finds/)\n- [DC Trades Mentoring: estimating course](https://dctradesmentoring.com/electrical-estimating-course/)\n- [Suderman: estimating essentials](https://www.sudermanestimating.com/learn-electrical-estimating-essentials/)\n- [PataBid: estimating training](https://www.patabid.com/electricalestimatingtraining)\n- [Electrician-academy](https://electrician-academy.co/instant-demo)\n- [Udemy: Electrical Estimating for Contractors](https://www.udemy.com/course/electrical-estimating-for-contractors-takeoffs-to-bid-day/)\n- [Kajabi: why most online courses never sell](https://www.kajabi.com/blog/why-most-online-courses-never-sell)\n- [BLS: electricians](https://www.bls.gov/ooh/construction-and-extraction/electricians.htm)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. A course is a weak answer to slow quoting, and nothing described shows that electricians would buy one from you.**",
+  "usd": 0.2806,
+  "tokens": {
+    "claude-sonnet-5-5": 134800,
+    "claude-haiku-5-5": 104302
+  }
+}

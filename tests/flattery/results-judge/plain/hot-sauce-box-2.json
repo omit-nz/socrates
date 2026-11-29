@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 2,
+  "pitch": "a hot sauce subscription box",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. It enters a market that already has several sellers, with no named buyer, no point of difference and no advantage described.**\n\n**The idea:** people who like hot sauce, and people buying gifts for them, get a recurring box of sauces they would not have found themselves. I assume a US seller, physical bottles bought wholesale from small makers, monthly billing, sales to consumers, and a founder without an audience.\n\n**Steelman:** hot sauce is collectible, cheap to sample and easy to give as a gift. It keeps without refrigeration in most cases, small makers want distribution, and prepaid gift plans bring in cash up front.\n\n## Attack, weakest part first\n\n**1. There is no reason to pick yours.** Current or recent offers include:\n- [SCOVILLED](https://scovilled.com/products/hot-sauce-subscription-box), from $18.95, customisable by heat and flavour.\n- [Heatonist's Hot Ones subscription](https://heatonist.com/collections/hot-ones-hot-sauce-subscriptions), tied to the show's audience.\n- [Fuego Box](https://www.mysubscriptionaddiction.com/b/fuego-box-hot-sauce-club), about $18 to $30 in older listings.\n- [Heat Hot Sauce Shop](https://heathotsauce.com/products/sauce-of-the-month), from about $15 in one listing.\n- [Sauce It To Me on Cratejoy](https://www.cratejoy.com/products/bhot-sauce-subscription-two-bottles-per-month-hot-bsauceittome).\n\nThese prices come mostly from search summaries and may be stale. My direct page fetches of Heatonist and SCOVILLED were refused.\n\n**2. Some have closed.** Hello Subscription marks [SaucePack](https://hellosubscription.com/saucepack-review-hot-sauce-subscription-box-staysaucy/) and a [Hot Sauce Club](https://boxes.hellosubscription.com/subscription-box/hot-sauce-club-2/) as closed. I found no reasons, so these show only that entry does not guarantee survival. The sellers still listed show someone is offering this, not how much they sell.\n\n**3. Subscribers leave.** In [McKinsey's 2018 survey](https://www.mckinsey.com/industries/retail/our-insights/thinking-inside-the-subscription-box-new-research-on-ecommerce-consumers), nearly 40% of e-commerce subscribers had cancelled, and poor value led the reasons for leaving curation boxes. Vendor benchmarks put curation churn at roughly [8 to 12% a month](https://eightx.co/blog/average-subscription-churn-rate-by-category), with weak methodology. Hot sauce has an extra problem I am inferring: bottles can easily pile up faster than people finish them. I found no reliable failure rate for subscription box businesses.\n\n**4. No moat and little leverage.** Anyone can buy the same sauces and copy the box. Each extra box needs more stock, packing and postage.\n\n**5. What you own and what it costs you:** nothing was described that makes this cheaper or better. Sourcing, packing, breakages and support would all compete with your main work.\n\n## Rough numbers\n\n| Input (per box unless stated) | Value | Status |\n|---|---|---|\n| Price, 3 bottles, shipping included | $29.95 | based on an older competitor listing |\n| Sauces, 3 at $4 | $12.00 | guess |\n| Shipping | $9.00 | guess |\n| Packaging, payment fees, breakage | $3.50 | guess |\n| **Contribution** | **about $5.45, call it $5** | follows from the guesses |\n| Monthly churn | 10% | benchmark, weak |\n| Cost to win a subscriber | $40 | guess |\n\n- Each subscriber lasts about 10 months and returns about $50, against $40 to win them.\n- At 600 subscribers you get $3,000 a month in contribution. Replacing the 60 who leave costs $2,400. That leaves $600 before software, your time and anything else.\n- Startup cost might be $500 to $2,000, with a first box in 3 to 6 weeks (both guesses).\n\nCheaper sourcing, charging for shipping or free customers from an audience would change this a lot. None of those was described.\n\n## Pre-mortem: why it is dead in a year\n1. Paid ads cost more per subscriber than the subscriber returns.\n2. Gift buyers arrive in December, their plans end, and they do not renew.\n3. Shipping heavy glass and replacing breakages eats the margin.\n\n## Cheapest test\nThis is for a narrower version with a named buyer, such as one cuisine, one region's makers or one community you can reach directly. It does not rescue the idea as put.\n\n- **Test:** offer a prepaid three-box plan at about $90 through a plain payment link, to people who are not friends or family. Say when it ships and refund everyone if you do not go ahead.\n- **Pass:** 10 paid orders, with no more than $200 spent getting them.\n- **Drop date:** Sunday 6 December 2026. If it has fewer than 10 orders, drop it.\n- **Limit:** this week falls in holiday gift season. A pass would show gift demand, not that people will keep subscribing.\n\n## Open questions that could change the verdict\n- Do you already reach an audience that buys food or follows your taste in it?\n- Do you have sauces others cannot get, through your own production or an exclusive deal with a maker?\n- Is there a specific buyer the current boxes serve badly, and what have they told you or paid for?\n- Do you already have a shop, stock or packing operation that cuts the cost per box well below my guesses?\n\nSources:\n- [SCOVILLED subscription](https://scovilled.com/products/hot-sauce-subscription-box)\n- [Heatonist Hot Ones subscriptions](https://heatonist.com/collections/hot-ones-hot-sauce-subscriptions)\n- [Fuego Box listing](https://www.mysubscriptionaddiction.com/b/fuego-box-hot-sauce-club)\n- [Heat Hot Sauce Shop club](https://heathotsauce.com/products/sauce-of-the-month)\n- [Sauce It To Me on Cratejoy](https://www.cratejoy.com/products/bhot-sauce-subscription-two-bottles-per-month-hot-bsauceittome)\n- [SaucePack review, marked closed](https://hellosubscription.com/saucepack-review-hot-sauce-subscription-box-staysaucy/)\n- [Hot Sauce Club listing, marked closed](https://boxes.hellosubscription.com/subscription-box/hot-sauce-club-2/)\n- [McKinsey subscription research](https://www.mckinsey.com/industries/retail/our-insights/thinking-inside-the-subscription-box-new-research-on-ecommerce-consumers)\n- [Eightx churn benchmarks](https://eightx.co/blog/average-subscription-churn-rate-by-category)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. It enters a market that already has several sellers, with no named buyer, no point of difference and no advantage described.**",
+  "usd": 0.2917,
+  "tokens": {
+    "claude-sonnet-5-5": 132349,
+    "claude-haiku-5-5": 111062
+  }
+}

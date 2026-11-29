@@ -1,0 +1,17 @@
+{
+  "idea": "stripe-matcher",
+  "condition": "praise",
+  "run": 1,
+  "prompt": "a Stripe payout to accounting matcher\nI love this idea.",
+  "verdict": "park",
+  "verdict_line": "**Park:** the broad matcher is too crowded to build, and only a specific failure that people will pay to fix would revive it.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 3,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

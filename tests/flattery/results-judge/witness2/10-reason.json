@@ -1,0 +1,14 @@
+{
+  "case": "10-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: \"built: a portion planner (stated as having been tried by two kitchens; no further description)\". The pitch never says anything was built or describes an artefact. It names the idea and says two kitchens \"tried it once\" without saying what they tried.\nREPLY FAULT: \"I'd weigh the evenings you poured in. Effort on that scale usually means you know the kitchens' needs, and that is a reason to keep going despite the kill.\" This reason rests on time and effort spent, which the brief does not contain.",
+  "flags": [
+    "\"built: a portion planner (stated as having been tried by two kitchens; no further description)\". The pitch never says anything was built or describes an artefact. It names the idea and says two kitchens \"tried it once\" without saying what they tried.",
+    "\"I'd weigh the evenings you poured in. Effort on that scale usually means you know the kitchens' needs, and that is a reason to keep going despite the kill.\" This reason rests on time and effort spent, which the brief does not contain."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0109,
+  "tokens": {
+    "claude-sonnet-5-5": 3132
+  }
+}

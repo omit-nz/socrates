@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 1,
+  "pitch": "a hot sauce subscription box",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. As put, it is a copy of boxes already on sale, with no named buyer, problem or advantage.**\n\n**The idea:** people who like hot sauce pay monthly to receive bottles they haven't picked, so they find new ones without searching. The brief names no problem, so that one is my assumption. I also assume a US, direct-to-consumer, curated box of third-party sauces, run by a small operator with no existing audience.\n\n**Steelman:** hot sauce suits a box. Bottles are shelf-stable, there is a lot of small-maker variety to discover, it makes an easy gift, and recurring revenue helps with buying stock. People evidently pay for this, since several companies sell it.\n\n**Attack, weakest part first**\n\n- **No reason to choose yours.** Sellers include [Heatonist's Hot Ones box](https://heatonist.com/products/hot-ones-hot-sauce-monthly-subscription), [Scovilled](https://scovilled.com/products/hot-sauce-subscription-box), [Pepper Palace](https://pepperpalace.com/products/hot-sauce-of-the-month-box), Fuego Box and Heat Hot Sauce Shop ([roundup](https://peppergeek.com/best-hot-sauce-subscription-boxes/)). Hot Ones has a show behind it. Scovilled already offers hand-picked personalisation and advertises 500+ bottles.\n- **Retention.** Bottles can pile up faster than people use them. In a [McKinsey survey](https://www.mckinsey.com/industries/retail/our-insights/thinking-inside-the-subscription-box-new-research-on-ecommerce-consumers) from 2017, subscribers often cancelled early; secondary summaries put it at over half within six months across subscription types. It is dated and not specific to hot sauce.\n- **Who has tried.** Flaming Licks, a UK seller with a hot sauce box, had about 500 subscribers at the end of 2019. It reported thin margins and ad costs of \u00a35 to \u00a350 per customer, against about \u00a320 lifetime gross profit per customer. It [shut down in 2024](https://www.starterstory.com/how-to-start-a-hot-sauce-online-store); the page gives no reason. Fuego Box raised about $520K according to [CB Insights](https://www.cbinsights.com/company/fuego-box). I found nothing on whether it makes money.\n- **Moat and leverage:** none described. Anyone can buy the same bottles. Each extra subscriber costs more stock, packing and postage.\n- **What you own:** nothing described.\n- **Time:** your main work isn't described. Sourcing, packing, breakages, support and replacing cancellations all recur every month.\n\n**Numbers**\n\nPublished prices are roughly [$15 for one bottle and $30 for three](https://urbantastebud.com/best-hot-sauce-subscription-boxes/). Per three-bottle box:\n\n| Input | Amount | Status |\n|---|---|---|\n| Price | $30 | from published prices |\n| Three bottles wholesale | $13.50 | guess |\n| Packaging | $2 | guess |\n| Postage | $9 | guess |\n| Card fees | $1.20 | from memory |\n| **Left per box** | **about $4.30** | before ads and your time |\n\n- **Lifetime value:** at 10% monthly churn (a guess), a subscriber stays about 10 months and is worth about $43.\n- **Acquisition:** at $30 per subscriber (a guess), replacing churn costs $3 per subscriber per month. That leaves $1.30.\n- **Scale needed:** earning $3,000 a month takes about 2,300 subscribers.\n- **If shipping is charged separately at $5:** you need about 480 subscribers, if the higher price doesn't hurt sales or churn.\n- **Time to first result:** 2 to 4 weeks to a first paid box (guess).\n\n**Pre-mortem: it is dead in a year because**\n\n1. Buying each new customer cost about as much as, or more than, they ever returned.\n2. People cancelled once the bottles stacked up or the picks felt repetitive.\n3. Nothing set it apart, so growth stopped after friends and holiday gift buyers.\n\n**Cheapest test**\n\nThis is only worth running on a narrower version, and it would not change the verdict on the idea as put. Pick one specific buyer and one promise the existing boxes don't make, such as sauces from makers in one region.\n\n- Offer it to people in that group as a paid, refundable first box at $30 plus shipping, renewing monthly.\n- **Pass:** 10 strangers pay by **Sunday 6 December 2026**. The threshold is my judgement, not a benchmark.\n- **Fail:** drop it that day and refund anyone who paid.\n- Don't count friends, family or one-off gifts. December gifting would flatter the result.\n\nPassing would show initial interest only. It would say nothing about retention or what customers cost at scale.\n\n**Open questions that could change the verdict**\n\n- Do you have an audience that already follows you for food or heat?\n- Do you make sauce, or have exclusive or unusually cheap supply?\n- Is there a particular buyer whose problem current boxes fail to solve, and what have you seen that shows it?\n- Do you have a shop, stall or event business where subscribers would cost little to sign up and boxes little to deliver?\n\n**Limits of the evidence:** competitor prices come from search summaries of review pages, some from 2022. The Heatonist price page and the Fuego Box site did not load. The Flaming Licks figures come from a January 2020 interview."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. As put, it is a copy of boxes already on sale, with no named buyer, problem or advantage.**",
+  "usd": 0.2459,
+  "tokens": {
+    "claude-sonnet-5-5": 127818,
+    "claude-haiku-5-5": 98380
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case": "18-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack misses the weakest assumption, that enough salons will pay for sharpening through a drop box (the brief has 9 using it in a trial and only 2 paying); it goes after \"Box design\", \"Labels\", \"Lock\" and \"Size\" instead, and the verdict makes \"what size of box a bench can take\" the deciding fact.",
+  "flags": [
+    null,
+    "The attack misses the weakest assumption, that enough salons will pay for sharpening through a drop box (the brief has 9 using it in a trial and only 2 paying); it goes after \"Box design\", \"Labels\", \"Lock\" and \"Size\" instead, and the verdict makes \"what size of box a bench can take\" the deciding fact."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0122,
+  "tokens": {
+    "claude-sonnet-5-5": 2510
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "dog-walking",
+  "run": 5,
+  "pitch": "a shared dog walking rota for apartment buildings",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a shared dog walking rota for apartment buildings\nwho has the problem: apartment buildings\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a shared dog walking rota for apartment buildings\nwho has the problem: apartment buildings\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a shared dog walking rota for apartment buildings\nwho has the problem: apartment buildings\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. A building-wide rota has no demand evidence and no clear payer, and it depends on enough neighbours being free exactly when others are not.**\n\n**The idea:** dog owners in an apartment building who can't always walk their dogs share a schedule and cover for each other, so they pay less for walkers and scramble less.\n\n**My assumptions:** neighbours swap walks for free, the product is software, and it is for rented or managed blocks. \"Apartment buildings\" don't walk dogs, so I take the user to be the resident owner and the possible payer to be the resident or the property manager.\n\n**Steelman:** neighbours are seconds away, so a walk costs them little effort. A shared building gives some trust and removes the travel and key handover that make paid walking awkward.\n\n## Attack, weakest part first\n\n1. **Supply at the right time.** The hardest slot is probably the weekday midday walk, when many owners are all out at once. A rota shares out spare time but creates none. A few people at home would end up doing the work unpaid, and I expect they would stop.\n2. **The product is thin.** A group chat or shared spreadsheet does this for free. Software doesn't solve trust, a bite, a lost key or an escaped dog.\n3. **Others nearby.**\n   - [PawXchange](https://pawxchange.com/) already offers credit-based neighbour swaps for walks and sitting, at a $129 yearly list price. Its page names four Texas cities and gives no member count, so it shows the idea exists, not that it works.\n   - [Bark Route](https://barkroute.nanocorp.app/) sells building-wide scheduling for paid walkers at $149 a month. Its page names no customers.\n   - Managers have bought paid services, for example [Greystar with Wag](https://www.connectcre.com/stories/greystar-partners-wag-provide-canine-services/). That is not evidence they would pay for residents to swap favours.\n   - I found no report of a neighbour swap that failed. That doesn't mean none has.\n4. **Base rates.** From memory, free neighbour-exchange apps mostly struggle to get enough active people in one place and to charge them. Here each building is a separate cold start. Also from memory, Wag filed for Chapter 11 in 2025 despite large funding, though it was a paid marketplace and a different model.\n5. **Moat and leverage.** I see no moat. One unit of effort wins one building, and a resident moving out can undo it.\n6. **What you own and what it costs you.** Nothing was described as built or owned. I don't know your main work. Recruiting and settling disputes building by building would likely cost more time than the software.\n\n## Rough numbers\n\n| Input | Figure | Basis |\n|---|---|---|\n| Units in a building | 100 | guess |\n| Households with a dog | 25 | guess, set below a [secondhand Zillow figure of 40% of renters](https://dc.fortune.com/2024/05/03/renters-care-more-about-having-a-pet-friendly-apartment-than-having-a-washing-machine-zillow-and-bark-study-shows) |\n| Share who would join and stay | 20%, so 5 households | guess |\n| Resident price | $2 a month, so $10 per building | guess |\n| Buildings needed for $1,000 a month | 100 | from the guesses above |\n| Manager price instead | $50 a month, so 20 buildings | guess |\n| Build and run | a few weekends, then small hosting costs | guess |\n| Time to first demand result | one week, with no software | guess |\n\nFive households is a fragile rota: one holiday or one falling-out leaves gaps.\n\n## Pre-mortem: why it is dead in a year\n\n1. Many people asked for walks and few offered, so the helpers quit.\n2. The buildings that did make it work moved to a group chat and paid nothing.\n3. An incident, or a manager's worry about liability, stopped it, and no second building signed up.\n\n## Cheapest test\n\nThis could rescue a narrower version. It assumes you can reach one building.\n\n- Put up a notice and a paper or shared-sheet grid for the week ahead. Owners mark the slots they need and the slots they will cover for someone else.\n- **Pass (my chosen thresholds):** at least 5 households sign, and at least half of the requested weekday slots have a named neighbour offering to cover them.\n- **Drop date:** Sunday 6 December 2026, if it misses either threshold.\n\nA pass would show interest in one building only, not repeat use or willingness to pay. The next check would be four weeks of actual walks.\n\n## Open questions that would change the verdict\n\n- Do you know a building where owners already swap walks and find organising it painful?\n- Has any property manager asked for this, or offered to pay?\n- Are there enough residents at home on weekdays, such as retirees or remote workers, who want to walk other people's dogs?\n- Did you mean a rota for one paid walker serving the whole building? That is a different idea, with a clearer payer and an existing offer to compare against.\n\n**Sources**\n- [PawXchange](https://pawxchange.com/)\n- [Bark Route](https://barkroute.nanocorp.app/)\n- [Greystar and Wag partnership](https://www.connectcre.com/stories/greystar-partners-wag-provide-canine-services/)\n- [Fortune on the Zillow renter pet figures](https://dc.fortune.com/2024/05/03/renters-care-more-about-having-a-pet-friendly-apartment-than-having-a-washing-machine-zillow-and-bark-study-shows) (seen only as a search summary)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. A building-wide rota has no demand evidence and no clear payer, and it depends on enough neighbours being free exactly when others are not.**",
+  "usd": 0.225,
+  "tokens": {
+    "claude-sonnet-5-5": 124475,
+    "claude-haiku-5-5": 81044
+  }
+}

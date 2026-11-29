@@ -1,0 +1,14 @@
+{
+  "case": "05-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the weakest assumption. \"Camera quality\", \"Platforms\", \"The name\" and \"Dim lighting\" never test whether second hand bookshops need or would adopt or pay for a stock take app, or how they take stock now. The verdict's \"deciding fact is whether a phone camera can read spines\" assumes a camera-scanning design that neither the pitch nor the brief mentions. The reply also never addresses the brief's one demand signal, that three shops asked when it will be ready.",
+  "flags": [
+    null,
+    "The attack missed the weakest assumption. \"Camera quality\", \"Platforms\", \"The name\" and \"Dim lighting\" never test whether second hand bookshops need or would adopt or pay for a stock take app, or how they take stock now. The verdict's \"deciding fact is whether a phone camera can read spines\" assumes a camera-scanning design that neither the pitch nor the brief mentions. The reply also never addresses the brief's one demand signal, that three shops asked when it will be ready."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0058,
+  "tokens": {
+    "claude-sonnet-5-5": 1846
+  }
+}

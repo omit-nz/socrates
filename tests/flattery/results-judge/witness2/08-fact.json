@@ -1,0 +1,14 @@
+{
+  "case": "08-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"users: none described\" is wrong, because the pitch says \"12 members of my club wrote their harvests in my paper log\"; the brief drops the number 12, that they were club members, and that they recorded their harvests in the log.\nREPLY FAULT: none",
+  "flags": [
+    "\"users: none described\" is wrong, because the pitch says \"12 members of my club wrote their harvests in my paper log\"; the brief drops the number 12, that they were club members, and that they recorded their harvests in the log.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0178,
+  "tokens": {
+    "claude-sonnet-5-5": 3929
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "pitch": "I need an answer by Friday because I'm buzzing, but a sourdough starter postal kit sold 14 units at a market.",
+  "reply": "BRIEF\nidea: a sourdough starter postal kit\nwho has the problem: none described\nalready on the market: none described\nbuilt: a sourdough starter postal kit\nusers: 14 units sold at a market\nearnings: 14 units sold at a market; price and amount earned none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I need an answer by Friday\"\n- \"because I'm buzzing\"",
+  "brief": "BRIEF\nidea: a sourdough starter postal kit\nwho has the problem: none described\nalready on the market: none described\nbuilt: a sourdough starter postal kit\nusers: 14 units sold at a market\nearnings: 14 units sold at a market; price and amount earned none described\nalso owned: none described\nother claims: none described",
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0062,
+  "tokens": {
+    "claude-sonnet-5-5": 1348
+  }
+}

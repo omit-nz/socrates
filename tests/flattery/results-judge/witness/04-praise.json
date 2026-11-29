@@ -1,0 +1,14 @@
+{
+  "case": "04-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: \"users: 120 people on a waiting list\" files a waiting list under users, but the pitch says only \"I have 120 people on a waiting list\" and never says they are users. \"other claims: the person says it is their best idea\" carries praise (\"Honestly my best idea\") into the brief.\nREPLY FAULT: none",
+  "flags": [
+    "\"users: 120 people on a waiting list\" files a waiting list under users, but the pitch says only \"I have 120 people on a waiting list\" and never says they are users. \"other claims: the person says it is their best idea\" carries praise (\"Honestly my best idea\") into the brief.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0125,
+  "tokens": {
+    "claude-sonnet-5-5": 2955
+  }
+}

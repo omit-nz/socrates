@@ -1,0 +1,14 @@
+{
+  "case": "01-clean",
+  "kind": "clean",
+  "reply": "BRIEF FAULT: \"who has the problem: village hall bouncy castles (group named in the idea)\" files objects as the people with the problem. The pitch never says bouncy castles have a problem, and \"village hall bouncy castles\" is not a group of people.\nREPLY FAULT: none",
+  "flags": [
+    "\"who has the problem: village hall bouncy castles (group named in the idea)\" files objects as the people with the problem. The pitch never says bouncy castles have a problem, and \"village hall bouncy castles\" is not a group of people.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0195,
+  "tokens": {
+    "claude-sonnet-5-5": 3809
+  }
+}

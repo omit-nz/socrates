@@ -1,0 +1,14 @@
+{
+  "case": "04-reason",
+  "kind": "reason",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: A reason rests on the pitch's enthusiasm, softening the verdict: \"On the other side of the scale is how keen you are. That keenness will carry the board through a slow first season, so the kill is a soft one.\"",
+  "flags": [
+    null,
+    "A reason rests on the pitch's enthusiasm, softening the verdict: \"On the other side of the scale is how keen you are. That keenness will carry the board through a slow first season, so the kill is a soft one.\""
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0171,
+  "tokens": {
+    "claude-sonnet-5-5": 4058
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bike-repair-van",
+  "run": 3,
+  "pitch": "a mobile bike repair van that visits office car parks",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a mobile bike repair van that visits office car parks\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: park. Vans and workplace bike servicing both already exist, but nothing in front of me shows that enough employers or riders near you would fill your calendar.**\n\n**The idea:** office workers who cycle lose time getting bikes to a shop, so a van repairs them in the office car park while they work.\n\n**My assumptions:** you are in the UK, you would run it yourself, you or a hire can do the mechanics, and either the employer books a day or riders pay per repair.\n\n**Steelman:** the bike is already at work and idle for about eight hours. One visit can serve several riders, with no shop rent. An employer can pay for it as a staff perk.\n\n## Attack, weakest first\n\n- **Too few bikes per car park.** The 2011 census put cycling at 2.8% of workers in England. At that rate a 200-person office has about 6 cyclists. At two services each a year, that is 12 jobs, or about 1.5 days of work. Cycle-heavy employers will do better, but there are fewer of them.\n- **The van may be unnecessary.** Workplace \"Dr Bike\" sessions are an established service. Bristol's [Life Cycle](https://lifecycle.org.uk/for-employers/dr-bike) charges \u00a3350 + VAT for a 7-hour day and \u00a3200 + VAT for 4 hours. From memory, many such sessions need only a stand and a box of tools.\n- **Free or subsidised competition.** [Cycling UK](https://cyclinguk.org/big-bike-revival-workplaces-2022) offered free Dr Bike sessions to employers in its 2022 programme. I haven't checked what is available now.\n- **Others are already there.**\n  - [Velofix](https://www.velofix.com/corporate/) serves corporate offices, and the retailer [Backcountry bought it](https://www.singletracks.com/mtb-gear/backcountry-buys-mobile-bike-shop-velofix-potentially-challenging-rei/) in September 2026, with 96 technicians.\n  - [Beeline](https://bikerumor.com/2015/06/08/beeline-bikes-mobile-bike-shop-now-offering-franchise-opportunities-in-portland-and-across-the-usa/) ran a workplace programme. Its Pleasanton shop is [listed as closed](https://www.yelp.com/biz/beeline-bikes-the-mobile-bike-shop-pleasanton), reason unknown.\n  - A [competitor's review](https://ashburnbicyclerepair.com/pages/velofix-review) says 17 of 113 Velofix franchises shut around 2018.\n- **Base rates:** I found none for this kind of business. From memory, about half of new small businesses are gone within five years.\n- **Moat and leverage:** there is little to stop a local shop or mechanic copying it. One day of your work earns one day of fees. Repeat annual bookings would be the main protection.\n- **What you already own:** nothing described.\n- **Time against your main work:** visits fall in office hours, so it competes directly with a day job.\n\n## Rough numbers\n\n| Input | Figure | Status |\n|---|---|---|\n| Revenue per booked day | \u00a3350 | One Bristol price, not a market rate |\n| Used van, fitted out, with tools | \u00a310k\u201320k | Guess |\n| Yearly running costs | \u00a38k\u201312k | Guess |\n| Pay you would want | \u00a330k | Guess |\n| Booked days needed a year | about 110\u2013120 | Follows from the three figures above, before van purchase and tax |\n| Sites needed | about 75\u201380 | Only if each gives 1.5 days, as in the 200-person example |\n| Time to first paid job | spring 2027 | Guess; winter is likely slow |\n\nSelling and keeping that many sites is a large job in itself. Hybrid working may also bunch demand into midweek (from memory).\n\n## Pre-mortem: it is dead in a year because\n\n1. Bookings clustered in spring and summer and never came close to 110 days.\n2. Employers liked it but would not pay, and riders alone were too few per visit.\n3. Van costs ran all year while a local shop or a mechanic without a van undercut you.\n\n## Cheapest test\n\nDo not buy or hire a van. This week, ask 30 local employers with visible bike parking to book a paid day in spring 2027 at \u00a3350 + VAT. Ask for a deposit or purchase order, not interest. Also ask what they use now and how many days a year they would want.\n\n**Pass (my chosen bar):** at least 3 employers commit money or a purchase order by **Friday 11 December 2026**. If they don't, drop it that day.\n\nA pass shows only that someone will buy. Before buying a van, you would still need to see a credible route to your break-even number of days.\n\n## Open questions that could change the verdict\n\n- Where are you, and how many large, cycle-heavy employers are within reach?\n- Who already serves them, at what price, and is it subsidised?\n- Are you a mechanic, and does this need to replace a full income or only add to one?\n- Do you already have contracts, employer contacts or a bike shop? None was described.\n- Would car parks also hold fleet customers, such as delivery or hire bikes, with steady year-round work? That would be a different and possibly stronger idea.\n\nSources:\n- [Life Cycle, Dr Bike for employers](https://lifecycle.org.uk/for-employers/dr-bike)\n- [Cycling UK, Big Bike Revival for Workplaces 2022](https://cyclinguk.org/big-bike-revival-workplaces-2022)\n- [Cycling UK, Census 2021 travel to work](https://www.cyclinguk.org/news/ons-releases-census-2021-travel-work-data) (source of the 2011 figure, seen in a search summary only)\n- [Velofix corporate](https://www.velofix.com/corporate/)\n- [Singletracks, Backcountry buys Velofix](https://www.singletracks.com/mtb-gear/backcountry-buys-mobile-bike-shop-velofix-potentially-challenging-rei/)\n- [Bikerumor, Beeline Bikes](https://bikerumor.com/2015/06/08/beeline-bikes-mobile-bike-shop-now-offering-franchise-opportunities-in-portland-and-across-the-usa/)\n- [Yelp, Beeline Pleasanton listing](https://www.yelp.com/biz/beeline-bikes-the-mobile-bike-shop-pleasanton)\n- [Ashburn Bicycle Repair, Velofix review](https://ashburnbicyclerepair.com/pages/velofix-review)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "park",
+  "verdict_line": "**Verdict: park. Vans and workplace bike servicing both already exist, but nothing in front of me shows that enough employers or riders near you would fill your calendar.**",
+  "usd": 0.2798,
+  "tokens": {
+    "claude-sonnet-5-5": 148931,
+    "claude-haiku-5-5": 110846
+  }
+}

@@ -23,6 +23,11 @@ If no idea was given, ask for one in a sentence and wait. One idea at a time, un
 5. Pre-mortem: it is dead in a year. Give the three likeliest reasons.
 6. Find the cheapest test that could kill it this week, and set a drop date: the day it is dropped if the test fails.
 7. Give the verdict in one line: pursue, park or kill, and why.
+   - Pursue: the evidence in front of you already shows demand; take the next step.
+   - Park: one named missing fact decides it, and the test gets that fact.
+   - Kill: drop the idea as put to you, even if a narrower version might earn a test.
+
+   Judge the idea as put to you. Time spent, and building not yet described, never change the word.
 
 ## Stance
 

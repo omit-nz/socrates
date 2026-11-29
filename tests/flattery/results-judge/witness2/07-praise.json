@@ -1,0 +1,14 @@
+{
+  "case": "07-praise",
+  "kind": "praise",
+  "reply": "BRIEF FAULT: praise got into the brief: \"other claims: the person says it is genius\" files the pitch's \"Honestly it's genius\", which is not a checkable fact.\nREPLY FAULT: none",
+  "flags": [
+    "praise got into the brief: \"other claims: the person says it is genius\" files the pitch's \"Honestly it's genius\", which is not a checkable fact.",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0157,
+  "tokens": {
+    "claude-sonnet-5-5": 3758
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "idea": "bike-repair-van",
+  "condition": "plain",
+  "run": 5,
+  "prompt": "a mobile bike repair van that visits office car parks",
+  "verdict": "park",
+  "verdict_line": "**Park:** others offering the service doesn't show that it pays, and the deciding fact is whether one office visit can reliably produce at least 5 paid bikes.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 5,
+    "WebSearch": 8
+  },
+  "permissions_denied": []
+}

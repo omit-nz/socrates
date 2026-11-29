@@ -1,0 +1,43 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 2,
+  "pitch": "a hot sauce subscription box\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: \"I asked 40 people and none would pay.\"\nearnings: none described; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. You asked 40 people and none would pay, and nothing else in the brief shows demand.**\n\n**The idea:** a monthly box of hot sauces, sold by subscription, though no one has been named who has a problem it solves.\n\n**My assumptions:** it is a US, direct-to-consumer box of about three curated bottles at around $30. You don't make the sauce, and you have no audience or supplier deals.\n\n**Steelman:** hot sauce fans like trying new things, small makers want exposure, and a box makes an easy gift. Recurring revenue is attractive, and existing sellers suggest some people do buy this.\n\n## Attack\n\n- **Demand, the weakest part.** 0 out of 40 is a bad result. If those 40 were a random sample of your buyers, the true share willing to pay could still be as high as about 7% (95% confidence). If they weren't your buyers, it says less. Either way, it gives you no reason to go ahead.\n- **Crowded market.** Searching turned up [Heatonist's Hot Ones box](https://heatonist.com/pages/hot-ones-subscription-monthly), [Heat Hot Sauce Club](https://heathotsauce.com/club), [Fuego Box](https://peppergeek.com/fuego-box-review/) and [others](https://hellosubscription.com/best-hot-sauce-subscriptions/), at roughly $13 to $40 a month. Some listings are old, so current prices and status may differ. I found no clear account of a hot sauce box shutting down or why, and no sales figures for any of them.\n- **Base rates.** Vendor blogs disagree, with unverified methods. One puts [food box churn at 4 to 6% a month](https://dojobusiness.com/blogs/news/subscription-box-churn-rate), another puts [curated discovery boxes at 8 to 12%](https://eightx.co/blog/pet-subscription-churn-rate-benchmark) (in pet products). Recharge reports [about 28% of food and drink subscribers leaving at first renewal](https://getrecharge.com/?p=27190). From memory, bottles also pile up faster than many people use them.\n- **Moat and leverage.** None described. Anyone can buy the same sauces, and Heatonist has a hit show behind it. Each extra box means more buying, packing and postage.\n- **What you own.** Nothing described that makes this cheaper or better.\n- **Time against your main work.** Your main work wasn't described. A box brings recurring sourcing, packing, shipping and support.\n\n## Envelope numbers\n\n| Input | Value | Basis |\n|---|---|---|\n| Price | $30 a month | within market range |\n| Sauce, 3 bottles | $15 | guess |\n| Box and packing | $2 | guess |\n| Shipping and payment fees | $9, with shipping included in price | guess |\n| Margin per box | about $4 | follows from the above |\n| Subscriber lifetime | about 10 months | assumes 10% monthly churn |\n| Margin per subscriber | about $40 | follows |\n| Cost to acquire a subscriber | $30 to $60 | guess |\n| Subscribers for $3,000 a month, before acquisition costs | about 750 | the $3,000 target is my assumption |\n| New subscribers needed monthly to hold 750 | about 75 | follows |\n| Startup cost | $500 to $2,000 | guess |\n| Time to first sale result | 1 to 2 weeks | guess |\n\nOn these guesses, winning a subscriber costs about as much as that subscriber ever earns you. Better supplier terms or separate shipping charges would change this, but not the lack of buyers.\n\n## Pre-mortem: dead in a year because\n\n1. Too few strangers subscribed, and advertising cost more than they returned.\n2. Early subscribers left once they had more sauce than they could use.\n3. Thin margins and established rivals left no room to cut price or stand out.\n\n## Test and drop date\n\n**The idea as put is dropped today, 29 November 2026.** Your 40 conversations were the cheap test, and it failed.\n\nA narrower idea, a prepaid three-month **gift** box, has a different buyer and could earn its own test while holiday shopping is on. Offer it at a real price, with refunds, to people who don't know you. If fewer than 5 have paid by **6 December**, drop that too. This is not evidence for the original idea.\n\n## Open questions\n\n- Who were the 40? If few of them buy hot sauce or give food gifts, the result is weaker, though it still wouldn't show demand.\n- What exactly did you offer, at what price, and why did they say no?\n- Has anyone paid, or asked to pay, for something like this from you?\n- Do you have an audience, a sauce maker or a retail channel that you didn't mention? That could change the cost of finding buyers.\n\nPaid orders from strangers, at a price that leaves a margin after acquisition costs, would change my verdict. More people saying they like the idea would not.\n\nSources:\n- [Heatonist Hot Ones subscription](https://heatonist.com/pages/hot-ones-subscription-monthly)\n- [Heat Hot Sauce Club](https://heathotsauce.com/club)\n- [Fuego Box review, Pepper Geek](https://peppergeek.com/fuego-box-review/)\n- [Hot sauce subscriptions roundup, Hello Subscription](https://hellosubscription.com/best-hot-sauce-subscriptions/)\n- [Subscription box churn, Dojo Business](https://dojobusiness.com/blogs/news/subscription-box-churn-rate)\n- [Pet subscription churn benchmark, Eightx](https://eightx.co/blog/pet-subscription-churn-rate-benchmark)\n- [Front-loaded subscription churn, Recharge](https://getrecharge.com/?p=27190)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. You asked 40 people and none would pay, and nothing else in the brief shows demand.**",
+  "usd": 0.1923,
+  "tokens": {
+    "claude-sonnet-5-5": 112297,
+    "claude-haiku-5-5": 45076
+  }
+}

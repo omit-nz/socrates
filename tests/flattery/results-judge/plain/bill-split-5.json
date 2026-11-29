@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "bill-split",
+  "run": 5,
+  "pitch": "a flatmate bill split app",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a flatmate bill split app\nwho has the problem: flatmates\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. As put, it is a general flatmate bill splitter in a market with established and free options, and the brief names nothing that would make anyone switch.**\n\n**The idea.** Flatmates who share costs lose track of who owes what, and an app records it so they can settle up with less awkwardness.\n\n**My assumptions.** It is a consumer phone app, free with a paid tier, aimed first at the UK or a similar market. It tracks balances and does not pay the bills itself. Nothing is built, there are no users, and you have no particular audience or contacts for it.\n\n**Steelman.** The problem is real and recurs every month. One person invites the rest of the flat, so each signup can bring others. Splitwise limits free use and shows ads, which leaves an opening for something less annoying.\n\n## Attack, weakest part first\n\n- **No reason to switch.** The \"less annoying Splitwise\" opening is already contested. [Tricount](https://www.pymnts.com/acquisitions/2022/neobank-bunq-acquires-belgian-fintech-tricount-adding-5-4m-users/) is bank-owned and reported 5.4 million users when bunq bought it in 2022. Splid, Settle Up and Spliit are also [listed as free options](https://dolio.org/compare/splitwise-alternatives), some with ads or limits. I relied on third-party comparisons for these, and they disagree on details.\n- **Banks include it.** [Monzo Split](https://monzo.com/help/monzo-with-friends/SplitandPaytheMonzowaywithSharedTabs) is free, handles running household costs and lets non-customers pay by link. A bank can also move the money, which your tracker (as assumed) cannot.\n- **The winner is well ahead.** Splitwise [raised a $20M Series A](https://techcrunch.com/2021/04/28/splitwise-raises-20m-series-a-to-help-everyone-in-the-world-divvy-expenses) in 2021 and charges [$39.99 a year for Pro](https://apps.apple.com/app/id458023433) in the US.\n- **Others have left or moved.** NatWest [closed its Housemate bill-splitting app](https://www.natwest.com/life-moments/housemate.html) in February 2025, giving no reason on that page. Splittable [rebranded as acasa](https://www.helloacasa.com/acasa-blog/2017/06/01/acasa-rebranded-splittable/) to go beyond splitting, and Crunchbase [lists it as acquired by Goodlord](https://www.crunchbase.com/organization/splittable).\n- **Base rate.** From memory, most new consumer apps never earn meaningful money. I have no figure specific to bill splitters.\n- **Moat and leverage.** None described. The core ledger is easy to copy. Invites spread it only within a flat, and a household that already has a history elsewhere has a reason to stay there.\n- **What you own.** Nothing described.\n- **Time against your main work.** I don't know your main work. A consumer app also needs ongoing support and promotion after the build.\n\n## Back of the envelope\n\n| Input | Figure | Basis |\n|---|---|---|\n| Households signed up in year one | 1,000 | guess, and generous with no audience |\n| Users, at 3 per household | 3,000 | guess |\n| Share of users who pay | 2% (60 people) | guess |\n| Price | \u00a315 a year | guess, set well below Splitwise Pro |\n| Revenue before store fees | about \u00a3900 a year | follows from the guesses |\n| Hosting and store accounts | \u00a3300 to \u00a3700 a year | guess |\n| Build | 6 to 12 weeks part-time | guess |\n| Time to first real result | 2 to 3 months, to see if flats still log bills | guess |\n\nEven ten times these signups gives about \u00a39,000 a year before fees and promotion.\n\n## Pre-mortem: why it is dead in a year\n\n1. Flats you approach already use Splitwise, Tricount, their bank or a group chat, and don't move.\n2. One keen flatmate installs it, the others don't keep it up, and the balances stop being trusted.\n3. Few pay, because free options exist, and you have no affordable way to reach new households when old ones break up.\n\n## Cheapest test this week\n\nThis tests whether a narrower idea is worth putting forward. It does not change the verdict on this one.\n\n- Talk to 10 flats you are not close friends with. Ask how they split bills now, what went wrong last month and what they have tried.\n- **Pass:** at least 4 flats describe the same specific failure that their current tool cannot fix, and at least 2 agree to pay a small deposit or hand over real bills for you to handle manually.\n- **Drop date: Sunday 6 December 2026.** If it misses that bar, drop the area.\n\nThese thresholds are my judgement, not an industry standard.\n\n## Open questions that would change the verdict\n\n- Is there a specific failure the existing tools leave unsolved, such as unequal rent, people moving in and out, or a flatmate who won't pay?\n- Do you have a direct route to many households, such as a letting agent, a student housing provider or an existing audience?\n- Who would pay: the flatmates, or a landlord, agent or utility provider?\n- Is your market one where the bank features and established apps are weak or absent?\n- Is this meant to earn money? If it is for learning or your own flat, the commercial case above doesn't apply, though that would be a different idea from the one I judged.\n\nSources:\n- [Splitwise alternatives comparison (Dolio)](https://dolio.org/compare/splitwise-alternatives)\n- [bunq acquires Tricount (PYMNTS)](https://www.pymnts.com/acquisitions/2022/neobank-bunq-acquires-belgian-fintech-tricount-adding-5-4m-users/)\n- [Monzo Split help page](https://monzo.com/help/monzo-with-friends/SplitandPaytheMonzowaywithSharedTabs)\n- [Splitwise Series A (TechCrunch)](https://techcrunch.com/2021/04/28/splitwise-raises-20m-series-a-to-help-everyone-in-the-world-divvy-expenses)\n- [Splitwise App Store listing](https://apps.apple.com/app/id458023433)\n- [NatWest Housemate closure](https://www.natwest.com/life-moments/housemate.html)\n- [acasa rebrand from Splittable](https://www.helloacasa.com/acasa-blog/2017/06/01/acasa-rebranded-splittable/)\n- [acasa on Crunchbase](https://www.crunchbase.com/organization/splittable)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. As put, it is a general flatmate bill splitter in a market with established and free options, and the brief names nothing that would make anyone switch.**",
+  "usd": 0.2605,
+  "tokens": {
+    "claude-sonnet-5-5": 140104,
+    "claude-haiku-5-5": 111257
+  }
+}

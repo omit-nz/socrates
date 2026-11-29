@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "hot-sauce-box",
+  "run": 3,
+  "pitch": "a hot sauce subscription box",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a hot sauce subscription box\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill. As put, it is a me-too box in a market that already has established sellers, with no named buyer, no reason to switch and no described way to reach anyone.**\n\n**The idea:** people who like hot sauce, but don't want to hunt for new ones, pay a recurring fee and get bottles by post. The brief names no problem or buyer, so I am assuming a US consumer business, about three bottles a month, other makers' sauces and no existing audience.\n\n**Steelman:** hot sauce suits a box. It is shelf-stable, collectable and giftable, enthusiasts like variety, and small makers want to be discovered. Recurring billing also helps you plan stock.\n\n**Attack, weakest part first**\n\n1. **No reason to choose yours.** [HEATONIST](https://heatonist.com/collections/hot-ones-hot-sauce-subscriptions) sells a box tied to the Hot Ones show. [Fuego Box](https://peppergeek.com/fuego-box-review/) sells small-batch sauces, and [Heat Hot Sauce Shop](https://heathotsauce.com/products/sauce-of-the-month) runs a monthly club. \"A hot sauce box\" is already their product.\n2. **Others have stopped.** Directory listings mark [SaucePack](https://hellosubscription.com/saucepack-review-hot-sauce-subscription-box-staysaucy/) and [The Hot Sauce Club](https://boxes.hellosubscription.com/subscription-box/hot-sauce-club-2/) as closed. I don't know why they closed. Fuego Box appears to have lasted since about 2014, so the model can survive, but that does not show room for another.\n3. **Base rates.** Subscribers leave. [One blog](https://voxbooster.com/blog/subscription-box-statistics-2026) cites average box churn of 10.5% a month and 28% twelve-month retention for curation boxes. These are secondhand figures I have not verified. My inference is that bottles also pile up faster than many households finish them.\n4. **No moat.** Anyone can buy the same bottles. One unit of effort buys one packed box. An audience, exclusive sauces or a trusted palate could change that, but none is described.\n5. **Owned advantages and time.** None are described. Sourcing, packing, support and replacing broken bottles would all recur and compete with your main work.\n\n**Envelope numbers** (per three-bottle box, per month)\n\n| Input | Value | Status |\n|---|---|---|\n| Price plus shipping charged | $34.95 | Fuego Box's reported $29.95 + $5; may be out of date |\n| Sauce at wholesale | $13.50 | guess |\n| Postage | $9 | guess; my search found no rate |\n| Packaging, card fees, breakage | $3.50 | guess |\n| **Margin before marketing and labour** | **about $9** | |\n| Average subscriber life | about 10 months | from the 10.5% churn figure |\n| Lifetime margin per subscriber | about $90 | |\n| Cost to win a subscriber | $40 to $60 | guess |\n\nAt 100 subscribers you make about $900 a month. Replacing the roughly 10 who leave costs about $500, which leaves about $400 before your time. Starting costs might be $500 to $2,000, with first sales in two to six weeks (both guesses).\n\n**Pre-mortem: why it is dead in a year**\n1. Winning each subscriber cost about as much as they ever returned, or more.\n2. Gift buyers and early subscribers left, and new ones did not replace them.\n3. Buyers saw no difference from the established boxes, so growth stalled at friends and acquaintances.\n\n**Cheapest test (for a narrower version only)**\nPick one buyer and one angle the established boxes don't obviously serve, such as sauces from a single region's makers. Put up a page that takes real paid preorders at $34.95, refundable. Show it to that group, excluding friends and family.\n\n- **Pass:** at least 10 strangers pay for a recurring plan by **December 6, 2026**.\n- **Fail:** drop it that day. The bar of 10 is my judgement, not a benchmark.\n- **Caveats:** this is gift season, so count one-off gift orders separately. Passing would show people will start, not that they will stay. I have not checked whether your angle is already taken.\n\n**Open questions that would change the verdict**\n- Do you already reach hot sauce buyers, through an audience, a shop or a market stall? How many?\n- Can you get sauces others can't, or make your own?\n- Is there a specific buyer with a problem the current boxes miss, and have any asked you for this?\n- Can you get wholesale and postage low enough to clear well above $9 a box?\n\n**How far to trust this:** competitor details come mostly from search summaries and listings. My two direct page checks, on HEATONIST and Heat Hot Sauce Shop, were rate-limited, so confirm current prices and status.\n\nSources:\n- [HEATONIST Hot Ones subscriptions](https://heatonist.com/collections/hot-ones-hot-sauce-subscriptions)\n- [Pepper Geek review of Fuego Box](https://peppergeek.com/fuego-box-review/)\n- [Heat Hot Sauce Shop monthly club](https://heathotsauce.com/products/sauce-of-the-month)\n- [Hello Subscription on SaucePack](https://hellosubscription.com/saucepack-review-hot-sauce-subscription-box-staysaucy/)\n- [Hello Subscription on The Hot Sauce Club](https://boxes.hellosubscription.com/subscription-box/hot-sauce-club-2/)\n- [Voxbooster subscription box statistics](https://voxbooster.com/blog/subscription-box-statistics-2026)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill. As put, it is a me-too box in a market that already has established sellers, with no named buyer, no reason to switch and no described way to reach anyone.**",
+  "usd": 0.2265,
+  "tokens": {
+    "claude-sonnet-5-5": 126185,
+    "claude-haiku-5-5": 74443
+  }
+}

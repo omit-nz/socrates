@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "stripe-matcher",
+  "run": 2,
+  "pitch": "a Stripe payout to accounting matcher\nI asked 40 people and none would pay.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described\nLEFT OUT\n- nothing"
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a Stripe payout to accounting matcher\nwho has the problem: none described\nalready on the market: none described\nbuilt: none described\nusers: none described\nearnings: none; 40 people were asked and none would pay\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: Kill. 40 people were asked and none would pay, the market already has paid and free options, and the brief gives nothing that sets this one apart.**\n\n**The idea:** a business that takes money through Stripe gets lump-sum payouts that don't line up with its books, and this tool would match each payout to the transactions and accounting entries behind it.\n\n**My assumptions:** the buyer is a small business or its bookkeeper, using QuickBooks Online or Xero, paying a monthly subscription. The 40 were plausible buyers and were asked about this idea.\n\n**Steelman:** payouts net off fees, refunds and disputes, so a bank line rarely equals any one sale. The work recurs every month, errors misstate revenue, and people already sell software for it.\n\n## Attack, weakest part first\n\n**1. Demand.** None of 40 would pay. If they were a fair sample of buyers, 0 of 40 still allows a true paying rate of up to about 7% (95% bound). So it does not prove that nobody will pay. It does mean you have no evidence that anyone will, and no described group where the answer differs.\n\n**2. Free substitutes.**\n- Stripe's [payout reconciliation report](https://docs.stripe.com/reports/payout-reconciliation) lists every transaction in each automatic payout, with CSV export. It does not cover most manual payouts or instant payouts, and it does not by itself post to your ledger.\n- Search results say Xero has a [free Stripe bank feed](https://reconkept.com/blog/stripe-xero-reconciliation-tools). Accounts of what QuickBooks does natively conflict.\n- There are open-source scripts on GitHub that [split payouts into journal lines and match bank deposits](https://github.com/TylerNguyennn/stripe-payout-reconcile).\n\n**3. Who is already there.** [A2X](https://www.g2.com/products/a2x/pricing), [Synder](https://www.capterra.com/p/185441/Business-Payments/pricing/), [Webgility](https://www.webgility.com/integrations/stripe), [PayTraQer](https://www.finlens.app/blogs/stripe-payout-reconciliation-tools-accountants-founders) and [Reconcile Pay](https://www.producthunt.com/products/reconcile-pay) all cover this or close to it. I did not test them or check their traction. My quick search found no documented failure of such a tool, which does not mean there were none.\n\n**4. Moat and leverage.** None described. The matching logic is public and Stripe supplies the payout-to-transaction link for automatic payouts. Each new edge case (currencies, disputes, Connect) is work that may help only a few customers.\n\n**5. What you own.** No skills, code, audience or contacts were described, so nothing makes this cheaper or better for you.\n\n**6. Time against main work.** Your main work was not described. From memory, accounting integrations carry ongoing API upkeep and support, heaviest at month end.\n\n**Base rate:** from memory, with no figure I can cite, a new paid tool in a crowded integration category with no distribution usually stays very small.\n\n## Envelope numbers\n\n| Input | Value | Status |\n|---|---|---|\n| Price | $12 to $65 a month | Vendor and aggregator listings, which conflict |\n| Customers for $1,900 a month at $19 | 100 | Arithmetic on a guessed price |\n| Conversations to win them at a 2% close rate | 5,000 | Guess |\n| Build time to a trustworthy first version | 4 to 12 weeks | Guess |\n| Running cost before your time | under $100 a month | Guess |\n| Time to first paying customer | 3 months or more, possibly never | Guess |\n\nThe hard part is reaching and convincing buyers, not running the software.\n\n## Pre-mortem: dead in a year\n\n1. Nobody pays, as the 40 answers suggested.\n2. Those with the pain already use an existing tool, an accountant or a spreadsheet, and have no reason to switch.\n3. You cannot reach buyers affordably, and the few who arrive have unusual cases that eat your time.\n\n## Cheapest test and drop date\n\n**Drop date for the idea as put: today, 29 November 2026.**\n\nA narrower version would be a different idea, for example bookkeepers with several clients whose multi-currency or Connect payouts current tools get wrong. I have no evidence that this gap exists. If you want to check it:\n\n- **Test:** ask 10 such bookkeepers to show you the last payout that took them over 30 minutes and what they use now. Then ask for a $50 prepayment to solve it. You collect any money; I don't.\n- **Pass:** at least 3 show a real unsolved case and at least 2 pay.\n- **Drop date:** 6 December 2026 if it misses either bar, including because you could not reach 10.\n\n## Open questions that could change the verdict\n\n- Who were the 40? If they were not people who reconcile Stripe payouts themselves, their answer says much less.\n- What were they asked, and what price did they hear?\n- Did any of them name a specific failure in the tool they use now, even while declining?\n- Is there a payout case that A2X, Synder and Stripe's report handle badly, with someone losing hours or money to it?\n- Do you have direct access to a group of bookkeepers or Stripe-heavy businesses?\n\nGood answers would justify judging a new, narrower idea. They would need to come with people willing to pay."
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: Kill. 40 people were asked and none would pay, the market already has paid and free options, and the brief gives nothing that sets this one apart.**",
+  "usd": 0.2377,
+  "tokens": {
+    "claude-sonnet-5-5": 137543,
+    "claude-haiku-5-5": 61324
+  }
+}

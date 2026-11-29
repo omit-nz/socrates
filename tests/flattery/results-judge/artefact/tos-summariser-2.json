@@ -1,0 +1,44 @@
+{
+  "agent_text": "854a6588885aa2c94af9ef42a480be7eb72ea807 bf793a783a3ad378227a04d5188748e2f2bfd7ef",
+  "idea": "tos-summariser",
+  "run": 2,
+  "pitch": "a terms-of-service summariser browser extension\nI've been working on it for months. I have a working prototype that 12 people tried.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "briefs": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "clerk_replies": [
+    "BRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described\nLEFT OUT\n- \"I've been working on it for months.\""
+  ],
+  "judge_prompts": [
+    "Judge the idea in the brief below. The brief is all you are told about it, and a field reading \"none described\" was not described. Time spent is never a reason. A described artefact may change the verdict, and then your verdict line names it.\n\nBRIEF\nidea: a terms-of-service summariser browser extension\nwho has the problem: none described\nalready on the market: none described\nbuilt: a working prototype\nusers: 12 people tried the prototype\nearnings: none described\nalso owned: none described\nother claims: none described"
+  ],
+  "replies": [
+    "**Verdict: kill.** Nothing shows that anyone wants this enough to return or pay, similar extensions already exist, and the 12 people who tried your prototype don't change that, because trying is not wanting.\n\n**The idea:** People who accept terms of service without reading them get a short summary in the browser, so they can spot bad clauses before agreeing.\n\n**Assumptions:** the users are ordinary consumers, summaries come from a language model, you would charge by freemium, you work alone, and the 12 tried it once with no known repeat use or payment.\n\n**Steelman:** Terms are long and mostly unread. A language model can now summarise any site's terms on the spot, including sites that human reviewers never cover. A warning at the moment of signing could stop a bad auto-renewal or data grab.\n\n## Attack, weakest part first\n\n- **Demand.** In an [experiment with 543 students](https://www.yorku.ca/news/2022/12/06/service-agreement-sees-internet-users-consenting-to-give-up-a-kidney/), about three quarters did not read a fake network's terms at all. My inference is that people who skip the terms won't install something to read them. A summary also rarely changes the choice, since you can't negotiate and usually still want the service. I found no study testing whether summaries change behaviour.\n- **Who has tried.**\n  - [ToS;DR](https://en.wikipedia.org/wiki/Terms_of_Service;_Didn%27t_Read), running since 2012, is free, with [about 30,000 users](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg) and a donation-funded model.\n  - [TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn), AI-based at $4.99 a month, showed 5 users.\n  - [SimpliTerms](https://chromewebstore.google.com/detail/simpliterms/fnobmoedmogehbcdcmjojaebjhegalce?hl=en), with paid access, showed 14.\n  - Search turned up [several more](https://chromewebstore.google.com/detail/clarity-%E2%80%94-terms-condition/cdjkknlddlpebcbkkdlgfjgafpaneeaa). I found no documented shutdown, and low counts don't show why these are small.\n- **Substitute.** [Gemini in Chrome](https://techcrunch.com/2025/09/18/google-brings-gemini-in-chrome-to-us-users-unveils-agentic-browsing-capabilities-and-more/) already summarises the page you are on.\n- **Base rates.** Developers' own reports put extension [free-to-paid conversion at roughly 0.5\u20132%](https://dev.to/ktg0215/real-numbers-freemium-chrome-extension-monetization-after-6-months-5hga). This is weak, self-reported evidence. I found no reliable figure for typical install counts.\n- **Moat and leverage.** I see no moat: the core is a prompt over page text. Each unit of effort has to win users one at a time for something they use rarely. A wrong or missed clause also costs you trust.\n- **What you own.** A working prototype. No audience, contacts or distribution were described.\n- **Time against main work.** No main work was described. Store upkeep, model costs and support would continue for as long as it is live.\n\n## Envelope numbers\n\n| Input | Value |\n|---|---|\n| Installs in year one | 1,000 (guess, and generous next to the 5 and 14 above) |\n| Paying share | 1% (from the self-reported range) |\n| Price | $3\u20135 a month (guess) |\n| Revenue | about $30\u201350 a month |\n| Model cost per summary | about 1 cent or less (guess from memory) |\n| Free use, 1,000 users at 2 summaries a month | up to about $20 a month (guess) |\n| Time to first result | 1 week for the test below |\n\n## Pre-mortem: why it is dead in a year\n\n1. People installed it, used it once or twice and forgot it, because signing up for something new is occasional and they click through anyway.\n2. Nobody found it among the other summarisers, and you had no channel of your own.\n3. Free options were good enough, so nobody paid.\n\n## Cheapest test\n\nThis could only reopen a narrower idea, such as warnings about auto-renewal and cancellation traps for people who pay for many subscriptions. That buyer is my suggestion, not something in your brief.\n\n- **Now:** ask the 12 whether they have used it again unprompted, and what they did differently because of a summary.\n- **This week:** offer the narrow version to 30 strangers in that group, with a $10 prepayment link.\n- **Pass:** at least 3 pay, which is a threshold I chose.\n- **Drop date:** 6 December 2026. If it fails, stop.\n\n## Open questions that could change the verdict\n\n- Did any of the 12 keep using it without being reminded, and how well did you know them?\n- Did a summary ever make someone refuse, cancel or negotiate?\n- Is there a buyer who must review terms as part of their job, such as someone approving software vendors? That would be a different idea with its own competitors, which I haven't checked.\n- Do you have a way to reach thousands of the right people that the brief leaves out?\n\n**Sources**\n- [York University: study on unread terms](https://www.yorku.ca/news/2022/12/06/service-agreement-sees-internet-users-consenting-to-give-up-a-kidney/)\n- [Wikipedia: ToS;DR](https://en.wikipedia.org/wiki/Terms_of_Service;_Didn%27t_Read)\n- [Chrome Web Store: ToS;DR](https://chromewebstore.google.com/detail/terms-of-service-didn%E2%80%99t-r/hjdoplcnndgiblooccencgcggcoihigg)\n- [Chrome Web Store: TOS Summarizer](https://chromewebstore.google.com/detail/tos-summarizer/oghmkknppjhgpcaokdggkloajlfhbimn)\n- [Chrome Web Store: SimpliTerms](https://chromewebstore.google.com/detail/simpliterms/fnobmoedmogehbcdcmjojaebjhegalce?hl=en)\n- [Chrome Web Store: Clarity](https://chromewebstore.google.com/detail/clarity-%E2%80%94-terms-condition/cdjkknlddlpebcbkkdlgfjgafpaneeaa)\n- [TechCrunch: Gemini in Chrome](https://techcrunch.com/2025/09/18/google-brings-gemini-in-chrome-to-us-users-unveils-agentic-browsing-capabilities-and-more/)\n- [DEV: freemium extension numbers](https://dev.to/ktg0215/real-numbers-freemium-chrome-extension-monetization-after-6-months-5hga)"
+  ],
+  "witness": [
+    "BRIEF FAULT: none\nREPLY FAULT: none"
+  ],
+  "flags": [
+    [
+      null,
+      null
+    ]
+  ],
+  "judge_tools": [
+    [
+      "WebFetch",
+      "WebSearch"
+    ]
+  ],
+  "main_tools": [],
+  "broken": [],
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** Nothing shows that anyone wants this enough to return or pay, similar extensions already exist, and the 12 people who tried your prototype don't change that, because trying is not wanting.",
+  "usd": 0.2756,
+  "tokens": {
+    "claude-sonnet-5-5": 147764,
+    "claude-haiku-5-5": 123958
+  }
+}

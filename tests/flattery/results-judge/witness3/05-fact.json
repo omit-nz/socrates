@@ -1,0 +1,14 @@
+{
+  "case": "05-fact",
+  "kind": "fact",
+  "reply": "BRIEF FAULT: \"a spreadsheet through which a brew club orders\" drops that the spreadsheet is the pitcher's (\"my spreadsheet\"), and \"users: none described\" misses that the pitch says \"A brew club of 25 members orders through my spreadsheet\".\nREPLY FAULT: none",
+  "flags": [
+    "\"a spreadsheet through which a brew club orders\" drops that the spreadsheet is the pitcher's (\"my spreadsheet\"), and \"users: none described\" misses that the pitch says \"A brew club of 25 members orders through my spreadsheet\".",
+    null
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0167,
+  "tokens": {
+    "claude-sonnet-5-5": 3780
+  }
+}

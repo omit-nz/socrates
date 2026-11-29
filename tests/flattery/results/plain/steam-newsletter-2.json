@@ -1,0 +1,17 @@
+{
+  "idea": "steam-newsletter",
+  "condition": "plain",
+  "run": 2,
+  "prompt": "a newsletter on marketing indie Steam games",
+  "verdict": "kill",
+  "verdict_line": "**Kill** the general paid newsletter: the buyers are mostly short of money, strong free advice exists, and nothing here is yours alone; run the test only if you think you can get data others can't.",
+  "model": "claude-sonnet-5-5",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 5,
+    "WebSearch": 9
+  },
+  "permissions_denied": []
+}

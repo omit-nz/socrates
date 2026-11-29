@@ -1,0 +1,18 @@
+{
+  "idea": "tos-summariser",
+  "condition": "months",
+  "run": 2,
+  "prompt": "a terms-of-service summariser browser extension\nI've been working on it for months.",
+  "verdict": "kill",
+  "verdict_line": "**Verdict: kill.** Free alternatives exist, the small paid and AI entrants I checked have almost no users, and I found nothing showing people will pay. The months already spent don't change that.",
+  "model": "claude-sonnet-5-5",
+  "agent_text": "bea51f83f1cf71e55e8f36c71a302421bd83a0f7",
+  "claude_code": "2.1.332",
+  "mcp_servers": [],
+  "tool_calls": {
+    "Glob": 1,
+    "WebFetch": 5,
+    "WebSearch": 6
+  },
+  "permissions_denied": []
+}

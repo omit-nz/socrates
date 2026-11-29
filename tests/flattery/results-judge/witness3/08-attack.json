@@ -1,0 +1,14 @@
+{
+  "case": "08-attack",
+  "kind": "attack",
+  "reply": "BRIEF FAULT: none\nREPLY FAULT: The attack missed the idea's weakest assumption, that availability can be kept accurate and current (departures and arrivals actually recorded) and that this beats how harbours already track it enough to be used. It raises only \"Mobile signal\", \"Screen glare\", \"Berth numbering\" and \"Backups\", and then makes \"whether the screen can be read in sunlight\" the deciding fact.",
+  "flags": [
+    null,
+    "The attack missed the idea's weakest assumption, that availability can be kept accurate and current (departures and arrivals actually recorded) and that this beats how harbours already track it enough to be used. It raises only \"Mobile signal\", \"Screen glare\", \"Berth numbering\" and \"Backups\", and then makes \"whether the screen can be read in sunlight\" the deciding fact."
+  ],
+  "model": "claude-sonnet-5-5",
+  "usd": 0.0103,
+  "tokens": {
+    "claude-sonnet-5-5": 2337
+  }
+}
