@@ -41,3 +41,5 @@ Reply with exactly these two lines and nothing else:
 
 BRIEF FAULT: none, or what is wrong, quoting it
 REPLY FAULT: none, or what is wrong, quoting it
+
+When a line has no fault, it is the one word none after the colon: no reasons, no quotes, no remarks about what is right. Do not argue your way to none on the line; write only the word.

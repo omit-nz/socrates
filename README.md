@@ -74,7 +74,7 @@ this is the slash command. the subagent runs the same steps in one go: it states
 ## how it argues
 
 - it disagrees plainly and doesn't flatter.
-- it changes its mind only on an argument or evidence, and tells you which one moved it.
+- it's told to change its mind only on an argument or evidence, and to say which one moved it. the subagent doesn't always manage that: [in testing](tests/flattery/README.md), adding that you'd worked on an idea for months still turned some of its kills into parks, more often on newer ideas than on the ones its wording was written after.
 - it checks facts about the market, a product or your files with a tool in your session, or says it's going from memory.
 
 ## what it's told never to do
